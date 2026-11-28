@@ -162,6 +162,9 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 42 | ⭐ Panama Jack Resorts Cancún | hotel-zone | ✅ added as `sunscape-cancun-resort-and-spa` (now Sunscape Cancún; was Panama Jack, then Wyndham Alltra) |
 | 43 | ⭐ Club Med Cancún | hotel-zone | ✅ added as `club-med-cancun` |
 | 44 | Hotel Riu Dunamar | costa-mujeres | ✅ added as `riu-dunamar` (map pin approximate: check it) |
+| 44a | ⭐⭐ Royalton Riviera Cancún (searched by visitors) | costa-mujeres | |
+| 44b | ⭐⭐ TRS Yucatán Hotel (searched by visitors) | riviera-maya | |
+| 44c | ⭐⭐ Impression Isla Mujeres by Secrets (searched by visitors) | isla-mujeres | |
 | 45 | ⭐ Grand Hyatt Playa del Carmen | playa-del-carmen | ✅ added as `devossion-by-live-aqua-playa-del-carmen` (renamed Devossion by Live Aqua, Oct 2025) |
 | 46 | ⭐ Paradisus Playa del Carmen | playa-del-carmen | ✅ added as `paradisus-playa-del-carmen` |
 | 47 | ⭐ Thompson Playa del Carmen | playa-del-carmen | ✅ added as `hyatt-centric-playa-del-carmen` (renamed Hyatt Centric, 2024) |
