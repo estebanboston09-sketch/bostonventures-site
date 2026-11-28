@@ -110,10 +110,10 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
    - `dining` items can have a `note`: buffet / à la carte / reservations needed / extra cost.
    - Check that every review/booking URL is for this exact hotel (names like Royalton CHIC vs Royalton Suites get mixed up).
    Leave out anything you can't confirm, and add each page you used to `sources`. Beach type, seaweed, distances, transfer price and the FAQ are worked out automatically from `location` and `area`, so every hotel needs an accurate `location` pin.
-7. **Backfill:** each night, also fill the missing `extras` fields above (including the new ones: pools, activities, spa, wifi, beachReality, walkable, bestRooms, avoidRooms, built) and `ratings` for the next 10 hotels already on the site that don't have them yet, reviewed hotels included (never touch Esteban's `review` scores or text). Put them on the same `hoteles/<YYYY-MM-DD>` branch.
-8. Every new hotel has `needsReview: true`. `bestFor` only from facts (adults-only → adults-only, kids club → families, etc.).
-9. Build must pass. Commit them all on one branch `hoteles/<YYYY-MM-DD>` and push only that branch. In the nightly message, list the new hotel names and say: "Reply OK hotels to publish them."
-10. On "OK hotels": set `needsReview: false` on that batch's hotels (Esteban's approval is the review; this makes them visible to Google and the AI chat), then merge into main and push.
+7. **Backfill:** each night, also fill the missing `extras` fields above (including the new ones: pools, activities, spa, wifi, beachReality, walkable, bestRooms, avoidRooms, built) and `ratings` for the next 10 hotels already on the site that don't have them yet, reviewed hotels included (never touch Esteban's `review` scores or text). Commit them with the batch.
+8. Every new hotel has `needsReview: false` (Esteban, 2026-11-28: hotels publish automatically). `bestFor` only from facts (adults-only → adults-only, kids club → families, etc.).
+9. Build must pass and 2–3 new hotel pages must render (Playwright). Commit and push straight to `main`: hotels are published automatically (Esteban approved this on 2026-11-28). Leave out any hotel whose facts or URLs you could not confirm. In the nightly message, list the new hotel names with their live links and say Esteban can ask to fix or remove any.
+10. If Esteban asks to fix or remove a hotel, do it on main and push.
 
 ### Hotel list (in order)
 | # | Hotel | Area | Status |
@@ -211,4 +211,4 @@ Rows 57–86 were added on 2026-11-27 (list ran low): Cancún-area resorts first
 
 1. Search the news for the latest SEMA Quintana Roo "Semáforo del Sargazo" (zona norte y sur). Use only reports that name beaches and levels.
 2. If it is newer than `REPORT.date` in `src/data/sargassum.ts`, update `REPORT` (date and counts) and each beach's `level`. Never guess a level; keep the old one if a beach is not named, and do not add pins without a known location.
-3. Commit it on the same `hoteles/<YYYY-MM-DD>` branch as the hotel batch (never straight to `main`), and mention the new report date in the nightly message so Esteban approves it with "OK hotels".
+3. Build, then commit and push it to `main` with the hotel batch (published automatically), and mention the new report date in the nightly message.
