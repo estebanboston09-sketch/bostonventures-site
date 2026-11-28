@@ -18,7 +18,7 @@ extras: {"rooms": ["Rooms and suites in two circular towers, some with balconies
 officialUrl: "https://es.krystal-hotels.com/hotel-krystal-grand-cancun-en-cancun/"
 photos: [{"src": "https://es.krystal-hotels.com/media/uploads/gcontent/gallery/aerial-grand-cancun.jpg?q=pr:sharp/rs:fill/w:500/h:500/f:jpg", "alt": "Krystal Grand Cancún All Inclusive: official photo", "credit": "Photo: Krystal Grand Cancún All Inclusive", "creditUrl": "https://es.krystal-hotels.com/hotel-krystal-grand-cancun-en-cancun/"}]
 ratings: [{"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 11649, "rank": "#43 of 252 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-d155818", "checked": "Nov 2026"}, {"site": "Expedia", "score": 7.2, "outOf": 10, "count": 1013, "url": "https://www.expedia.ie/Cancun-Hotels-Krystal-Grand-Cancun.h57240936.Hotel-Information", "checked": "Nov 2026"}]
-needsReview: true
+needsReview: false
 factsChecked: "2026-11"
 sources: [{"url": "https://es.krystal-hotels.com/hotel-krystal-grand-cancun-en-cancun/", "checked": "2026-11"}, {"url": "https://en.krystalgrand-cancun.com/", "checked": "2026-11"}, {"url": "https://en.krystalgrand-cancun.com/location-contact/", "checked": "2026-11"}, {"url": "https://www.sunwing.ca/en/hotel/mexico/cancun/krystal-altitude-cancun", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d155818", "checked": "2026-11"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Krystal-Grand-Cancun.h57240936.Hotel-Information", "checked": "2026-11"}]
 ---

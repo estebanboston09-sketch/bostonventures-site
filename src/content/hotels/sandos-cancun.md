@@ -22,6 +22,6 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 10370, "ran
 officialUrl: "https://www.sandos.com/sandos-cancun"
 photos: [{"src": "https://www.sandos.com/sites/default/files/styles/original_image/public/2023-11/Sandos_Cancun_Main_Image%20%283%29.jpg?itok=2MbJjvg9", "alt": "Sandos Cancún: official photo", "credit": "Photo: Sandos Cancún", "creditUrl": "https://www.sandos.com/sandos-cancun"}]
 factsChecked: "2026-11"
-needsReview: true
+needsReview: false
 sources: [{"url": "https://www.sandos.com/sandos-cancun", "checked": "2026-11"}, {"url": "https://www.expedia.com/Cancun-Hotels-Sandos-Cancun-All-Inclusive.h4892414.Hotel-Information", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d2554709", "checked": "2026-11"}, {"url": "https://www.resortpass.com/hotels/sandos-cancun?date=2026-11-21", "checked": "2026-11"}, {"url": "https://aroundus.com/p/171466678-sandos-cancun", "checked": "2026-11"}, {"url": "https://mapcarta.com/32115464", "checked": "2026-11"}]
 ---

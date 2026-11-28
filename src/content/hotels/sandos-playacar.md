@@ -20,7 +20,7 @@ extras: {"rooms": ["819 rooms in several sections: family, Select Club adults-on
 ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 26799, "rank": "#60 of 314 hotels in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-d153378", "checked": "Nov 2026"}, {"site": "Expedia", "score": 7.8, "outOf": 10, "count": 1331, "url": "https://www.expedia.co.uk/Playa-Del-Carmen-Hotels-Sandos-Playacar-All-Inclusive.h892167.Hotel-Information", "checked": "Nov 2026"}]
 photos: [{"src": "https://www.sandos.com/sites/default/files/2023-10/Sandos_Playacar_Playa_Sports_06-min%20%281%29.jpg", "alt": "Sandos Playacar: official photo", "credit": "Photo: Sandos Playacar", "creditUrl": "https://www.sandos.com/sandos-playacar/faq-sandos-playacar"}]
 officialUrl: "https://www.sandos.com/sandos-playacar/faq-sandos-playacar"
-needsReview: true
+needsReview: false
 factsChecked: "2026-11"
 sources: [{"url": "https://www.sandos.com/sandos-playacar/faq-sandos-playacar", "checked": "2026-11"}, {"url": "https://sandos.com/sandos-playacar/restaurants", "checked": "2026-11"}, {"url": "https://www.sandos.com/node/29", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d153378", "checked": "2026-11"}, {"url": "https://www.expedia.co.uk/Playa-Del-Carmen-Hotels-Sandos-Playacar-All-Inclusive.h892167.Hotel-Information", "checked": "2026-11"}]
 ---

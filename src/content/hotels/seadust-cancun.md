@@ -19,7 +19,7 @@ extras: {"rooms": ["Deluxe, premium, oceanfront, Grand Master and Prestige suite
 officialUrl: "https://www.seadustcancun.com"
 photos: [{"src": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/2099/home-intro-pic-left.webp", "alt": "Seadust Cancún Beach Resort: official photo", "credit": "Photo: Seadust Cancún Beach Resort", "creditUrl": "https://www.seadustcancun.com"}, {"src": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/2099/home-ig-2.webp", "alt": "Seadust Cancún Beach Resort: official photo", "credit": "Photo: Seadust Cancún Beach Resort", "creditUrl": "https://www.seadustcancun.com"}, {"src": "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/2099/home-ig-6.webp", "alt": "Seadust Cancún Beach Resort: official photo", "credit": "Photo: Seadust Cancún Beach Resort", "creditUrl": "https://www.seadustcancun.com"}]
 ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 8161, "rank": "#78 of 252 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-d634235", "checked": "Nov 2026"}, {"site": "Expedia", "score": 7.4, "outOf": 10, "count": 3300, "url": "https://www.expedia.ie/Cancun-Hotels-Seadust-Cancun-All-Inclusive-Family-Resort.h1579645.Hotel-Information", "checked": "Nov 2026"}]
-needsReview: true
+needsReview: false
 factsChecked: "2026-11"
 sources: [{"url": "https://www.seadustcancun.com", "checked": "2026-11"}, {"url": "https://www.seadustcancun.com/gastronomy/", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d634235", "checked": "2026-11"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Seadust-Cancun-All-Inclusive-Family-Resort.h1579645.Hotel-Information", "checked": "2026-11"}]
 ---

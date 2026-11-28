@@ -20,6 +20,6 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 18612, "ran
 officialUrl: "https://www.melia.com/en/hotels/mexico/playa-del-carmen/paradisus-playa-del-carmen"
 photos: [{"src": "https://dam.melia.com/melia/file/43oqbwbENSsTand5uAvp.jpg", "alt": "Paradisus Playa del Carmen: official photo", "credit": "Photo: Paradisus Playa del Carmen", "creditUrl": "https://www.melia.com/en/hotels/mexico/playa-del-carmen/paradisus-playa-del-carmen"}]
 factsChecked: "2026-11"
-needsReview: true
+needsReview: false
 sources: [{"url": "https://www.melia.com/en/hotels/mexico/playa-del-carmen/paradisus-playa-del-carmen", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d2299038", "checked": "2026-11"}, {"url": "https://www.expedia.co.uk/Playa-Del-Carmen-Hotels-Paradisus-Playa-Del-Carmen-La-Esmeralda-All-Inclusive.h4488514.Hotel-Information", "checked": "2026-11"}, {"url": "https://forbestravelguide.com/hotels/riviera-maya-mexico/paradisus-playa-del-carmen", "checked": "2026-11"}, {"url": "https://mapcarta.com/29103286", "checked": "2026-11"}]
 ---

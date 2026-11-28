@@ -19,7 +19,7 @@ extras: {"rooms": ["Rooms are spread across two-storey villas, each with a conci
 ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 10702, "rank": "#70 of 314 hotels in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-d153142", "checked": "Nov 2026"}, {"site": "Expedia", "score": 8.6, "outOf": 10, "count": 1015, "url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Royal-Hideaway-Playacar-All-Inclusive-Adults-Only.h470879.Hotel-Information", "checked": "Nov 2026"}]
 officialUrl: "https://barcelo.com/en-ww/royal-hideaway-playacar"
 photos: [{"src": "https://images.pexels.com/photos/16147201/pexels-photo-16147201.jpeg?auto=compress&cs=tinysrgb&w=1280", "alt": "Beachfront resort in Playa del Carmen (area photo)", "credit": "Willian Justen de Vasconcellos / Pexels", "creditUrl": "https://www.pexels.com/photo/aerial-photo-of-a-sea-beach-16147201/", "license": "Pexels License", "area": true}]
-needsReview: true
+needsReview: false
 factsChecked: "2026-11"
 sources: [{"url": "https://barcelo.com/en-ww/royal-hideaway-playacar", "checked": "2026-11"}, {"url": "https://www.barcelo.com/en-us/royal-hideaway-playacar/cuisine/", "checked": "2026-11"}, {"url": "https://www.barcelo.com/en-ie/royal-hideaway-playacar/rooms/", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d153142", "checked": "2026-11"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Royal-Hideaway-Playacar-All-Inclusive-Adults-Only.h470879.Hotel-Information", "checked": "2026-11"}, {"url": "https://www.cvent.com/venues/playa-del-carmen/resort/royal-hideaway-playacar/venue-b13bb53e-118e-4f38-9e13-9cf868b5fdeb", "checked": "2026-11"}]
 ---

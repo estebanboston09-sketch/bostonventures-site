@@ -19,7 +19,7 @@ extras: {"rooms": ["Oceanfront palapa bungalows, garden-view rooms, penthouses a
 ratings: [{"site": "TripAdvisor", "score": 4.6, "outOf": 5, "count": 4623, "rank": "#88 of 310 hotels in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-d156853", "checked": "Nov 2026"}, {"site": "Expedia", "score": 8.8, "outOf": 10, "count": 1001, "url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Mahekal-Beach-Front-Resort-Spa.h992175.Hotel-Information", "checked": "Nov 2026"}]
 officialUrl: "https://www.mahekalbeachresort.com/"
 photos: [{"src": "https://images.pexels.com/photos/16147202/pexels-photo-16147202.jpeg?auto=compress&cs=tinysrgb&w=1280", "alt": "Playa del Carmen beachfront from the air (area photo)", "credit": "Willian Justen de Vasconcellos / Pexels", "creditUrl": "https://www.pexels.com/photo/city-on-sea-shore-16147202/", "license": "Pexels License", "area": true}]
-needsReview: true
+needsReview: false
 factsChecked: "2026-11"
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d156853-Reviews-Mahekal_Beach_Resort-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-11"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Mahekal-Beach-Front-Resort-Spa.h992175.Hotel-Information", "checked": "2026-11"}, {"url": "https://www.hotels.com/ho326731/mahekal-beach-front-resort-spa-playa-del-carmen-mexico/", "checked": "2026-11"}, {"url": "https://playadelcarmen.com/hotels/mahekal-beach-resort", "checked": "2026-11"}, {"url": "https://www.luxurytravelmagazine.com/news-articles/mahekal-beach-resort-completes-3-year-renovation", "checked": "2026-11"}, {"url": "https://www.resortpass.com/hotels/mahekal-beach-resort", "checked": "2026-11"}]
 ---

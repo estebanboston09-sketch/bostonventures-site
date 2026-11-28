@@ -20,6 +20,6 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 20991, "ran
 officialUrl: "https://www.clubmed.us/r/cancun/y"
 photos: [{"src": "https://assets.dream.clubmed/pm_7531_969_969708-ksausm3c0s-swhr.jpg", "alt": "Club Med Cancún: official photo", "credit": "Photo: Club Med Cancún", "creditUrl": "https://www.clubmed.us/r/cancun/y"}, {"src": "https://assets.dream.clubmed/pm_7531_255_255280-uepf2a4hwx-swhr.jpg", "alt": "Club Med Cancún: official photo", "credit": "Photo: Club Med Cancún", "creditUrl": "https://www.clubmed.us/r/cancun/y"}]
 factsChecked: "2026-11"
-needsReview: true
+needsReview: false
 sources: [{"url": "https://www.clubmed.us/r/cancun-yucatan/y", "checked": "2026-11"}, {"url": "https://www.clubmed.us/r/cancun/y", "checked": "2026-11"}, {"url": "https://www.clubmed.us/d/mexico/cancun", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d152890", "checked": "2026-11"}, {"url": "https://www.resortpass.com/hotels/club-med-cancun?date=2026-11-21", "checked": "2026-11"}, {"url": "https://mapcarta.com/N4374970089", "checked": "2026-11"}, {"url": "https://mapstr.com/place/2H12UNuFE7g/club-med-cancun-yucatan-hotel-restaurant-plage-club_med-bar", "checked": "2026-11"}]
 ---

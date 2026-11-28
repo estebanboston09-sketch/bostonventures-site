@@ -19,7 +19,7 @@ extras: {"rooms": ["286 rooms: Superior, Superior Premium, Superior Studio, Fami
 ratings: [{"site": "TripAdvisor", "score": 4.0, "outOf": 5, "count": 11623, "rank": "#84 of 314 hotels in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-d153965", "checked": "Nov 2026"}, {"site": "Expedia", "score": 7.8, "outOf": 10, "count": 1007, "url": "https://expedia.com/Playa-Del-Carmen-Hotels-Allegro-Playacar-All-Inclusive.h328185.Hotel-Information", "checked": "Nov 2026"}]
 officialUrl: "https://www.barcelo.com/en-us/allegro-playacar/"
 photos: [{"src": "https://images.pexels.com/photos/16146953/pexels-photo-16146953.jpeg?auto=compress&cs=tinysrgb&w=1280", "alt": "Resort pools on the Playa del Carmen shore (area photo)", "credit": "Willian Justen de Vasconcellos / Pexels", "creditUrl": "https://www.pexels.com/photo/swimming-pools-in-holiday-resort-on-sea-shore-16146953/", "license": "Pexels License", "area": true}]
-needsReview: true
+needsReview: false
 factsChecked: "2026-11"
 sources: [{"url": "https://www.barcelo.com/en-us/allegro-playacar/", "checked": "2026-11"}, {"url": "https://barcelo.com/en-gb/allegro-playacar", "checked": "2026-11"}, {"url": "https://www.barcelo.com/en-us/allegro-hotels/hotels/mexico/riviera-maya/allegro-playacar/offers", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d153965", "checked": "2026-11"}, {"url": "https://expedia.com/Playa-Del-Carmen-Hotels-Allegro-Playacar-All-Inclusive.h328185.Hotel-Information", "checked": "2026-11"}]
 ---
