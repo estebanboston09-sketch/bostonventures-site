@@ -1,4 +1,5 @@
 ---
+import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { AFFILIATE } from '../../lib/site';
 // Price ranges below come from the sources listed at the bottom of the page (checked Nov 2026).
@@ -88,6 +89,11 @@ const CHECKS = [
     </section>
 
     <p class="text-xs text-ink/50">Ranges checked November 2026 from: Mexico News Daily (ADO bus), How is the Sargassum and The Better Vacation (shuttles, private transfers and airport taxis), AAA TripCanvas transfer listings (private transfer prices), Welcome Pickups (Uber fares), AFAR, The Cancún Sun and Travel Binger (tipping, PROFECO warning). Exchange rate from open.er-api.com. Prices change — use these as a guide, not a guarantee.</p>
+    <NextSteps from="fair-prices" steps={[
+      ['/guides/cancun-airport', '✈️', 'Airport guide', 'Terminals, transfers and what to skip'],
+      ['/tools/trip-planner', '🗓️', 'Plan my days', 'A day-by-day plan in a minute'],
+      ['/tools/hotel-match', '🏨', 'Find my hotel', '6 questions, your 10 best matches'],
+    ]} />
   </div>
   <script id="checks" type="application/json" set:html={JSON.stringify(CHECKS)} />
 </Base>

@@ -31,6 +31,7 @@
   .bv-msg.typing { opacity: .6; }
 </style>
 <script>
+  import { findHotels, norm } from '../lib/fuzzy';
   const $ = (id: string) => document.getElementById(id)!;
   const panel = $('bv-chat-panel'), openBtn = $('bv-chat-open'), log = $('bv-chat-log'), input = $('bv-chat-input') as HTMLInputElement;
   // Keep the conversation (and open/closed state) while the visitor moves between pages.
@@ -41,6 +42,14 @@
   const msgs: { role: 'user' | 'assistant'; content: string }[] = Array.isArray(saved?.msgs) ? saved.msgs : [];
   if (msgs.length && msgs[msgs.length - 1].role === 'user') msgs.pop(); // question left without an answer
   let busy = false;
+  type HN = { s: string; name: string; area: string; g: number | null; m: number | null };
+  let names: Promise<HN[]> | null = null;
+  const hotelFor = async (q: string) => {
+    if (q.length > 60) return null;
+    try { names ??= fetch('/hotel-names.json').then((r) => r.json()); return findHotels(q, await names); } catch { return null; }
+  };
+  const BRANDS = /\b(riu|hyatt|ziva|zilara|secrets|dreams|breathless|impression|iberostar|barcelo|palace|royalton|hilton|marriott|hard rock|excellence|finest|sandos|live aqua|club med|trs|grand|oasis|krystal|fiesta americana|paradisus|hotel|resort)\b/;
+  const looksLikeHotel = (q: string) => q.split(/\s+/).length <= 5 && BRANDS.test(norm(q));
   const ph = () => (window as any).posthog;
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
   const md = (s: string) => esc(s.replace(/^\s*[*-]\s+/gm, '• ').replace(/\n{3,}/g, '\n\n'))
@@ -68,7 +77,25 @@
     busy = true; $('bv-chat-sugg')?.remove();
     add('me', esc(q)); msgs.push({ role: 'user', content: q }); save();
     const t = add('bot typing', 'Thinking…');
-    ph()?.capture?.('chat_question', { question: q.slice(0, 300), page: location.pathname });
+    // People often type just a hotel name ("riu dumar"). Answer those instantly with a link to the hotel page.
+    const hits = (await hotelFor(q)) ?? [];
+    const hit = hits.length === 1 ? hits[0] : null;
+    ph()?.capture?.('chat_question', { question: q.slice(0, 300), page: location.pathname, matched_hotel: hits.map((h) => h.s).join(',') || null });
+    if (hits.length > 1 && hits.length <= 8) {
+      const a = `I have ${hits.length} hotels that match:\n${hits.map((h) => `• [${h.name}](/hotels/${h.s}) (${h.area})${h.g != null ? ` · guests ${h.g.toFixed(1)}/10` : ''}`).join('\n')}\n\n[Compare them side by side](/hotels/compare?h=${hits.slice(0, 3).map((h) => h.s).join(',')})`;
+      t.className = 'bv-msg bot'; t.innerHTML = md(a);
+      msgs.push({ role: 'assistant', content: a }); save(); busy = false;
+      return;
+    }
+    if (hit) {
+      const score = hit.m != null ? `My score from my stay: **${hit.m}/10**. ` : '';
+      const guests = hit.g != null ? `Guest score from the big review sites: **${hit.g.toFixed(1)}/10**.` : '';
+      const a = `**${hit.name}** (${hit.area}). ${score}${guests}\n\n[See everything about ${hit.name}](/hotels/${hit.s}): pools, beach, restaurants, best rooms and what guests say.\n[Compare it with other hotels](/hotels/compare?h=${hit.s})\n\nOr ask me anything specific about it.`;
+      t.className = 'bv-msg bot'; t.innerHTML = md(a);
+      msgs.push({ role: 'assistant', content: a }); save(); busy = false;
+      return;
+    }
+    if (looksLikeHotel(q)) ph()?.capture?.('hotel_not_found', { q: q.slice(0, 80), page: 'chat' });
     try {
       const r = await fetch('/api/chat', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ messages: msgs.slice(-6) }) });
       const d = await r.json();

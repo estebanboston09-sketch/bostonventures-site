@@ -1,4 +1,5 @@
 ---
+import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { AREAS } from '../../lib/site';
@@ -52,6 +53,11 @@ const hotels = (await getCollection('hotels'))
     </div>
     <p id="empty" class="mt-10 text-center text-ink/60">Pick at least 2 hotels to compare them.</p>
     <div id="out" class="mt-8 hidden overflow-x-auto pb-4"></div>
+    <NextSteps from="compare" title="Still deciding?" class="next-after" steps={[
+      ['/tools/hotel-match', '🎯', 'Find my match', '6 questions, your 10 best hotels'],
+      ['/tools/trip-planner', '🗓️', 'Plan my days', 'A day-by-day plan from your hotel'],
+      ['/guides/cancun-airport', '✈️', 'Airport to hotel', 'How to get there without the hassle'],
+    ]} />
   </div>
   <script id="hotel-data" type="application/json" set:html={JSON.stringify(hotels)} />
 </Base>
@@ -63,20 +69,20 @@ const hotels = (await getCollection('hotels'))
   .cmp .win { background: rgb(255 213 74 / .22); }
 </style>
 <script>
+  import { norm, wordMatches } from '../../lib/fuzzy';
   type H = { id: string; name: string; area: string; ai: boolean; adults: boolean; price: number; priceText: string; overall: number | null; scores: { label: string; value: number }[]; verdict: string; reviewed: boolean; bestFor: string[]; airport: number | null; img: string | null;
     guest: number | null; guestCount: number; guestParts: string[]; built: string; pools: string[]; beach: string[]; kids: string[]; spa: string[]; walk: string[]; wifi: string; bestRoom: string[]; avoidRoom: string[]; restaurants: number; love: string[]; watch: string[]; guestSummary: string };
   const ALL: H[] = JSON.parse(document.getElementById('hotel-data')!.textContent!);
   const picked: string[] = [];
   const out = document.getElementById('out')!, chosen = document.getElementById('chosen')!, results = document.getElementById('results')!;
   const search = document.getElementById('search') as HTMLInputElement;
-  const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
   function list() {
     const q = norm(search.value.trim());
     const pool = ALL.filter((h) => !picked.includes(h.id));
     const words = q.split(/\s+/).filter(Boolean);
     const hits = words.length
-      ? pool.filter((h) => { const t = norm(`${h.name} ${h.area} ${h.bestFor.join(' ')} ${h.adults ? 'adults only' : ''} ${h.ai ? 'all inclusive' : ''}`); return words.every((w) => t.includes(w)); })
+      ? pool.filter((h) => { const t = norm(`${h.name} ${h.area} ${h.bestFor.join(' ')} ${h.adults ? 'adults only' : ''} ${h.ai ? 'all inclusive' : ''}`); return words.every((w) => wordMatches(w, t)); })
       : pool.filter((h) => h.reviewed);
     const shown = hits.slice(0, 8);
     results.innerHTML = (words.length ? '' : '<p class="text-xs font-semibold text-ink/50">Hotels I reviewed — or type to search all</p>') +

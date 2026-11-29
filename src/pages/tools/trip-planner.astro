@@ -1,4 +1,5 @@
 ---
+import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { TOURS, INTEREST_LABELS } from '../../data/tours';
 import { AFFILIATE } from '../../lib/site';
@@ -107,6 +108,11 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
         </div>
       </div>
     </section>
+    <NextSteps from="trip-planner" steps={[
+      ['/tools/tour-finder', '🐋', 'Find tours', 'The ones worth it, and the ones to skip'],
+      ['/tools/fair-prices', '💵', 'Fair prices', 'What taxis, tours and tips should cost'],
+      ['/hotels/compare', '⚖️', 'Compare hotels', 'Side by side, with guest scores'],
+    ]} />
   </div>
   <script id="tour-data" type="application/json" set:html={JSON.stringify(TOURS)} />
   <script id="plan-data" type="application/json" set:html={JSON.stringify({ hotels: hotelList, guide: AREA_GUIDE, beaches, report: REPORT.date, months: MONTHS, extras: tourExtras })} />

@@ -117,7 +117,7 @@ const phToken = ANALYTICS.posthogToken;
           const v = el.closest<HTMLElement>('[data-play-at]');
           if (v) posthog.capture('video_play', { at_second: Number(v.dataset.playAt), page: location.pathname });
           const t = el.closest<HTMLElement>('[data-track]');
-          if (t) posthog.capture(t.dataset.track!, { label: (t.textContent || '').trim().slice(0, 80), page: location.pathname });
+          if (t) posthog.capture(t.dataset.track!, { label: (t.textContent || '').trim().slice(0, 80), page: location.pathname, to: t.getAttribute('href') || undefined });
         }, { capture: true });
       }
     </script>

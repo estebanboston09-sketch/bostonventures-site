@@ -29,6 +29,12 @@ const areaPick = ['hotel-zone', 'playa-del-carmen', 'south-cancun', 'costa-mujer
         <a href="/tools/trip-planner" class="btn-sun">Plan my trip — free</a>
         <a href="/tools/hotel-match" class="btn-ghost-dark">Find my hotel</a>
       </div>
+      <div class="relative mt-6 max-w-xl">
+        <label for="home-hotel" class="text-sm font-semibold text-white/80">Already have a hotel in mind?</label>
+        <input id="home-hotel" type="search" autocomplete="off" class="field mt-1 w-full text-ink" placeholder={`🔎 Search ${hotelCount} hotels, e.g. "Riu" or "Hyatt"`} aria-controls="home-hotel-dd" />
+        <div id="home-hotel-dd" class="absolute inset-x-0 top-full z-30 mt-1 hidden max-h-80 overflow-y-auto rounded-xl bg-white p-1 text-ink shadow-2xl ring-1 ring-navy/10" role="listbox"></div>
+      </div>
+      <script id="home-hotels" type="application/json" set:html={JSON.stringify(hotels.map((h) => ({ s: h.id, n: h.data.name, a: AREAS[h.data.area]?.label ?? '' })))} />
       <dl class="mt-10 grid max-w-3xl grid-cols-2 gap-x-10 gap-y-4 sm:grid-cols-4">
         <div><dt class="text-xs font-bold uppercase tracking-widest text-teal">Hotels reviewed</dt><dd class="font-serif text-4xl font-bold"><span class="countup" data-to={reviewedCount}>0</span></dd></div>
         <div><dt class="text-xs font-bold uppercase tracking-widest text-teal">Tours</dt><dd class="font-serif text-4xl font-bold"><span class="countup" data-to={tourCount}>0</span></dd></div>
@@ -108,6 +114,26 @@ const areaPick = ['hotel-zone', 'playa-del-carmen', 'south-cancun', 'costa-mujer
       <a href={SITE.youtubeSubscribe} target="_blank" rel="noopener" class="btn bg-[#ff0033] text-white hover:brightness-110">Subscribe to BostonVentures</a>
     </div>
   </section>
+  <script>
+    import { fuzzyMatch } from '../lib/fuzzy';
+    const H: { s: string; n: string; a: string }[] = JSON.parse(document.getElementById('home-hotels')!.textContent!);
+    const inp = document.getElementById('home-hotel') as HTMLInputElement, dd = document.getElementById('home-hotel-dd')!;
+    const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    let miss: any;
+    inp.addEventListener('input', () => {
+      const q = inp.value.trim();
+      clearTimeout(miss);
+      if (q.length < 2) { dd.classList.add('hidden'); return; }
+      const hits = H.filter((h) => fuzzyMatch(q, `${h.n} ${h.a}`)).slice(0, 8);
+      dd.innerHTML = hits.length
+        ? hits.map((h) => `<a href="/hotels/${h.s}" class="block rounded-lg px-3 py-2 hover:bg-sand" data-track="home_hotel_search_pick"><b class="text-navy">${esc(h.n)}</b> <span class="text-sm text-ink/50">· ${esc(h.a)}</span></a>`).join('')
+        : `<p class="px-3 py-2 text-sm text-ink/70">"${esc(q)}" isn't on the site yet. New hotels go up every night. <a class="font-semibold underline" href="/tools/hotel-match">Find similar hotels →</a></p>`;
+      dd.classList.remove('hidden');
+      if (!hits.length && q.length >= 3) miss = setTimeout(() => (window as any).posthog?.capture?.('hotel_not_found', { q, page: 'home' }), 1500);
+    });
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); (dd.querySelector('a') as HTMLAnchorElement | null)?.click(); } });
+    document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('#home-hotel, #home-hotel-dd')) dd.classList.add('hidden'); });
+  </script>
 </Base>
 <script>
   const words = [...document.querySelectorAll<HTMLElement>('.rotator > span')];

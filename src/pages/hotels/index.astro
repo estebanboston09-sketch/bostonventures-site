@@ -52,6 +52,7 @@ const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h
   </section>
 </Base>
 <script>
+  import { fuzzyMatch } from '../../lib/fuzzy';
   const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
   const cards = [...document.querySelectorAll<HTMLElement>('[data-hotel]')];
   const params = new URLSearchParams(location.search);
@@ -62,7 +63,7 @@ const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h
     let n = 0;
     cards.forEach((c) => {
       const d = c.dataset;
-      const ok = (!q || d.name!.includes(q)) && (!area || d.city === area) &&
+      const ok = (!q || fuzzyMatch(q, d.name!)) && (!area || d.city === area) &&
         (!who || (who === 'adults' ? d.adults === '1' : d.adults === '0')) &&
         (!plan || (plan === 'ai' ? d.ai === '1' : d.ai === '0')) && (!rev || d.reviewed === '1');
       c.style.display = ok ? '' : 'none'; if (ok) n++;

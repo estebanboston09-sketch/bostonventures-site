@@ -1,4 +1,5 @@
 ---
+import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { AREAS, CITIES, cityOf } from '../../lib/site';
@@ -46,6 +47,11 @@ const placeLabels: Record<string, string> = { ...CITIES, 'hotel-zone': 'the Canc
       <ol id="list" class="mt-5 space-y-4"></ol>
       <div id="more-wrap" class="mt-4"></div>
       <p class="mt-6 text-sm text-ink/60">Matches use each hotel's type (adults-only, all-inclusive, area) and what it's best for. Hotels marked ★ are reviewed on my YouTube channel. <a class="font-semibold underline" href="/hotels">Browse all hotels</a>.</p>
+      <NextSteps from="hotel-match" title="Next: plan around your hotel" steps={[
+        ['/hotels/compare', '⚖️', 'Compare your top 3', 'Side by side: beach, food, guest scores'],
+        ['/tools/trip-planner', '🗓️', 'Plan my days', 'A day-by-day plan from your hotel'],
+        ['/tools/tour-finder', '🐋', 'Find tours', 'What to do, and what to skip'],
+      ]} />
     </div>
   </div>
   <script id="hotel-data" type="application/json" set:html={JSON.stringify({ hotels, places, placeLabels })} />
@@ -80,6 +86,7 @@ const placeLabels: Record<string, string> = { ...CITIES, 'hotel-zone': 'the Canc
   el('options').addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest('button'); if (!b) return;
     ans[Q[i].k] = b.dataset.v!;
+    (window as any).posthog?.capture?.('hotel_match_step', { step: i + 1, question: Q[i].k, answer: b.dataset.v });
     if (i < Q.length - 1) { i++; draw(); } else results();
   });
   el('back').addEventListener('click', () => { if (i) { i--; draw(); } });
@@ -112,6 +119,7 @@ const placeLabels: Record<string, string> = { ...CITIES, 'hotel-zone': 'the Canc
   function results() {
     const ranked = HOTELS.map(score).filter((x): x is NonNullable<ReturnType<typeof score>> => !!x).sort((a, b) => b.s - a.s);
     shownCount = 10; lastRanked = ranked;
+    (window as any).posthog?.capture?.('hotel_match_results', { ...ans, results: ranked.length, top: ranked.slice(0, 3).map((r) => r.h.id) });
     el('quiz').classList.add('hidden'); el('results').classList.remove('hidden');
     const label = (k: string) => (Q.find((q) => q.k === k)!.o as [string, string][]).find(([v]) => v === ans[k])?.[1];
     const nIn = ranked.filter((r) => inPlace(r.h)).length;

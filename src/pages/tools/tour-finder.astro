@@ -1,4 +1,5 @@
 ---
+import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { TOURS, INTEREST_LABELS } from '../../data/tours';
 ---
@@ -40,6 +41,11 @@ import { TOURS, INTEREST_LABELS } from '../../data/tours';
       <div id="season" class="space-y-2"></div>
       <p id="hint" class="card p-6 text-ink/60">Pick at least one interest to see your tours.</p>
       <ol id="list" class="space-y-4"></ol>
+      <NextSteps from="tour-finder" title="Next: fit them into your trip" steps={[
+        ['/tools/trip-planner', '🗓️', 'Plan my days', 'Put these tours into a day-by-day plan'],
+        ['/tools/best-time', '🌤️', 'Best time to go', 'Weather, crowds and whale shark season'],
+        ['/tools/hotel-match', '🏨', 'Find my hotel', 'Stay close to the tours you want'],
+      ]} />
     </div>
   </div>
   <script id="tour-data" type="application/json" set:html={JSON.stringify(TOURS)} />
