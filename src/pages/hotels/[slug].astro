@@ -305,6 +305,7 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
         </div>
         <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-ghost mt-2 w-full text-sm">Book airport transfer</a>
         <a href={`/hotels/compare?h=${[hotel.id, ...similar.slice(0, 1).map((x) => x.id)].join(',')}`} class="btn-ghost mt-2 w-full text-sm">⚖️ Compare with similar</a>
+        {d.location && <a href={`/map?h=${hotel.id}`} class="btn-ghost mt-2 w-full text-sm">📍 See it on the map with beaches and tours</a>}
       </div></div>
       </section>
 
