@@ -6,6 +6,7 @@ import Disclosure from '../../components/Disclosure.astro';
 import LiteYouTube from '../../components/LiteYouTube.astro';
 import { TOURS, INTEREST_LABELS } from '../../data/tours';
 import { AFFILIATE } from '../../lib/site';
+import { TOUR_INFO, BEFORE_YOU_BOOK } from '../../data/tourInfo';
 import { MONTHS } from '../../lib/tourMatch';
 import { GUIDE_DESTS, privateForDests, DEST_LABELS, GUIDE_PRIMARY, privateBySlug, placeFacts } from '../../data/privateTours';
 export function getStaticPaths() { return TOURS.map((t) => ({ params: { slug: t.slug }, props: { t } })); }
@@ -15,6 +16,11 @@ const primaryRef = GUIDE_PRIMARY[t.slug];
 const primary = primaryRef ? privateBySlug(primaryRef.slug) : undefined;
 const photos = primary?.photos ?? [];
 const facts = primary ? placeFacts(primary) : null;
+const info = TOUR_INFO[t.slug];
+const rating = info?.ratings?.[0];
+const checkedText = info ? new Date(info.checked + '-15').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : '';
+const bring = [...new Set([...(info?.bring ?? []), ...(facts?.bring ?? [])])];
+const beforeBook = [...new Set(t.interests.flatMap((i) => BEFORE_YOU_BOOK[i] ?? []))].slice(0, 5);
 const money = (n: number) => '$' + n.toFixed(2).replace(/\.00$/, '');
 const related = TOURS.filter((x) => x.slug !== t.slug && x.interests.some((i) => t.interests.includes(i))).slice(0, 3);
 const season = t.months ? `${MONTHS[t.months[0] - 1]} to ${MONTHS[t.months[t.months.length - 1] - 1]}` : 'All year';
@@ -23,7 +29,9 @@ const faq = [
   { q: 'Is it good for kids?', a: t.kids === 'great' ? 'Yes — this is one of the easiest outings with kids.' : t.kids === 'ok' ? 'Usually yes for kids who are comfortable with the activity. Check age limits when you book.' : 'Not really — this one is meant for adults.' },
   { q: 'When is the best time to go?', a: t.months ? `It's seasonal: roughly ${season}.` : 'It runs all year. Go early in the day to beat the heat and the crowds.' },
 ];
-if (facts?.bring.length) faq.push({ q: `What should I bring to ${t.name}?`, a: facts.bring.join('. ') + '.' });
+if (bring.length) faq.push({ q: `What should I bring to ${t.name}?`, a: bring.join('. ') + '.' });
+if (info?.timeNeeded) faq.push({ q: 'How much time do I need there?', a: info.timeNeeded + '.' });
+if (rating) faq.push({ q: `What do other travelers think of ${rating.label}?`, a: `It has ${rating.score} out of 5 on ${rating.site} from ${rating.count.toLocaleString('en-US')} reviews (checked ${checkedText}).` + (info?.love?.[0] ? ` People love: ${info.love[0].charAt(0).toLowerCase() + info.love[0].slice(1)}.` : '') + (info?.watch?.[0] ? ` The most common complaint: ${info.watch[0].charAt(0).toLowerCase() + info.watch[0].slice(1)}.` : '') });
 const closing = facts?.notes.find((n) => /close/i.test(n));
 if (closing) faq.push({ q: 'What time does it close?', a: closing });
 ---
@@ -42,6 +50,7 @@ if (closing) faq.push({ q: 'What time does it close?', a: closing });
     {t.reviewed?.videoId && <span class="mt-4 inline-flex items-center gap-2 rounded-full bg-sun px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy">★ I did this tour</span>}
     <h1 class="mt-3 text-3xl font-bold sm:text-5xl">{t.name}</h1>
     <p class="mt-3 max-w-2xl text-lg text-white/80">{t.short}</p>
+    {rating && <a href="#travelers" class="mt-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-1.5 text-sm font-bold text-navy shadow"><span class="text-[#00aa6c]">●</span> {rating.score}/5 on {rating.site} <span class="font-normal text-ink/60">({rating.count.toLocaleString('en-US')} reviews)</span></a>}
     <div class="mt-4 flex flex-wrap gap-2">{t.interests.map((i) => <span class="rounded-full border border-white/40 px-3 py-1 text-sm">{INTEREST_LABELS[i]}</span>)}</div>
     {t.reviewed?.videoId && <a href="#video" class="mt-6 inline-flex items-center gap-2 rounded-full bg-[#ff0033] px-5 py-3 font-bold text-white shadow-lg hover:brightness-110"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg> Watch my video</a>}
   </div></section>
@@ -83,11 +92,30 @@ if (closing) faq.push({ q: 'What time does it close?', a: closing });
         <div class="card p-5"><p class="font-bold text-navy">✗ Skip it if</p><p class="mt-1 text-sm">{t.skipIf}</p></div>
       </div>
       <div class="card border-l-4 border-sun p-5"><p class="eyebrow">Local tip</p><p class="mt-1">{t.localTip}</p></div>
-      {facts && (facts.notes.length + facts.fees.length + facts.kids.length + facts.bring.length > 0) && (
-        <section class="grid gap-4 sm:grid-cols-2">
-          {(facts.notes.length > 0 || facts.fees.length > 0 || facts.kids.length > 0) && <div class="card p-5"><p class="font-bold text-navy">💡 Good to know</p><ul class="mt-3 space-y-2 text-sm">{[...facts.notes, ...facts.fees.map((f) => 'Paid separately: ' + f.charAt(0).toLowerCase() + f.slice(1)), ...facts.kids].map((x) => <li class="flex gap-2"><span class="text-sun">●</span><span>{x}</span></li>)}</ul></div>}
-          {facts.bring.length > 0 && <div class="card p-5"><p class="font-bold text-navy">🎒 What to bring</p><ul class="mt-3 space-y-2 text-sm">{facts.bring.map((x) => <li class="flex gap-2"><span class="text-gold">●</span><span>{x}</span></li>)}</ul></div>}
+      {info && (info.love?.length || info.watch?.length) && (
+        <section class="card overflow-hidden" id="travelers">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-navy/10 px-5 py-4">
+            <div><p class="eyebrow">What other travelers say</p><p class="mt-0.5 text-sm text-ink/60">Summarized from public reviews in our own words, checked {checkedText}.</p></div>
+            {info.ratings?.map((r) => <a href={r.url} target="_blank" rel="noopener nofollow" class="flex items-center gap-2 rounded-xl bg-sand px-3 py-2 hover:ring-1 hover:ring-navy/20"><span class="text-2xl font-bold text-navy">{r.score}</span><span class="text-xs leading-tight text-ink/60">out of 5 on {r.site}<br />{r.count.toLocaleString('en-US')} reviews ↗</span></a>)}
+          </div>
+          <div class="grid gap-0 sm:grid-cols-2">
+            {info.love?.length && <div class="p-5"><p class="font-bold text-navy">👍 What people love</p><ul class="mt-3 space-y-2 text-sm">{info.love.map((x) => <li class="flex gap-2"><span class="font-bold text-[#00aa6c]">✓</span><span>{x}</span></li>)}</ul></div>}
+            {info.watch?.length && <div class="border-t border-navy/10 p-5 sm:border-l sm:border-t-0"><p class="font-bold text-navy">⚠️ Common complaints</p><ul class="mt-3 space-y-2 text-sm">{info.watch.map((x) => <li class="flex gap-2"><span class="font-bold text-[#d97706]">!</span><span>{x}</span></li>)}</ul></div>}
+          </div>
+          {rating && rating.label !== t.name && <p class="border-t border-navy/10 px-5 py-2 text-xs text-ink/50">The rating is for {rating.label}, not for any one tour company.</p>}
         </section>
+      )}
+      {info?.tips?.length && (
+        <section class="card p-5"><p class="font-bold text-navy">🧭 Tips from people who went</p><ul class="mt-3 space-y-2 text-sm">{info.tips.map((x) => <li class="flex gap-2"><span class="text-gold">●</span><span>{x}</span></li>)}</ul></section>
+      )}
+      {(facts && (facts.notes.length + facts.fees.length + facts.kids.length) > 0 || bring.length > 0) && (
+        <section class="grid gap-4 sm:grid-cols-2">
+          {facts && (facts.notes.length > 0 || facts.fees.length > 0 || facts.kids.length > 0) && <div class="card p-5"><p class="font-bold text-navy">💡 Good to know</p><ul class="mt-3 space-y-2 text-sm">{[...facts.notes, ...facts.fees.map((f) => 'Paid separately: ' + f.charAt(0).toLowerCase() + f.slice(1)), ...facts.kids].map((x) => <li class="flex gap-2"><span class="text-sun">●</span><span>{x}</span></li>)}</ul></div>}
+          {bring.length > 0 && <div class="card p-5"><p class="font-bold text-navy">🎒 What to bring</p><ul class="mt-3 space-y-2 text-sm">{bring.map((x) => <li class="flex gap-2"><span class="text-gold">●</span><span>{x}</span></li>)}</ul></div>}
+        </section>
+      )}
+      {beforeBook.length > 0 && (
+        <section class="card border border-dashed border-navy/20 bg-sand/50 p-5"><p class="font-bold text-navy">✅ Before you book: {t.name}</p><ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2">{beforeBook.map((x) => <li class="flex gap-2"><span class="text-navy">☐</span><span>{x}</span></li>)}</ul></section>
       )}
       <section>
         <h2 class="text-xl font-bold text-navy">Questions people ask</h2>
@@ -114,6 +142,9 @@ if (closing) faq.push({ q: 'What time does it close?', a: closing });
           <div class="flex justify-between gap-3"><dt class="text-ink/60">Season</dt><dd class="font-semibold">{season}</dd></div>
           <div class="flex justify-between gap-3"><dt class="text-ink/60">Kids</dt><dd class="font-semibold">{{ great: 'Great', ok: 'OK', no: 'Adults' }[t.kids]}</dd></div>
           <div class="flex justify-between gap-3"><dt class="text-ink/60">Effort</dt><dd class="font-semibold">{['', 'Easy', 'Moderate', 'Active'][t.energy]}</dd></div>
+          {info?.timeNeeded && <div class="flex justify-between gap-3"><dt class="shrink-0 text-ink/60">Time needed</dt><dd class="text-right font-semibold">{info.timeNeeded}</dd></div>}
+          {info?.hours && <div class="flex justify-between gap-3"><dt class="shrink-0 text-ink/60">Hours</dt><dd class="text-right font-semibold">{info.hours}</dd></div>}
+          {rating && <div class="flex justify-between gap-3"><dt class="shrink-0 text-ink/60">Guest score</dt><dd class="text-right font-semibold"><a href={rating.url} target="_blank" rel="noopener nofollow" class="underline">{rating.score}/5 {rating.site}</a></dd></div>}
         </dl>
         <p class="mt-3 text-xs text-ink/50">{t.travel}</p>
         {privates.length > 0

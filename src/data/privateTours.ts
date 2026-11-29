@@ -24,6 +24,8 @@ export const GUIDE_DESTS: Record<string, Dest[]> = {
   'cenote-tour': ['cenotes', 'ik-kil'], 'tulum-ruins-and-beach': ['tulum'], 'isla-mujeres-day-trip': ['isla-mujeres'],
   'catamaran-isla-mujeres': ['isla-mujeres'], 'valladolid-and-cenotes': ['valladolid', 'ek-balam'],
   'mercado-23-cancun': ['downtown'], 'cancun-taco-tour': ['downtown'], 'coco-bongo-night': ['nightlife'],
+  'akumal-sea-turtles': ['akumal'], 'rio-secreto': ['rio-secreto'], 'coba-ruins': ['coba'], 'xenses-park': ['xenses'],
+  'xoximilco-night': ['xoximilco'], 'puerto-morelos-reef-snorkel': ['reef'],
 };
 
 export interface PrivateTour {
@@ -133,7 +135,7 @@ export const PRIVATE_TOURS: PrivateTour[] = [
     photos: img('Ek Balam1.jpg', 'Ek Balam2.jpg', 'Ek Balam3.jpg', 'Ek Balam4.jpg', 'Ek Balam5.jpg'),
   },
   {
-    slug: 'private-coba-ruins', name: 'Private Cobá ruins tour', url: BASE + 'private-coba-ruins', dests: ['coba'],
+    slug: 'private-coba-ruins', name: 'Private Cobá ruins tour', url: BASE + 'private-coba-ruins', dests: ['coba'], guide: 'coba-ruins',
     short: 'Climb Nohoch Mul, one of the few Mayan pyramids you can still climb (120 steps, 42 m), in your own van.',
     days: 'Daily', duration: 'Full day · about 3 hours each way from Cancún',
     price: { label: 'per adult', adult: 54.31, kid: 44.83, table: [[1, 300.86], [2, 162.07], [4, 94.83], [6, 67.24], [10, 54.31]] },
@@ -233,7 +235,7 @@ export const PRIVATE_TOURS: PrivateTour[] = [
     photos: img('Xcaret7.jpg', 'Xcaret4.jpg', 'Xcaret3.jpg', 'Xcaret2.jpg', 'Xcaret8.jpg', 'Xcaret5.jpg'),
   },
   {
-    slug: 'private-xenses-park', name: 'Private Xenses park', url: BASE + 'private-xenses-park', dests: ['xenses'],
+    slug: 'private-xenses-park', name: 'Private Xenses park', url: BASE + 'private-xenses-park', dests: ['xenses'], guide: 'xenses-park',
     short: 'Xcaret group\'s park of optical illusions and sensory games: bird flight, a mud river, a waterslide and an upside-down town.',
     days: 'Monday to Saturday (closed Sundays)', duration: 'About 5 hours in the park',
     price: { label: 'per adult', adult: 95.69, kid: 57.76, table: [[1, 232.76], [2, 140.52], [4, 114.66], [6, 101.72], [10, 95.69]] },
@@ -266,7 +268,7 @@ export const PRIVATE_TOURS: PrivateTour[] = [
     photos: img('private_tulum_and_xenses_1522940051_5323.jpg', 'private_tulum_and_xenses_1522941376_6882.jpg', 'private_tulum_and_xenses_1522942246_7665.jpg', 'private_tulum_and_xenses_1522943415_2418.jpg', 'private_tulum_and_xenses_1522943516_3855.jpg'),
   },
   {
-    slug: 'private-rio-secreto', name: 'Private Río Secreto', url: BASE + 'private-rio-secreto', dests: ['rio-secreto', 'cenotes'],
+    slug: 'private-rio-secreto', name: 'Private Río Secreto', url: BASE + 'private-rio-secreto', dests: ['rio-secreto', 'cenotes'], guide: 'rio-secreto',
     short: 'Walk and swim through an underground river full of stalactites with a specialized guide, then a regional buffet.',
     days: 'Daily', duration: 'About 4 hours (6 hours with Río Secreto Plus)',
     price: { label: 'per adult', adult: 100.86, kid: 64.66, table: [[1, 275.86], [2, 168.1], [4, 133.62], [6, 118.97], [10, 100.86]] },
@@ -299,7 +301,7 @@ export const PRIVATE_TOURS: PrivateTour[] = [
     photos: img('Tulum1.jpg', 'Rio Secreto1.jpg', 'Tulum2.jpg', 'Rio Secreto2.jpg', 'Tulum4.jpg', 'Rio Secreto3.jpg'),
   },
   {
-    slug: 'private-snorkel-sea-turtles-akumal', name: 'Private Akumal sea turtle snorkel', url: BASE + 'private-snorkel-sea-turtles-akumal', dests: ['akumal', 'reef'],
+    slug: 'private-snorkel-sea-turtles-akumal', name: 'Private Akumal sea turtle snorkel', url: BASE + 'private-snorkel-sea-turtles-akumal', dests: ['akumal', 'reef'], guide: 'akumal-sea-turtles',
     short: 'Snorkel with wild sea turtles in Akumal Bay, with your own van and a lunch stop nearby.',
     days: 'Daily', duration: 'Half to full day',
     price: { label: 'per adult', adult: 71.55, kid: 51.72, table: [[1, 228.45], [2, 125], [4, 92.24], [6, 81.03], [10, 71.55]] },
@@ -388,7 +390,7 @@ export const PRIVATE_TOURS: PrivateTour[] = [
     photos: img('Catamaran Charter1.jpg', 'Catamaran Charter2.jpg', 'Catamaran Charter3.jpg', 'Catamaran Charter4.jpg', 'Catamaran Charter5.jpg'),
   },
   {
-    slug: 'private-xoximilco-dinner-cruise', name: 'Xoximilco Mexican dinner cruise (private transport)', url: BASE + 'private-dinner-cruise-xoximilco', dests: ['xoximilco', 'dinner', 'nightlife'],
+    slug: 'private-xoximilco-dinner-cruise', name: 'Xoximilco Mexican dinner cruise (private transport)', url: BASE + 'private-dinner-cruise-xoximilco', dests: ['xoximilco', 'dinner', 'nightlife'], guide: 'xoximilco-night',
     short: 'A night party on colorful trajinera boats: Mexican dinner, tequila and beer, and live mariachi, with private transport there and back.',
     days: 'Tuesday to Saturday', duration: 'About 3 hours, from around 7:30 pm',
     price: { label: 'per adult', adult: 128.45, kid: 85.34, table: [[1, 239.66], [2, 145.69], [4, 135.34], [6, 131.03], [10, 128.45]] },
@@ -470,6 +472,11 @@ export const GUIDE_PRIMARY: Record<string, { slug: string; stops: boolean }> = {
   'cenote-tour': { slug: 'private-cenote-ziplines', stops: true },
   'tulum-ruins-and-beach': { slug: 'private-tulum-ruins', stops: true },
   'valladolid-and-cenotes': { slug: 'private-ek-balam-ruins', stops: true },
+  'akumal-sea-turtles': { slug: 'private-snorkel-sea-turtles-akumal', stops: true },
+  'rio-secreto': { slug: 'private-rio-secreto', stops: true },
+  'coba-ruins': { slug: 'private-coba-ruins', stops: true },
+  'xenses-park': { slug: 'private-xenses-park', stops: true },
+  'xoximilco-night': { slug: 'private-xoximilco-dinner-cruise', stops: false },
 };
 // Lines about the place itself (hours, rules, fees), not about the van or booking.
 const BOOKING_ONLY = /\bvan\b|private|Playa del Carmen stop|park extras|voucher|Max 13|booking page|Isla Blanca|Best (for|from)|driver|hotels|Return time|port is closed|boats seat|Fully private|transport is private|lobby/i;
