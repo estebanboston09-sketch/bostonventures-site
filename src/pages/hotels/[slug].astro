@@ -377,10 +377,9 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
                 <span>Expedia</span><span class="text-sm font-semibold group-hover:translate-x-0.5 transition">See prices →</span>
               </a>
             </div>
-            {mapSrc && <a href="#prices-map" class="mt-3 block text-center text-sm font-semibold text-navy underline">Compare nearby hotels on the price map ↓</a>}
             <div class="mt-4 grid grid-cols-2 gap-2 border-t border-navy/10 pt-4 text-sm">
               <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="rounded-xl bg-white px-3 py-2.5 text-center font-semibold text-navy ring-1 ring-navy/10 hover:ring-navy/30">✈️ Airport transfer</a>
-              <a href={`/hotels/compare?h=${[hotel.id, ...similar.slice(0, 2).map((x) => x.id)].join(',')}`} class="rounded-xl bg-white px-3 py-2.5 text-center font-semibold text-navy ring-1 ring-navy/10 hover:ring-navy/30">⚖️ Compare</a>
+              <a href={`/hotels/compare?h=${[hotel.id, ...similar.slice(0, 2).map((x) => x.id)].join(',')}`} class="rounded-xl bg-white px-3 py-2.5 text-center font-semibold text-navy ring-1 ring-navy/10 hover:ring-navy/30">⚖️ Compare hotels</a>
             </div>
           </div>
         </div>
