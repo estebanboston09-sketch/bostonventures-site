@@ -15,6 +15,7 @@ import { hotelImage } from '../../lib/hotelImage';
 import { overallScore } from '../../lib/score';
 import { getCollection, render } from 'astro:content';
 import { AREAS, SITE, AFFILIATE } from '../../lib/site';
+import { hotelBookingLinks, mapUrl, campaign } from '../../lib/stay22';
 import { beachType, seaweedNear, distances, transferEstimate, km, distanceText } from '../../lib/hotelExtras';
 import { COURSES, golfForHotel } from '../../data/golf';
 
@@ -78,7 +79,8 @@ if (r && overallScore(r) != null) faq.push([`Is ${d.name} worth it?`, `I stayed 
 
 const img = hotelImage(d);
 const videoId = r?.videoId;
-const bookUrl = AFFILIATE.hotelBooking ? AFFILIATE.hotelBooking.url(d.name) : d.officialUrl;
+const book = hotelBookingLinks(d, hotel.id);
+const mapSrc = d.location ? mapUrl({ lat: d.location.lat, lng: d.location.lng, zoom: 15, campaign: campaign(`map_hotel_${hotel.id}`) }) : null;
 
 const schema: any[] = [
   {
@@ -166,6 +168,19 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
           <div class="mt-4 flex flex-wrap items-center gap-3" id="vote-box" data-hotel={d.name} data-slug={hotel.id}>
             <button type="button" id="vote-btn" class="btn-sun text-sm">👍 I want a review of this hotel</button>
             <p id="vote-msg" class="text-sm text-ink/60">The most-voted hotels are the ones I review next.</p>
+          </div>
+        </section>
+      )}
+
+      {mapSrc && (
+        <section id="prices-map" class="card reveal scroll-mt-24 p-6">
+          <p class="eyebrow">Live prices</p>
+          <h2 class="mt-1 text-xl font-bold text-navy">Prices at {d.name} and nearby hotels</h2>
+          <p class="mt-1 text-sm text-ink/60">Pick your dates in the map (or in the price box) to see real rates from Booking.com, Expedia and more. Tap a hotel to book on the site you prefer.</p>
+          <div class="mt-4 overflow-hidden rounded-xl border border-navy/10" data-map-wrap data-src={mapSrc}>
+            <button type="button" class="grid h-[460px] w-full place-items-center bg-sand text-navy" data-map-load>
+              <span class="text-center"><span class="block text-3xl" aria-hidden="true">🗺️</span><span class="mt-2 block font-bold">Show live prices on the map</span><span class="text-sm text-ink/60">Loads prices from Booking.com, Expedia and more</span></span>
+            </button>
           </div>
         </section>
       )}
@@ -316,7 +331,17 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
           {d.address && <div class="flex justify-between gap-3"><dt class="text-ink/60">Address</dt><dd class="text-right font-semibold">{d.address}</dd></div>}
           {d.priceRangeUSD && <div class="flex justify-between gap-3"><dt class="text-ink/60">Typical price</dt><dd class="text-right font-semibold">${d.priceRangeUSD.low}–${d.priceRangeUSD.high}/night</dd></div>}
         </dl>
-        {bookUrl && <a href={bookUrl} target="_blank" rel={AFFILIATE.hotelBooking ? 'sponsored nofollow noopener' : 'noopener'} class="btn-sun mt-5 w-full">Check prices →</a>}
+        <div class="mt-5 rounded-xl bg-sand p-3" id="price-box" data-hotel={d.name}>
+          <p class="text-sm font-bold text-navy">Check prices for your dates</p>
+          <div class="mt-2 grid grid-cols-2 gap-2 text-xs">
+            <label>Check-in<input type="date" class="field mt-0.5 w-full px-2 py-1.5 text-sm" data-pb="checkin" /></label>
+            <label>Check-out<input type="date" class="field mt-0.5 w-full px-2 py-1.5 text-sm" data-pb="checkout" /></label>
+          </div>
+          <label class="mt-2 block text-xs">Adults<select class="field mt-0.5 w-full px-2 py-1.5 text-sm" data-pb="adults">{[1, 2, 3, 4, 5, 6].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
+          <a href={book.booking} data-base={book.booking} target="_blank" rel="sponsored nofollow noopener" class="btn-sun mt-3 w-full text-sm" data-pb-link>See prices on Booking.com</a>
+          <a href={book.expedia} data-base={book.expedia} target="_blank" rel="sponsored nofollow noopener" class="btn-ghost mt-2 w-full text-sm" data-pb-link>See prices on Expedia</a>
+          {mapSrc && <a href="#prices-map" class="mt-2 block text-center text-xs font-semibold underline">Or compare prices nearby on the map ↓</a>}
+        </div>
         <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-ghost mt-2 w-full text-sm">Book airport transfer</a>
         <a href={`/hotels/compare?h=${[hotel.id, ...similar.slice(0, 1).map((x) => x.id)].join(',')}`} class="btn-ghost mt-2 w-full text-sm">⚖️ Compare with similar</a>
       </div>
@@ -360,5 +385,34 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
         done();
       });
     })();
+  </script>
+  <script>
+    // Price box: add the visitor's dates and guests to the Booking.com / Expedia links and the live-price map.
+    const box = document.getElementById('price-box');
+    const wrap = document.querySelector<HTMLElement>('[data-map-wrap]');
+    const val = (k: string) => (box?.querySelector<HTMLInputElement>(`[data-pb="${k}"]`)?.value || '');
+    const withDates = (u: string) => {
+      const url = new URL(u, location.href);
+      for (const k of ['checkin', 'checkout', 'adults']) { const v = val(k); v ? url.searchParams.set(k, v) : url.searchParams.delete(k); }
+      return url.toString();
+    };
+    const loadMap = () => {
+      if (!wrap) return;
+      const f = document.createElement('iframe');
+      f.src = withDates(wrap.dataset.src!); f.title = 'Live hotel prices map'; f.loading = 'lazy';
+      f.className = 'block h-[460px] w-full'; f.setAttribute('frameborder', '0');
+      wrap.replaceChildren(f);
+      (window as any).posthog?.capture?.('price_map_loaded', { hotel: box?.dataset.hotel });
+    };
+    const ci = box?.querySelector<HTMLInputElement>('[data-pb="checkin"]'), co = box?.querySelector<HTMLInputElement>('[data-pb="checkout"]');
+    const today = new Date().toISOString().slice(0, 10);
+    if (ci && co) { ci.min = today; co.min = today; }
+    box?.addEventListener('change', () => {
+      if (ci?.value && co && (!co.value || co.value <= ci.value)) { const d = new Date(ci.value); d.setDate(d.getDate() + 5); co.value = d.toISOString().slice(0, 10); }
+      if (co && ci?.value) co.min = ci.value;
+      box.querySelectorAll<HTMLAnchorElement>('[data-pb-link]').forEach((a) => (a.href = withDates(a.dataset.base!)));
+      if (wrap?.querySelector('iframe')) loadMap();
+    });
+    wrap?.querySelector('[data-map-load]')?.addEventListener('click', loadMap);
   </script>
 </Base>

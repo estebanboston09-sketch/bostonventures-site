@@ -115,7 +115,7 @@ const phToken = ANALYTICS.posthogToken;
           if (a && a.host && a.host !== location.host) {
             const sponsored = (a.rel || '').includes('sponsored');
             const host = a.host.replace(/^www\./, '');
-            const names: Record<string, string> = { 'booking.usa-transfers.com': 'USA Transfers', 'holafly.sjv.io': 'Holafly', 'booking.com': 'Booking.com' };
+            const names: Record<string, string> = { 'booking.usa-transfers.com': 'USA Transfers', 'holafly.sjv.io': 'Holafly', 'booking.com': 'Booking.com', 'stay22.com': 'Stay22' };
             const hotel = location.pathname.startsWith('/hotels/') && location.pathname !== '/hotels/compare'
               ? (document.querySelector('h1')?.textContent || '').trim() : undefined;
             posthog.capture(sponsored ? 'affiliate_click' : 'outbound_click', {
@@ -128,6 +128,19 @@ const phToken = ANALYTICS.posthogToken;
           if (t) posthog.capture(t.dataset.track!, { label: (t.textContent || '').trim().slice(0, 80), page: location.pathname, to: t.getAttribute('href') || undefined });
         }, { capture: true });
       }
+    </script>
+    <script>
+      // Any plain Booking.com / Expedia / Hotels.com / Vrbo / Agoda link on the site earns a commission through Stay22.
+      import { OTA_HOSTS, providerFor, allez, campaign } from '../lib/stay22';
+      const page = campaign(location.pathname.replace(/^\/|\/$/g, '') || 'home');
+      document.querySelectorAll<HTMLAnchorElement>('a[href^="http"]').forEach((a) => {
+        try {
+          const u = new URL(a.href);
+          if (!OTA_HOSTS.test(u.hostname)) return;
+          a.href = allez(providerFor(u.hostname), { link: u.toString(), campaign: page });
+          a.rel = 'sponsored nofollow noopener';
+        } catch {}
+      });
     </script>
   </body>
 </html>

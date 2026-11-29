@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { AREAS } from '../../lib/site';
 import { overallScore } from '../../lib/score';
+import { hotelBookingLinks } from '../../lib/stay22';
 // Public guest score: every rating we've read, turned into /10 and averaged (each site counts once).
 function guestInfo(d: any) {
   const r = (d.ratings ?? []) as { site: string; score: number; outOf: number; count?: number; checked: string }[];
@@ -30,6 +31,7 @@ const hotels = (await getCollection('hotels'))
     reviewed: !!h.data.review, bestFor: h.data.bestFor, airport: h.data.airportMinutes ?? null,
     img: h.data.review?.videoId ? `https://i.ytimg.com/vi/${h.data.review.videoId}/hqdefault.jpg` : (h.data.photos?.find((p) => !p.area)?.src ?? null),
     ...guestInfo(h.data),
+    book: hotelBookingLinks(h.data, h.id),
   }))
   .sort((a, b) => Number(b.reviewed) - Number(a.reviewed) || (b.overall ?? 0) - (a.overall ?? 0));
 ---
@@ -71,7 +73,7 @@ const hotels = (await getCollection('hotels'))
 <script>
   import { norm, wordMatches } from '../../lib/fuzzy';
   type H = { id: string; name: string; area: string; ai: boolean; adults: boolean; price: number; priceText: string; overall: number | null; scores: { label: string; value: number }[]; verdict: string; reviewed: boolean; bestFor: string[]; airport: number | null; img: string | null;
-    guest: number | null; guestCount: number; guestParts: string[]; built: string; pools: string[]; beach: string[]; kids: string[]; spa: string[]; walk: string[]; wifi: string; bestRoom: string[]; avoidRoom: string[]; restaurants: number; love: string[]; watch: string[]; guestSummary: string };
+    guest: number | null; guestCount: number; guestParts: string[]; built: string; pools: string[]; beach: string[]; kids: string[]; spa: string[]; walk: string[]; wifi: string; bestRoom: string[]; avoidRoom: string[]; restaurants: number; love: string[]; watch: string[]; guestSummary: string; book: { booking: string; expedia: string } };
   const ALL: H[] = JSON.parse(document.getElementById('hotel-data')!.textContent!);
   const picked: string[] = [];
   const out = document.getElementById('out')!, chosen = document.getElementById('chosen')!, results = document.getElementById('results')!;
@@ -127,6 +129,7 @@ const hotels = (await getCollection('hotels'))
     const txt = (t: string) => (t ? `<span class="text-sm">${esc(t)}</span>` : '<span class="text-sm text-ink/40">—</span>');
     const opt = (label: string, f: (h: H) => string, has: (h: H) => boolean) => { if (hs.some(has)) html += row(label, hs.map(f)); };
     html += row('Price', hs.map((h) => (h.priceText || (h.price ? '$'.repeat(h.price) : '—'))));
+    html += row('Check prices', hs.map((h) => `<a href="${h.book.booking}" target="_blank" rel="sponsored nofollow noopener" class="btn-sun w-full text-xs">Booking.com</a><a href="${h.book.expedia}" target="_blank" rel="sponsored nofollow noopener" class="btn-ghost mt-1.5 w-full text-xs">Expedia</a>`));
     html += row('All-inclusive', hs.map((h) => (h.ai ? '✓ Yes' : '✗ No')));
     html += row('Who', hs.map((h) => (h.adults ? 'Adults only' : 'All ages')));
     html += row('From airport', hs.map((h) => (h.airport ? `~${h.airport} min` : '—')));
