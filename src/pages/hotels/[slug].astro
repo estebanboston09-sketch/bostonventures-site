@@ -309,35 +309,81 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
 
       {!reviewed && <div class="prose-bv"><Content /></div>}
 
-      <section class="card reveal p-6" id="quick-facts">
-        <p class="font-bold text-navy">Quick facts</p>
-        <div class="grid gap-6 md:grid-cols-2"><dl class="mt-3 space-y-2 text-sm">
-          <div class="flex justify-between gap-3"><dt class="text-ink/60">Area</dt><dd class="text-right font-semibold">{area?.label}</dd></div>
-          <div class="flex justify-between gap-3"><dt class="text-ink/60">Meal plan</dt><dd class="text-right font-semibold">{d.allInclusive ? 'All-inclusive' : 'Room only / optional'}</dd></div>
-          <div class="flex justify-between gap-3"><dt class="text-ink/60">Who</dt><dd class="text-right font-semibold">{d.adultsOnly ? 'Adults only' : 'All ages'}</dd></div>
-          {d.rooms && <div class="flex justify-between gap-3"><dt class="text-ink/60">Rooms</dt><dd class="text-right font-semibold">~{d.rooms.toLocaleString()}</dd></div>}
-          {d.restaurants && <div class="flex justify-between gap-3"><dt class="text-ink/60">Restaurants</dt><dd class="text-right font-semibold">{d.restaurants}</dd></div>}
-          {d.airportMinutes && <div class="flex justify-between gap-3"><dt class="text-ink/60">From airport</dt><dd class="text-right font-semibold">~{d.airportMinutes} min</dd></div>}
-          {ex?.built && <div class="flex justify-between gap-3"><dt class="text-ink/60">Built</dt><dd class="text-right font-semibold">{ex.built}</dd></div>}
-          {guestScore(d.ratings) != null && <div class="flex justify-between gap-3"><dt class="text-ink/60">Guest score</dt><dd class="text-right font-semibold">{guestScore(d.ratings)!.toFixed(1)}/10 <span class="font-normal text-ink/50">({d.ratings.map((r) => r.site).join(', ')})</span></dd></div>}
-          {d.address && <div class="flex justify-between gap-3"><dt class="text-ink/60">Address</dt><dd class="text-right font-semibold">{d.address}</dd></div>}
-          {d.priceRangeUSD && <div class="flex justify-between gap-3"><dt class="text-ink/60">Typical price</dt><dd class="text-right font-semibold">${d.priceRangeUSD.low}–${d.priceRangeUSD.high}/night</dd></div>}
-        </dl><div>
-        <div class="mt-3 rounded-xl bg-sand p-3" id="price-box" data-hotel={d.name}>
-          <p class="text-sm font-bold text-navy">Check prices for your dates</p>
-          <div class="mt-2 grid grid-cols-2 gap-2 text-xs">
-            <label>Check-in<input type="date" class="field mt-0.5 w-full px-2 py-1.5 text-sm" data-pb="checkin" /></label>
-            <label>Check-out<input type="date" class="field mt-0.5 w-full px-2 py-1.5 text-sm" data-pb="checkout" /></label>
-          </div>
-          <label class="mt-2 block text-xs">Adults<select class="field mt-0.5 w-full px-2 py-1.5 text-sm" data-pb="adults">{[1, 2, 3, 4, 5, 6].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
-          <a href={book.booking} data-base={book.booking} target="_blank" rel="sponsored nofollow noopener" class="btn-sun mt-3 w-full text-sm" data-pb-link>See prices on Booking.com</a>
-          <a href={book.expedia} data-base={book.expedia} target="_blank" rel="sponsored nofollow noopener" class="btn-ghost mt-2 w-full text-sm" data-pb-link>See prices on Expedia</a>
-          {mapSrc && <a href="#prices-map" class="mt-2 block text-center text-xs font-semibold underline">Or compare prices nearby on the map ↓</a>}
+      <section class="card reveal overflow-hidden" id="quick-facts">
+        <div class="border-b border-navy/10 px-5 py-4 sm:px-6">
+          <p class="eyebrow">Plan your stay</p>
+          <h2 class="mt-0.5 text-xl font-bold text-navy">{d.name}: quick facts & prices</h2>
         </div>
-        <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-ghost mt-2 w-full text-sm">Book airport transfer</a>
-        <a href={`/hotels/compare?h=${[hotel.id, ...similar.slice(0, 1).map((x) => x.id)].join(',')}`} class="btn-ghost mt-2 w-full text-sm">⚖️ Compare with similar</a>
-        {d.location && <a href={`/map?h=${hotel.id}`} class="btn-ghost mt-2 w-full text-sm">📍 See it on the map with beaches and tours</a>}
-      </div></div>
+        <div class="grid md:grid-cols-5">
+          <div class="p-5 sm:p-6 md:col-span-3">
+            <ul class="grid grid-cols-2 gap-2.5 lg:grid-cols-3">
+              {([
+                ['📍', 'Area', area?.label],
+                [d.allInclusive ? '🍹' : '🛏️', 'Meal plan', d.allInclusive ? 'All-inclusive' : 'Room only'],
+                [d.adultsOnly ? '🥂' : '👨‍👩‍👧', 'Who', d.adultsOnly ? 'Adults only' : 'All ages'],
+                gScore != null ? ['⭐', 'Guest score', `${gScore.toFixed(1)}/10`] : null,
+                myScore != null ? ['★', 'My score', `${myScore}/10`] : null,
+                d.restaurants ? ['🍽️', 'Restaurants', String(d.restaurants)] : null,
+                d.rooms ? ['🛎️', 'Rooms', `~${d.rooms.toLocaleString()}`] : null,
+                d.airportMinutes ? ['✈️', 'From airport', `~${d.airportMinutes} min`] : airportKm != null ? ['✈️', 'From airport', distanceText(airportKm).split(' · ')[0]] : null,
+                ex?.built ? ['🏗️', 'Built', ex.built] : null,
+                d.priceRangeUSD ? ['💵', 'Typical price', `$${d.priceRangeUSD.low}–${d.priceRangeUSD.high}`] : null,
+              ].filter(Boolean) as [string, string, string][]).map(([i, k, v]) => (
+                <li class="rounded-xl bg-sand px-3 py-2.5">
+                  <p class="text-xs text-ink/55"><span aria-hidden="true">{i}</span> {k}</p>
+                  <p class="mt-0.5 font-bold leading-tight text-navy">{v}</p>
+                </li>
+              ))}
+            </ul>
+            {gScore != null && <p class="mt-2 text-xs text-ink/50">Guest score = average of {d.ratings.map((r) => r.site).join(', ')}.</p>}
+            {d.address && (
+              <div class="mt-4 rounded-xl border border-navy/10 p-3 text-sm">
+                <p class="text-xs text-ink/55">📫 Address</p>
+                <p class="mt-0.5 font-semibold text-navy">{d.address}</p>
+                <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
+                  {d.location && <a href={`/map?h=${hotel.id}`} class="underline">📍 See it with beaches & tours</a>}
+                  <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.name + ' ' + (d.address ?? ''))}`} target="_blank" rel="noopener" class="underline">Directions ↗</a>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div class="border-t border-navy/10 bg-sand/60 p-5 sm:p-6 md:col-span-2 md:border-l md:border-t-0" id="price-box" data-hotel={d.name}>
+            <p class="font-bold text-navy">Check prices for your dates</p>
+            <div class="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Quick dates">
+              <button type="button" class="chip-btn !px-2.5 !py-1 text-xs" data-quick="weekend">Next weekend</button>
+              <button type="button" class="chip-btn !px-2.5 !py-1 text-xs" data-quick="month">In a month · 5 nights</button>
+              <button type="button" class="chip-btn !px-2.5 !py-1 text-xs" data-quick="week">A week</button>
+            </div>
+            <div class="mt-3 grid grid-cols-2 gap-2 text-xs font-semibold text-ink/60">
+              <label>Check-in<input type="date" class="field mt-1 w-full px-2 py-2 text-sm" data-pb="checkin" /></label>
+              <label>Check-out<input type="date" class="field mt-1 w-full px-2 py-2 text-sm" data-pb="checkout" /></label>
+            </div>
+            <div class="mt-3 flex items-center justify-between gap-3">
+              <span class="text-xs font-semibold text-ink/60">Adults</span>
+              <div class="flex items-center rounded-full bg-white ring-1 ring-navy/15">
+                <button type="button" class="grid h-9 w-9 place-items-center rounded-full text-lg font-bold text-navy hover:bg-sand" data-step="-1" aria-label="Fewer adults">−</button>
+                <output class="w-8 text-center font-bold text-navy" data-adults-out>2</output>
+                <button type="button" class="grid h-9 w-9 place-items-center rounded-full text-lg font-bold text-navy hover:bg-sand" data-step="1" aria-label="More adults">+</button>
+              </div>
+              <input type="hidden" data-pb="adults" value="2" />
+            </div>
+            <p class="mt-3 min-h-[1.25rem] rounded-lg bg-white px-3 py-2 text-center text-sm font-bold text-navy" data-nights aria-live="polite">Pick dates to see real prices.</p>
+            <div class="mt-2 space-y-2">
+              <a href={book.booking} data-base={book.booking} target="_blank" rel="sponsored nofollow noopener" class="group flex items-center justify-between rounded-xl bg-[#003580] px-4 py-3 font-bold text-white shadow-sm transition hover:brightness-110" data-pb-link>
+                <span>Booking.com</span><span class="text-sm font-semibold opacity-90 group-hover:translate-x-0.5 transition">See prices →</span>
+              </a>
+              <a href={book.expedia} data-base={book.expedia} target="_blank" rel="sponsored nofollow noopener" class="group flex items-center justify-between rounded-xl bg-[#FDDB32] px-4 py-3 font-bold text-[#191E3B] shadow-sm transition hover:brightness-105" data-pb-link>
+                <span>Expedia</span><span class="text-sm font-semibold group-hover:translate-x-0.5 transition">See prices →</span>
+              </a>
+            </div>
+            {mapSrc && <a href="#prices-map" class="mt-3 block text-center text-sm font-semibold text-navy underline">Compare nearby hotels on the price map ↓</a>}
+            <div class="mt-4 grid grid-cols-2 gap-2 border-t border-navy/10 pt-4 text-sm">
+              <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="rounded-xl bg-white px-3 py-2.5 text-center font-semibold text-navy ring-1 ring-navy/10 hover:ring-navy/30">✈️ Airport transfer</a>
+              <a href={`/hotels/compare?h=${[hotel.id, ...similar.slice(0, 2).map((x) => x.id)].join(',')}`} class="rounded-xl bg-white px-3 py-2.5 text-center font-semibold text-navy ring-1 ring-navy/10 hover:ring-navy/30">⚖️ Compare</a>
+            </div>
+          </div>
+        </div>
       </section>
 
       {mapSrc && (
@@ -444,6 +490,30 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
     const ci = box?.querySelector<HTMLInputElement>('[data-pb="checkin"]'), co = box?.querySelector<HTMLInputElement>('[data-pb="checkout"]');
     const today = new Date().toISOString().slice(0, 10);
     if (ci && co) { ci.min = today; co.min = today; }
+    const nightsEl = box?.querySelector<HTMLElement>('[data-nights]');
+    const adultsIn = box?.querySelector<HTMLInputElement>('[data-pb="adults"]'), adultsOut = box?.querySelector('[data-adults-out]');
+    const iso = (d: Date) => d.toISOString().slice(0, 10);
+    const fire = () => box?.dispatchEvent(new Event('change'));
+    box?.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((b) => b.addEventListener('click', () => {
+      const n = Math.min(8, Math.max(1, Number(adultsIn!.value) + Number(b.dataset.step)));
+      adultsIn!.value = String(n); adultsOut!.textContent = String(n); fire();
+    }));
+    box?.querySelectorAll<HTMLButtonElement>('[data-quick]').forEach((b) => b.addEventListener('click', () => {
+      const d = new Date(); let n = 5;
+      if (b.dataset.quick === 'weekend') { d.setDate(d.getDate() + ((5 - d.getDay() + 7) % 7 || 7)); n = 2; }
+      else if (b.dataset.quick === 'month') d.setMonth(d.getMonth() + 1);
+      else { d.setDate(d.getDate() + 14); n = 7; }
+      const out = new Date(d); out.setDate(out.getDate() + n);
+      ci!.value = iso(d); co!.value = iso(out); fire();
+      box!.querySelectorAll('[data-quick]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
+    box?.addEventListener('change', () => {
+      if (nightsEl && ci?.value && co?.value) {
+        const n = Math.round((+new Date(co.value) - +new Date(ci.value)) / 864e5);
+        const fmt = (v: string) => new Date(v + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+        nightsEl.textContent = `${fmt(ci.value)} – ${fmt(co.value)} · ${n} night${n === 1 ? '' : 's'} · ${adultsIn?.value} adult${adultsIn?.value === '1' ? '' : 's'}`;
+      }
+    });
     box?.addEventListener('change', () => {
       if (ci?.value && co && (!co.value || co.value <= ci.value)) { const d = new Date(ci.value); d.setDate(d.getDate() + 5); co.value = d.toISOString().slice(0, 10); }
       if (co && ci?.value) co.min = ci.value;
