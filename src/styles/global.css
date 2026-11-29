@@ -45,6 +45,7 @@ body { @apply bg-sand text-ink font-sans antialiased; }
 /* Quiz / tool option buttons */
 @utility opt { @apply cursor-pointer rounded-xl border-2 border-navy/10 bg-white px-4 py-3 text-left font-medium transition hover:border-navy/30; }
 [aria-pressed="true"].opt { background: var(--color-navy); color: white; border-color: var(--color-navy); }
+[aria-pressed="true"].chip-btn { background: var(--color-navy); color: white; border-color: var(--color-navy); }
 @utility field { @apply w-full rounded-xl border-2 border-navy/10 bg-white px-3 py-2.5 focus:border-navy focus:outline-none; }
 
 @media print {
