@@ -98,7 +98,7 @@ const schema: any[] = [
 if (r?.videoId) schema.push({ '@context': 'https://schema.org', '@type': 'VideoObject', name: `${d.name} review`, thumbnailUrl: `https://i.ytimg.com/vi/${r.videoId}/hqdefault.jpg`, embedUrl: `https://www.youtube.com/embed/${r.videoId}`, description: r.verdict ?? `My honest video review of ${d.name}.`, uploadDate: isoUploadDate(r.videoDate ?? r.visited) });
 schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 ---
-<Base title={title} description={description} schema={schema} noindex={d.needsReview}>
+<Base title={title} description={description} schema={schema} noindex={d.needsReview} image={d.photos.find((p) => !p.area)?.src ?? (videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : undefined)}>
   <section class="relative overflow-hidden bg-navy pb-12 pt-8 text-white">
     {img
       ? (videoId && !d.photos.length
