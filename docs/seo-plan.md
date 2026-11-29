@@ -225,3 +225,13 @@ Rows 57–86 were added on 2026-11-27 and rows 87–96 on 2026-11-28 (list ran l
 1. Search the news for the latest SEMA Quintana Roo "Semáforo del Sargazo" (zona norte y sur). Use only reports that name beaches and levels.
 2. If it is newer than `REPORT.date` in `src/data/sargassum.ts`, update `REPORT` (date and counts) and each beach's `level`. Never guess a level; keep the old one if a beach is not named, and do not add pins without a known location.
 3. Build, then commit and push it to `main` with the hotel batch (published automatically), and mention the new report date in the nightly message.
+
+## Nightly beach cam check
+
+The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. A YouTube live video ID changes whenever its stream restarts, so check them every night:
+
+1. For each cam, WebFetch `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=<yt>` (one at a time; YouTube rate-limits parallel fetches, so wait and retry once). A title back means the video still exists.
+2. If it fails (404 or "not found"), WebFetch the cam's `page` on webcamsdemexico.com and read the YouTube embed ID it now uses. Confirm the new ID with the oEmbed check (the title must match the same place), then replace `yt`.
+3. If the page has no YouTube embed any more, or the camera no longer shows a beach, remove that cam. Never guess an ID.
+4. Optional: if webcamsdemexico.com lists a new Quintana Roo beach camera, add it the same way (real beach view only, approximate `at` pin from the hotel's location).
+5. Build, then commit and push to `main` with the hotel batch. Mention any changed or removed cams in the nightly message.
