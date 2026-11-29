@@ -162,9 +162,9 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 42 | ⭐ Panama Jack Resorts Cancún | hotel-zone | ✅ added as `sunscape-cancun-resort-and-spa` (now Sunscape Cancún; was Panama Jack, then Wyndham Alltra) |
 | 43 | ⭐ Club Med Cancún | hotel-zone | ✅ added as `club-med-cancun` |
 | 44 | Hotel Riu Dunamar | costa-mujeres | ✅ added as `riu-dunamar` (map pin approximate: check it) |
-| 44a | ⭐⭐ Royalton Riviera Cancún (searched by visitors) | costa-mujeres | |
-| 44b | ⭐⭐ TRS Yucatán Hotel (searched by visitors) | riviera-maya | |
-| 44c | ⭐⭐ Impression Isla Mujeres by Secrets (searched by visitors) | isla-mujeres | |
+| 44a | ⭐⭐ Royalton Riviera Cancún (searched by visitors) | puerto-morelos | ✅ added as `royalton-riviera-cancun` (it is in Puerto Morelos) |
+| 44b | ⭐⭐ TRS Yucatán Hotel (searched by visitors) | riviera-maya | ✅ added as `trs-yucatan-hotel` |
+| 44c | ⭐⭐ Impression Isla Mujeres by Secrets (searched by visitors) | isla-mujeres | ✅ added as `impression-isla-mujeres-by-secrets` (map pin estimated: check it) |
 | 45 | ⭐ Grand Hyatt Playa del Carmen | playa-del-carmen | ✅ added as `devossion-by-live-aqua-playa-del-carmen` (renamed Devossion by Live Aqua, Oct 2025) |
 | 46 | ⭐ Paradisus Playa del Carmen | playa-del-carmen | ✅ added as `paradisus-playa-del-carmen` |
 | 47 | ⭐ Thompson Playa del Carmen | playa-del-carmen | ✅ added as `hyatt-centric-playa-del-carmen` (renamed Hyatt Centric, 2024) |
@@ -177,24 +177,24 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 54 | ⭐ Riu Playacar | playa-del-carmen | ✅ added as `riu-playacar` |
 | 55 | ⭐ Royal Hideaway Playacar | playa-del-carmen | ✅ added as `royal-hideaway-playacar` |
 | 56 | ⭐ Allegro Playacar | playa-del-carmen | ✅ added as `allegro-playacar` |
-| 57 | Paradisus La Perla (adults-only, next to Paradisus Playa del Carmen) | playa-del-carmen | |
-| 58 | Planet Hollywood Adult Scene Cancún | costa-mujeres | |
-| 59 | Presidente InterContinental Cancún | hotel-zone | |
-| 60 | Omni Cancún Hotel & Villas | hotel-zone | |
-| 61 | Grand Park Royal Cancún | hotel-zone | |
-| 62 | Park Royal Beach Cancún | hotel-zone | |
-| 63 | Royal Solaris Cancún | hotel-zone | |
-| 64 | GR Solaris Cancún | hotel-zone | |
-| 65 | Ocean Spa Hotel | hotel-zone | |
-| 66 | Cancún Bay Resort | hotel-zone | |
-| 67 | Oasis Palm | hotel-zone | |
-| 68 | Hyatt Ziva Riviera Cancún | puerto-morelos | |
-| 69 | Secrets Riviera Cancún | puerto-morelos | |
-| 70 | Breathless Riviera Cancún | puerto-morelos | |
-| 71 | Excellence Riviera Cancún | puerto-morelos | |
-| 72 | Azul Beach Resort Riviera Cancún | puerto-morelos | |
-| 73 | Zoëtry Paraíso de la Bonita | puerto-morelos | |
-| 74 | Grand Residences Riviera Cancún | puerto-morelos | |
+| 57 | Paradisus La Perla (adults-only, next to Paradisus Playa del Carmen) | playa-del-carmen | ✅ added as `paradisus-la-perla` (map pin estimated: check it) |
+| 58 | Planet Hollywood Adult Scene Cancún | costa-mujeres | ✅ added as `planet-hollywood-cancun-adult-scene` |
+| 59 | Presidente InterContinental Cancún | hotel-zone | ✅ added as `intercontinental-presidente-cancun-resort` |
+| 60 | Omni Cancún Hotel & Villas | hotel-zone | ✅ added as `wyndham-grand-cancun-resort-and-villas` (renamed Wyndham Grand, Nov 2022) |
+| 61 | Grand Park Royal Cancún | hotel-zone | ✅ added as `grand-park-royal-cancun` |
+| 62 | Park Royal Beach Cancún | hotel-zone | ✅ added as `park-royal-beach-cancun` |
+| 63 | Royal Solaris Cancún | hotel-zone | ✅ added as `royal-solaris-cancun` |
+| 64 | GR Solaris Cancún | hotel-zone | ✅ added as `gr-solaris-cancun` (map pin estimated: check it) |
+| 65 | Ocean Spa Hotel | hotel-zone | ✅ added as `ocean-spa-hotel` |
+| 66 | Cancún Bay Resort | hotel-zone | ✅ added as `cancun-bay-hotel` |
+| 67 | Oasis Palm | hotel-zone | ✅ added as `oasis-palm` |
+| 68 | Hyatt Ziva Riviera Cancún | puerto-morelos | ✅ added as `dreams-puerto-morelos-resort-and-spa` (renamed Dreams Puerto Morelos, Nov 2025) |
+| 69 | Secrets Riviera Cancún | puerto-morelos | ✅ added as `secrets-riviera-cancun` |
+| 70 | Breathless Riviera Cancún | puerto-morelos | ✅ added as `breathless-riviera-cancun` |
+| 71 | Excellence Riviera Cancún | puerto-morelos | ✅ added as `excellence-riviera-cancun` |
+| 72 | Azul Beach Resort Riviera Cancún | puerto-morelos | skipped 2026-11-28: renamed Palmar Beach Resort & Spa Riviera Maya (Mar 2025); official site redirects to Villa del Palmar Cancún — confirm it is open before adding |
+| 73 | Zoëtry Paraíso de la Bonita | puerto-morelos | ✅ added as `royalton-reserve-paraiso-de-la-bonita` (renamed Royalton Reserve, Oct 2025) |
+| 74 | Grand Residences Riviera Cancún | puerto-morelos | ✅ added as `grand-residences-riviera-cancun` |
 | 75 | Hotel Riu Palace Mexico | playa-del-carmen | |
 | 76 | Hotel Riu Yucatán | playa-del-carmen | |
 | 77 | Hotel Riu Tequila | playa-del-carmen | |
@@ -207,8 +207,18 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 84 | Secrets Akumal Riviera Maya | riviera-maya | |
 | 85 | Dreams Tulum Resort & Spa | riviera-maya | |
 | 86 | UNICO 20°87° Hotel Riviera Maya | riviera-maya | |
+| 87 | Grand Oasis Palm (same complex as Oasis Palm, own TripAdvisor page) | hotel-zone | |
+| 88 | Hotel NYX Cancún | hotel-zone | |
+| 89 | Occidental Costa Cancún | hotel-zone | |
+| 90 | Barceló Tucancún Beach | hotel-zone | |
+| 91 | Oleo Cancún Playa | hotel-zone | |
+| 92 | Melody Maker Cancún | hotel-zone | |
+| 93 | Hotel Emporio Cancún | hotel-zone | |
+| 94 | Bel Air Collection Resort & Spa Cancún | hotel-zone | |
+| 95 | Wyndham Garden Cancún Downtown | downtown | |
+| 96 | Aloft Cancún | downtown | |
 
-Rows 57–86 were added on 2026-11-27 (list ran low): Cancún-area resorts first, then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
+Rows 57–86 were added on 2026-11-27 and rows 87–96 on 2026-11-28 (list ran low): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
 
 ## Nightly seaweed map refresh
 
