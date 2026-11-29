@@ -16,7 +16,7 @@ import { overallScore } from '../../lib/score';
 import { getCollection, render } from 'astro:content';
 import { AREAS, SITE, AFFILIATE } from '../../lib/site';
 import { hotelBookingLinks, mapUrl, campaign } from '../../lib/stay22';
-import { beachType, seaweedNear, distances, transferEstimate, km, distanceText } from '../../lib/hotelExtras';
+import { beachType, seaweedNear, distances, transferEstimate, km, distanceText, PLACES } from '../../lib/hotelExtras';
 import { COURSES, golfForHotel } from '../../data/golf';
 
 export async function getStaticPaths() {
@@ -61,6 +61,21 @@ const exSections = ex ? ([
   ['🏆 Awards', ex.awards], ['♿ Accessibility', ex.accessibility], ['⚠️ Heads-up', ex.warnings],
 ] as [string, string[]][]).filter(([, v]) => v.length > 0) : [];
 const roomTips = ex && (ex.bestRooms.length || ex.avoidRooms.length) ? ex : null;
+// "At a glance": the answers people want in 5 seconds, including one honest downside. No prices or booking buttons here.
+const myScore = overallScore(d.review);
+const gScore = guestScore(d.ratings);
+const airportKm = d.location ? km(d.location, PLACES.airport) : null;
+// Skip warnings the chips already say (e.g. "Adults only").
+const downside = (ex?.warnings ?? []).find((w) => !/adults only|18 or older/i.test(w)) ?? d.travelers?.complaints?.[0] ?? null;
+const glance = [
+  ['📍', [area?.label, d.address?.match(/Km\s?[\d.]+/i)?.[0]].filter(Boolean).join(', ')],
+  [d.allInclusive ? '🍹' : '🛏️', d.allInclusive ? 'All-inclusive' : 'Room only / optional meals'],
+  [d.adultsOnly ? '🥂' : '👨‍👩‍👧', d.adultsOnly ? 'Adults only' : 'All ages'],
+  myScore != null ? ['★', `My score ${myScore}/10`] : null,
+  gScore != null ? ['⭐', `Guests ${gScore.toFixed(1)}/10`] : null,
+  d.airportMinutes ? ['✈️', `~${d.airportMinutes} min from the airport`] : airportKm != null ? ['✈️', `${distanceText(airportKm)} from the airport`] : null,
+  beach ? ['🏖️', beach.label] : null,
+].filter(Boolean) as [string, string][];
 const fmtCount = (n?: number) => n ? n.toLocaleString('en-US') : '';
 // Reviewed hotels most like this one, so readers can see a real review of a similar stay.
 const reviewedLike = all
@@ -140,6 +155,15 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
 
   <div class="wrap mt-8 grid gap-8 lg:grid-cols-[1fr_340px]">
     <article class="min-w-0 space-y-8">
+      <section class="card reveal p-5" aria-label="At a glance">
+        <p class="eyebrow">At a glance</p>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {glance.map(([i, t]) => <li class="rounded-full bg-sand px-3 py-1.5 text-sm font-semibold text-navy"><span aria-hidden="true">{i}</span> {t}</li>)}
+        </ul>
+        {downside && <p class="mt-3 rounded-xl bg-[#FFF4E5] px-3 py-2 text-sm text-ink/80"><span aria-hidden="true">⚠️</span> <b>Watch out:</b> {downside}</p>}
+        <p class="mt-3 text-xs text-ink/50">Facts checked {monthName(d.factsChecked) ?? 'recently'}{d.travelers ? ' · guest tips summarized from public reviews' : ''}.</p>
+      </section>
+
       {d.needsReview && (
         <p class="rounded-xl border-2 border-dashed border-gold bg-white p-4 text-sm"><b>Draft page.</b> Basic facts still need Esteban's check before launch. This page is hidden from Google until then.</p>
       )}
@@ -262,6 +286,8 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
         </section>
       )}
 
+      {d.travelers && <TravelersSay t={d.travelers} name={d.name} />}
+
       {d.ratings.length > 0 && (
         <section class="card reveal p-6">
           <p class="eyebrow">Public ratings</p>
@@ -277,6 +303,18 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
           <p class="mt-3 text-xs text-ink/50">Ratings from each site, read {[...new Set(d.ratings.map((r) => r.checked))].join(', ')}. They change over time. These aren't BostonVentures scores.</p>
         </section>
       )}
+
+
+
+      {!reviewed && reviewedLike.length > 0 && (
+        <section class="reveal">
+          <h2 class="text-xl font-bold text-navy">Similar hotels I've actually stayed at</h2>
+          <p class="mt-1 text-sm text-ink/60">I haven't reviewed {d.name} yet, but these are the closest matches I've tested myself.</p>
+          <div class="mt-4 grid gap-5 sm:grid-cols-2">{reviewedLike.map((h) => <HotelCard hotel={h} />)}</div>
+        </section>
+      )}
+
+      {!reviewed && <div class="prose-bv"><Content /></div>}
 
       <section class="card reveal p-6" id="quick-facts">
         <p class="font-bold text-navy">Quick facts</p>
@@ -321,18 +359,6 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
           </div>
         </section>
       )}
-
-      {d.travelers && <TravelersSay t={d.travelers} name={d.name} />}
-
-      {!reviewed && reviewedLike.length > 0 && (
-        <section class="reveal">
-          <h2 class="text-xl font-bold text-navy">Similar hotels I've actually stayed at</h2>
-          <p class="mt-1 text-sm text-ink/60">I haven't reviewed {d.name} yet, but these are the closest matches I've tested myself.</p>
-          <div class="mt-4 grid gap-5 sm:grid-cols-2">{reviewedLike.map((h) => <HotelCard hotel={h} />)}</div>
-        </section>
-      )}
-
-      {!reviewed && <div class="prose-bv"><Content /></div>}
 
       <section>
         <h2 class="text-xl font-bold text-navy">Getting there from Cancún airport</h2>

@@ -3,7 +3,7 @@ name: "Barceló Maya Riviera"
 brand: "Barceló"
 area: "riviera-maya"
 allInclusive: true
-adultsOnly: false
+adultsOnly: true
 priceLevel: 2
 bestFor: ["families", "couples"]
 highlights: ["Huge beach with plenty of seating", "One of the biggest pools in the Riviera Maya", "Eat at any of the 14 restaurants across the Barceló Maya complex", "Rooms with a private balcony jacuzzi"]
