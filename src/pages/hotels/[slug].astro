@@ -80,7 +80,14 @@ if (r && overallScore(r) != null) faq.push([`Is ${d.name} worth it?`, `I stayed 
 const img = hotelImage(d);
 const videoId = r?.videoId;
 const book = hotelBookingLinks(d, hotel.id);
-const mapSrc = d.location ? mapUrl({ lat: d.location.lat, lng: d.location.lng, zoom: 15, campaign: campaign(`map_hotel_${hotel.id}`) }) : null;
+// The map names its search box after whatever place is nearest the pin (e.g. a neighbouring resort),
+// so we also pass this hotel's name and address and set the title, so visitors know they're on the right hotel.
+const mapSrc = d.location ? mapUrl({
+  lat: d.location.lat, lng: d.location.lng, zoom: 16,
+  address: [d.name, d.address, 'Quintana Roo, Mexico'].filter(Boolean).join(', '),
+  title: `Prices at ${d.name} and nearby`,
+  campaign: campaign(`map_hotel_${hotel.id}`),
+}) : null;
 
 const schema: any[] = [
   {
