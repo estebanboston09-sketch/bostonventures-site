@@ -16,7 +16,7 @@ const tours = TOURS.filter((t) => t.where).map((t) => ({ kind: 'tour', reviewed:
 const reportDate = new Date(REPORT.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 const beaches = BEACHES.filter((b) => b.at).map((b) => ({
   kind: 'beach', reviewed: false, id: b.name, name: b.name, url: '/tools/seaweed-map', lat: b.at![0], lng: b.at![1],
-  sub: `${b.area} · Seaweed ${reportDate}: ${LEVELS[b.level].label}`, score: null, color: LEVELS[b.level].color,
+  sub: `${b.area} · Beach`, score: null,
 }));
 const points = [...hotels, ...tours, ...beaches];
 ---
@@ -41,7 +41,7 @@ const points = [...hotels, ...tours, ...beaches];
     <div class="mt-3 flex flex-wrap items-center gap-2" id="filters">
       <button type="button" class="chip-btn" data-k="hotel" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#14A3C7]"></span> Hotels ({hotels.length})</button>
       <button type="button" class="chip-btn" data-k="tour" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#22B07D]"></span> Tours & day trips</button>
-      <button type="button" class="chip-btn" data-k="beach" aria-pressed="true"><span class="h-3 w-3 rounded-sm bg-[#F2C230]"></span> Beaches + seaweed</button>
+      <button type="button" class="chip-btn" data-k="beach" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#F2C230]"></span> Beaches</button>
       <label class="ml-1 flex cursor-pointer items-center gap-2 text-sm font-semibold text-navy"><input id="only-reviewed" type="checkbox" class="h-4 w-4 accent-navy" /> ★ Only hotels I reviewed</label>
     </div>
     <div id="map" class="mt-4 h-[70vh] min-h-[420px] overflow-hidden rounded-2xl shadow-sm ring-1 ring-navy/10"></div>
@@ -49,9 +49,9 @@ const points = [...hotels, ...tours, ...beaches];
       <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-sun ring-2 ring-navy align-middle"></span>★ Hotels I reviewed</span>
       <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#14A3C7] align-middle"></span>Other hotels</span>
       <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#22B07D] align-middle"></span>Tours</span>
-      <span>Beach squares show the seaweed level: {Object.values(LEVELS).map((l) => <span class="ml-1"><span class="mr-0.5 inline-block h-2.5 w-2.5 rounded-sm align-middle" style={`background:${l.color}`}></span>{l.label}</span>)}</span>
+      <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#F2C230] align-middle"></span>Beaches</span>
     </div>
-    <p class="mt-2 text-xs text-ink/50">Pins show approximate locations. Use "Directions" for the exact spot. Seaweed levels from the official {REPORT.source} report of {reportDate}. Map data © OpenStreetMap contributors.</p>
+    <p class="mt-2 text-xs text-ink/50">Pins show approximate locations. Use "Directions" for the exact spot. For today's seaweed by beach, see the <a href="/tools/seaweed-map" class="underline">sargassum map</a>. Map data © OpenStreetMap contributors.</p>
   </div>
   <script id="pts" type="application/json" set:html={JSON.stringify(points)} />
 </Base>
@@ -62,7 +62,7 @@ const points = [...hotels, ...tours, ...beaches];
   .bv-pin.reviewed { background: #FFD54A; border-color: #0A6E94; width: 22px; height: 22px; }
   .bv-pin.hotel { background: #14A3C7; }
   .bv-pin.tour { background: #22B07D; }
-  .bv-pin.beach { border-radius: 4px; width: 14px; height: 14px; border-width: 2px; }
+  .bv-pin.beach { background: #F2C230; width: 15px; height: 15px; border-width: 2px; }
   .bv-pin.hit { transform: scale(1.6); box-shadow: 0 0 0 6px rgba(255,213,74,.6); }
   .leaflet-popup-content { margin: 12px 14px; font-family: var(--font-sans); }
 </style>
@@ -84,7 +84,7 @@ const points = [...hotels, ...tours, ...beaches];
     const style = p.color ? ` style="background:${p.color}"` : '';
     const icon = L.divIcon({ className: '', html: `<div class="bv-pin ${cls}"${style}></div>`, iconSize: [22, 22], iconAnchor: [11, 11] });
     const dir = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.kind === 'beach' ? `${p.lat},${p.lng}` : p.name + ' Quintana Roo')}`;
-    const open = p.kind === 'beach' ? 'See the seaweed map →' : 'Open page →';
+    const open = p.kind === 'beach' ? 'Seaweed here today? →' : 'Open page →';
     const m = L.marker([p.lat, p.lng], { icon, title: p.name }).bindPopup(
       `<p style="font-weight:700;color:#0A6E94;font-size:15px;margin:0">${p.reviewed ? '★ ' : ''}${esc(p.name)}${p.score != null ? ` <span style="background:#0A6E94;color:#FFD54A;border-radius:99px;padding:1px 7px;font-size:12px">${p.score}</span>` : ''}</p>
        <p style="margin:4px 0 8px;font-size:12px;color:#456">${esc(p.sub)}</p>
