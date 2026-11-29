@@ -38,13 +38,29 @@ export const INTEREST_LABELS: Record<Interest, string> = {
 export const TOURS: Tour[] = [
   {
     slug: 'whale-shark-tour-cancun', where: [21.2587, -86.748], name: 'Swim with whale sharks',
-    short: 'Boat out to open water and snorkel next to the biggest fish on the planet.',
+    short: 'Boat out from Cancún to open water and snorkel next to the biggest fish on the planet. No need to go to Holbox.',
     interests: ['sea-life', 'nature', 'adrenaline'], kids: 'ok', energy: 3, length: 'full',
-    travel: 'Boats leave from Cancún or Isla Mujeres; the sharks are 1–2+ hours offshore',
-    months: [6, 7, 8, 9],
-    localTip: 'Season runs roughly June to September, with July and August the most reliable. Take seasickness pills before you board — the open sea can be rough.',
+    travel: 'Boats leave from Cancún, right next to the Isla Mujeres ferry; about 1 hour by boat to the sharks',
+    months: [5, 6, 7, 8, 9],
+    localTip: 'The season officially runs May 15 to September 17, with July and August the best. Take seasickness medicine before you board, not once you feel sick.',
     goodFor: 'Confident swimmers who want a once-in-a-lifetime animal encounter.',
     skipIf: 'You get badly seasick or are not comfortable in deep open water.',
+    reviewed: {
+      videoId: '-9xeOy5eG6E', videoDate: '2026-11',
+      chapters: [{ label: 'Where it leaves & season', start: 28 }, { label: 'Boat ride & dolphins', start: 60 }, { label: 'Seasickness', start: 82 }, { label: 'The rules', start: 113 }, { label: 'The encounter', start: 167 }, { label: 'Giant manta ray', start: 247 }, { label: 'Price & tour types', start: 281 }, { label: 'Is it worth it?', start: 344 }],
+      verdict: "100% yes. Being in the water next to an animal this size takes your breath away, and you come out respecting the ocean more. Go with a responsible operator, book a small group if you can, and leave the regular sunscreen at the hotel.",
+      notes: [
+        "You don't have to go to Holbox: our boat left from Cancún, next to the Isla Mujeres ferry, and reached the sharks in about an hour.",
+        'Be at the dock around 8–9 a.m.',
+        'On the way we saw dolphins swimming by the boat, then the whale sharks, and even a giant manta ray. The dolphins and the manta were pure luck.',
+        'The boat is small and bounces a bit. The sea was calm for us, but if you get seasick, take medicine before you go.',
+        'The rules are real and the guides enforce them: no regular sunscreen (use biodegradable or a face-covering guard), never touch the sharks, keep about 2–3 meters away, and only two swimmers go in at a time with a guide.',
+        'The boat drops you in right beside a shark and you swim alongside it. They are huge but slow and just keep feeding. Watch around you, because another one can come up behind you.',
+        'Whale sharks are endangered and the area is a protected reserve.',
+        'We did a semi-private tour (just our family and a group of two) and swam with the sharks for about an hour. Cheaper tours put more people on the boat, so you get less time in the water.',
+      ],
+      prices: { text: 'about 4,000 MXN per person (roughly $220–230 USD) for a semi-private tour', checked: '2026-11' },
+    },
   },
   {
     slug: 'chichen-itza-day-trip', where: [20.6843, -88.5678], name: 'Chichén Itzá day trip',

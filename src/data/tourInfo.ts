@@ -130,6 +130,12 @@ export const TOUR_INFO: Record<string, TourInfo> = {
     tips: ['Front-row or seated tickets matter if you want to see the show', 'Arrive early even with a "Gold" ticket', 'Eat before you go'],
     bring: ['A card to pay for extras inside'],
   },
+  'whale-shark-tour-cancun': {
+    checked: '2026-11',
+    timeNeeded: 'Most of the day: about 1 hour by boat each way, plus your time in the water',
+    tips: ['Book a small or semi-private group: only two people swim at a time, so fewer people means more time with the sharks', 'Take seasickness medicine before you board if you are prone to it', 'The rules are enforced: no touching, keep 2–3 meters away, always swim with your guide'],
+    bring: ['Biodegradable sunscreen, or a guard that covers your face (regular sunscreen is not allowed)', 'Seasickness medicine', 'A towel and a change of clothes'],
+  },
   // New tours
   'akumal-sea-turtles': {
     checked: '2026-11',
