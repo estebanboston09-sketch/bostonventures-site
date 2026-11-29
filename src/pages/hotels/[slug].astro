@@ -306,13 +306,6 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
 
 
 
-      {!reviewed && reviewedLike.length > 0 && (
-        <section class="reveal">
-          <h2 class="text-xl font-bold text-navy">Similar hotels I've actually stayed at</h2>
-          <p class="mt-1 text-sm text-ink/60">I haven't reviewed {d.name} yet, but these are the closest matches I've tested myself.</p>
-          <div class="mt-4 grid gap-5 sm:grid-cols-2">{reviewedLike.map((h) => <HotelCard hotel={h} />)}</div>
-        </section>
-      )}
 
       {!reviewed && <div class="prose-bv"><Content /></div>}
 
@@ -369,6 +362,14 @@ schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: 
         </div>
         <div class="mt-4"><TravelEssentials noTransfer /></div>
       </section>
+
+      {!reviewed && reviewedLike.length > 0 && (
+        <section class="reveal">
+          <h2 class="text-xl font-bold text-navy">Similar hotels I've actually stayed at</h2>
+          <p class="mt-1 text-sm text-ink/60">I haven't reviewed {d.name} yet, but these are the closest matches I've tested myself.</p>
+          <div class="mt-4 grid gap-5 sm:grid-cols-2">{reviewedLike.map((h) => <HotelCard hotel={h} />)}</div>
+        </section>
+      )}
 
       <section class="card reveal p-6">
         <h2 class="text-xl font-bold text-navy">Questions about {d.name}</h2>
