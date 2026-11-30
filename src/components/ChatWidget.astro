@@ -31,6 +31,7 @@
   .bv-msg.typing { opacity: .6; }
 </style>
 <script>
+  const hotelUrl = (id: string) => ['', 'hotels', id].join('/');
   import { findHotels, norm } from '../lib/fuzzy';
   const $ = (id: string) => document.getElementById(id)!;
   const panel = $('bv-chat-panel'), openBtn = $('bv-chat-open'), log = $('bv-chat-log'), input = $('bv-chat-input') as HTMLInputElement;
@@ -82,7 +83,7 @@
     const hit = hits.length === 1 ? hits[0] : null;
     ph()?.capture?.('chat_question', { question: q.slice(0, 300), page: location.pathname, matched_hotel: hits.map((h) => h.s).join(',') || null });
     if (hits.length > 1 && hits.length <= 8) {
-      const a = `I have ${hits.length} hotels that match:\n${hits.map((h) => `• [${h.name}](/hotels/${h.s}) (${h.area})${h.g != null ? ` · guests ${h.g.toFixed(1)}/10` : ''}`).join('\n')}\n\n[Compare them side by side](/hotels/compare?h=${hits.slice(0, 3).map((h) => h.s).join(',')})`;
+      const a = `I have ${hits.length} hotels that match:\n${hits.map((h) => `• [${h.name}](${hotelUrl(h.s)}) (${h.area})${h.g != null ? ` · guests ${h.g.toFixed(1)}/10` : ''}`).join('\n')}\n\n[Compare them side by side](/hotels/compare?h=${hits.slice(0, 3).map((h) => h.s).join(',')})`;
       t.className = 'bv-msg bot'; t.innerHTML = md(a);
       msgs.push({ role: 'assistant', content: a }); save(); busy = false;
       return;
@@ -90,7 +91,7 @@
     if (hit) {
       const score = hit.m != null ? `My score from my stay: **${hit.m}/10**. ` : '';
       const guests = hit.g != null ? `Guest score from the big review sites: **${hit.g.toFixed(1)}/10**.` : '';
-      const a = `**${hit.name}** (${hit.area}). ${score}${guests}\n\n[See everything about ${hit.name}](/hotels/${hit.s}): pools, beach, restaurants, best rooms and what guests say.\n[Compare it with other hotels](/hotels/compare?h=${hit.s})\n\nOr ask me anything specific about it.`;
+      const a = `**${hit.name}** (${hit.area}). ${score}${guests}\n\n[See everything about ${hit.name}](${hotelUrl(hit.s)}): pools, beach, restaurants, best rooms and what guests say.\n[Compare it with other hotels](/hotels/compare?h=${hit.s})\n\nOr ask me anything specific about it.`;
       t.className = 'bv-msg bot'; t.innerHTML = md(a);
       msgs.push({ role: 'assistant', content: a }); save(); busy = false;
       return;

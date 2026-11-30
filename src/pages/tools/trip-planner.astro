@@ -118,6 +118,7 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
   <script id="plan-data" type="application/json" set:html={JSON.stringify({ hotels: hotelList, guide: AREA_GUIDE, beaches, report: REPORT.date, months: MONTHS, extras: tourExtras })} />
 </Base>
 <script>
+  const hotelUrl = (id: string) => ['', 'hotels', id].join('/');
   import { rankTours, seasonNote, type Prefs } from '../../lib/tourMatch';
   import type { Tour } from '../../data/tours';
   const TOURS: Tour[] = JSON.parse(document.getElementById('tour-data')!.textContent!);
@@ -282,7 +283,7 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
     $('plan-title').textContent = `${nights} night${nights > 1 ? 's' : ''} at ${stayName}: ${fmt(a)} – ${fmt(b)}`;
     const tempF = (c: number) => Math.round(c * 9 / 5 + 32);
     $('season').innerHTML = [
-      `<div class="card p-4 text-sm"><p class="font-bold text-navy">📍 Your base: ${esc(G.label)}</p><p class="mt-1 text-ink/70">${esc(G.vibe)} ${esc(G.gettingAround)}</p>${hotel ? `<a href="/hotels/${hotel.id}" class="mt-2 inline-block font-semibold underline">Your hotel's page →</a>` : ''}</div>`,
+      `<div class="card p-4 text-sm"><p class="font-bold text-navy">📍 Your base: ${esc(G.label)}</p><p class="mt-1 text-ink/70">${esc(G.vibe)} ${esc(G.gettingAround)}</p>${hotel ? `<a href="${hotelUrl(hotel.id)}" class="mt-2 inline-block font-semibold underline">Your hotel's page →</a>` : ''}</div>`,
       `<p class="rounded-xl bg-sand px-4 py-2.5 text-sm">🌤️ ${M.name}: highs around ${M.highC}°C (${tempF(M.highC)}°F), sea ${M.seaC}°C (${tempF(M.seaC)}°F), about ${M.rainDays} rainy days. ${esc(M.note)}${M.wildlife ? ' ' + esc(M.wildlife) : ''}</p>`,
       ...seasonNote(month).map((n) => `<p class="rounded-xl bg-sun/30 px-4 py-2.5 text-sm">${n}</p>`),
     ].join('');

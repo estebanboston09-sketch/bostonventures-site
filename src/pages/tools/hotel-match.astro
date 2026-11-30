@@ -57,6 +57,8 @@ const placeLabels: Record<string, string> = { ...CITIES, 'hotel-zone': 'the Canc
   <script id="hotel-data" type="application/json" set:html={JSON.stringify({ hotels, places, placeLabels })} />
 </Base>
 <script>
+  // Built at runtime so search engines don't read a half-made link in the page code.
+  const hotelUrl = (id: string) => ['', 'hotels', id].join('/');
   type H = { id: string; name: string; area: string; areaLabel: string; ai: boolean; adults: boolean; price: number; tags: string[]; reviewed: boolean; city: string };
   const DATA = JSON.parse(document.getElementById('hotel-data')!.textContent!);
   const HOTELS: H[] = DATA.hotels;
@@ -142,11 +144,11 @@ const placeLabels: Record<string, string> = { ...CITIES, 'hotel-zone': 'the Canc
       <li class="card flex gap-4 p-5">
         <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full ${n === 0 ? 'bg-sun' : 'bg-sand-2'} font-bold text-navy">${n + 1}</span>
         <div class="min-w-0 flex-1">
-          <a href="/hotels/${r.h.id}" class="text-lg font-bold text-navy hover:underline">${r.h.reviewed ? '★ ' : ''}${r.h.name}</a>
+          <a href="${hotelUrl(r.h.id)}" class="text-lg font-bold text-navy hover:underline">${r.h.reviewed ? '★ ' : ''}${r.h.name}</a>
           <p class="text-sm text-ink/60">${r.h.areaLabel} · ${r.h.ai ? 'All-inclusive' : 'Room only'} · ${r.h.adults ? 'Adults-only' : 'Kids welcome'}</p>
           <div class="mt-2 flex flex-wrap gap-1.5">${r.why.map((w) => `<span class="chip">${w}</span>`).join('')}</div>
         </div>
-        <a href="/hotels/${r.h.id}" class="btn-sun hidden self-center text-sm sm:inline-flex">View</a>
+        <a href="${hotelUrl(r.h.id)}" class="btn-sun hidden self-center text-sm sm:inline-flex">View</a>
       </li>`).join('') : '<li class="card p-6">No exact match yet — try "Doesn\'t matter" on a question or two. More hotels are being added every week.</li>';
   }
   draw();

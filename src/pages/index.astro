@@ -115,6 +115,8 @@ const areaPick = ['hotel-zone', 'playa-del-carmen', 'south-cancun', 'costa-mujer
     </div>
   </section>
   <script>
+  // Built at runtime so search engines don't read a half-made link in the page code.
+  const hotelUrl = (id: string) => ['', 'hotels', id].join('/');
     import { fuzzyMatch } from '../lib/fuzzy';
     const H: { s: string; n: string; a: string }[] = JSON.parse(document.getElementById('home-hotels')!.textContent!);
     const inp = document.getElementById('home-hotel') as HTMLInputElement, dd = document.getElementById('home-hotel-dd')!;
@@ -126,7 +128,7 @@ const areaPick = ['hotel-zone', 'playa-del-carmen', 'south-cancun', 'costa-mujer
       if (q.length < 2) { dd.classList.add('hidden'); return; }
       const hits = H.filter((h) => fuzzyMatch(q, `${h.n} ${h.a}`)).slice(0, 8);
       dd.innerHTML = hits.length
-        ? hits.map((h) => `<a href="/hotels/${h.s}" class="block rounded-lg px-3 py-2 hover:bg-sand" data-track="home_hotel_search_pick"><b class="text-navy">${esc(h.n)}</b> <span class="text-sm text-ink/50">· ${esc(h.a)}</span></a>`).join('')
+        ? hits.map((h) => `<a href="${hotelUrl(h.s)}" class="block rounded-lg px-3 py-2 hover:bg-sand" data-track="home_hotel_search_pick"><b class="text-navy">${esc(h.n)}</b> <span class="text-sm text-ink/50">· ${esc(h.a)}</span></a>`).join('')
         : `<p class="px-3 py-2 text-sm text-ink/70">"${esc(q)}" isn't on the site yet. New hotels go up every night. <a class="font-semibold underline" href="/tools/hotel-match">Find similar hotels →</a></p>`;
       dd.classList.remove('hidden');
       if (!hits.length && q.length >= 3) miss = setTimeout(() => (window as any).posthog?.capture?.('hotel_not_found', { q, page: 'home' }), 1500);

@@ -71,6 +71,8 @@ const hotels = (await getCollection('hotels'))
   .cmp .win { background: rgb(255 213 74 / .22); }
 </style>
 <script>
+  // Built at runtime so search engines don't read a half-made link in the page code.
+  const hotelUrl = (id: string) => ['', 'hotels', id].join('/');
   import { norm, wordMatches } from '../../lib/fuzzy';
   type H = { id: string; name: string; area: string; ai: boolean; adults: boolean; price: number; priceText: string; overall: number | null; scores: { label: string; value: number }[]; verdict: string; reviewed: boolean; bestFor: string[]; airport: number | null; img: string | null;
     guest: number | null; guestCount: number; guestParts: string[]; built: string; pools: string[]; beach: string[]; kids: string[]; spa: string[]; walk: string[]; wifi: string; bestRoom: string[]; avoidRoom: string[]; restaurants: number; love: string[]; watch: string[]; guestSummary: string; book: { booking: string; expedia: string } };
@@ -115,7 +117,7 @@ const hotels = (await getCollection('hotels'))
     const row = (label: string, cells: string[], wins: boolean[] = []) => `<div class="lab">${label}</div>${cells.map((c, i) => `<div class="${wins[i] ? 'win' : ''}">${c}</div>`).join('')}`;
     const overall = hs.map((h) => h.overall);
     let html = `<div class="cmp card overflow-hidden" style="${cols}">`;
-    html += `<div class="lab"></div>${hs.map((h) => `<div class="!bg-navy text-white">${h.img ? `<img src="${h.img}" alt="" class="mb-2 aspect-video w-full rounded-lg object-cover">` : ''}<a class="font-bold hover:underline" href="/hotels/${h.id}">${h.name}</a><p class="text-xs text-teal">${h.area}</p></div>`).join('')}`;
+    html += `<div class="lab"></div>${hs.map((h) => `<div class="!bg-navy text-white">${h.img ? `<img src="${h.img}" alt="" class="mb-2 aspect-video w-full rounded-lg object-cover">` : ''}<a class="font-bold hover:underline" href="${hotelUrl(h.id)}">${h.name}</a><p class="text-xs text-teal">${h.area}</p></div>`).join('')}`;
     const anyReviewed = hs.some((h) => h.reviewed);
     const g = hs.map((h) => h.guest);
     const k = (n: number) => (n >= 1000 ? `${Math.round(n / 100) / 10}k` : String(n));
@@ -147,7 +149,7 @@ const hotels = (await getCollection('hotels'))
     opt('Watch out for', (h) => ul(h.watch), (h) => h.watch.length > 0);
     html += row('Best for', hs.map((h) => h.bestFor.map((t) => `<span class="chip mr-1 mb-1 capitalize">${t.replace('-', ' ')}</span>`).join('')));
     html += row(anyReviewed ? 'Verdict' : 'In short', hs.map((h) => (h.verdict ? `<p class="text-sm"><b>My verdict:</b> "${esc(h.verdict)}"</p>` : h.guestSummary ? `<p class="text-sm"><b>Guests say:</b> ${esc(h.guestSummary)}</p>` : '<span class="text-sm text-ink/50">—</span>')));
-    html += row('', hs.map((h) => `<a href="/hotels/${h.id}" class="btn-sun w-full text-sm">See hotel →</a>`));
+    html += row('', hs.map((h) => `<a href="${hotelUrl(h.id)}" class="btn-sun w-full text-sm">See hotel →</a>`));
     out.innerHTML = html + '</div><p class="mt-3 text-xs text-ink/50">Highlighted = the best score in that row. Guest score averages the public ratings I have read (TripAdvisor, Booking.com, Google, Expedia), each turned into a score out of 10. Pools, beach, rooms and \"guests love\" are summed up in my own words from hotel sites and public reviews.</p>';
   }
   results.addEventListener('click', (e) => {
