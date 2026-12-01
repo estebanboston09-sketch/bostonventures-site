@@ -1,0 +1,27 @@
+---
+name: "Fiesta Inn Cancún Las Américas"
+brand: "Fiesta Inn"
+area: "downtown"
+address: "Av. Bonampak Lote 1, Mz 1, SM 6, Plaza Las Américas, 77500 Cancún, Q.R."
+allInclusive: false
+adultsOnly: false
+rooms: 187
+airportMinutes: 15
+priceLevel: 2
+bestFor: ["budget"]
+highlights: ["Business hotel built into Plaza Las Américas mall, with shops and restaurants at the door", "Rooftop pool and terrace with views toward the lagoon", "Restaurant open from breakfast to late evening, plus 24-hour room service", "Meeting rooms and a 360° lounge workspace for business travelers"]
+goodToKnow: ["No beach: the Hotel Zone beaches are a bus or taxi ride away", "Breakfast buffet costs extra unless your rate includes it", "Parking costs extra", "No pets; service animals are allowed (Expedia)", "Smoke-free hotel"]
+location: {"lat": 21.1452, "lng": -86.8205}
+about: "A modern Fiesta Inn, part of Grupo Posadas, built into Plaza Las Américas, downtown Cancún's biggest mall. It is aimed at business travelers and short city stays, with a rooftop pool, a gym and meeting rooms, and the Hotel Zone about 10 minutes away by car. Guests like the clean rooms, the staff and the mall location, and some find it pricey for a city hotel."
+amenities: ["Rooftop pool", "Fitness center", "Restaurant", "24-hour room service", "Free Wi-Fi", "Meeting rooms", "Paid parking"]
+dining: [{"name": "Restaurant", "type": "Breakfast, lunch and dinner, 6 am–11 pm, with a daily breakfast buffet", "note": "Breakfast buffet about USD 21 adults / USD 11 children unless included (Expedia, Nov 2026)"}, {"name": "Room service", "type": "24 hours"}]
+practical: [{"label": "Check-in / out", "value": "3 pm / noon"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Parking", "value": "On site, for a fee"}, {"label": "Wi-Fi", "value": "Free high-speed Wi-Fi"}, {"label": "Pets", "value": "Not allowed; service animals welcome (Expedia)"}, {"label": "Smoking", "value": "Smoke-free hotel"}, {"label": "Airport", "value": "About 15 minutes by car; no airport shuttle"}, {"label": "City tax", "value": "About USD 5 per room per night (Expedia, Nov 2026)"}]
+travelers: {"summary": "Guests mostly praise the friendly staff, clean and modern rooms and the location inside the mall. The complaints are about so-so restaurant food, rooms that feel small or basic for the price, and a lobby work area that can be noisy.", "praise": ["Friendly staff, often named in reviews", "Clean, modern rooms with comfortable beds", "Mall location with shops and places to eat steps away, which guests find safe", "Rooftop pool and gym", "Handy for tour pickups"], "complaints": ["Restaurant and breakfast food called bland or poor by some", "Rooms can feel small or basic, and some see it as overpriced", "Noise in the work area near the entrance and restaurant", "Car drop-off at the entrance is awkward with luggage"], "basedOn": "TripAdvisor and Expedia reviews, read Nov 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d3159123-Reviews-Fiesta_Inn_Cancun_Las_Americas-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cancun-Hotels-Fiesta-Inn-Cancun-Las-Americas.h4968483.Hotel-Information"}]}
+extras: {"rooms": ["187 rooms (Posadas fact sheet and Expedia)", "Non-smoking rooms, suites and family rooms listed on TripAdvisor"], "extraCosts": ["Breakfast buffet unless included in your rate", "Parking", "Late check-in or check-out subject to availability"], "accessibility": ["Elevator and wheelchair-accessible path to it (Expedia)"], "warnings": ["No beach access", "Some guests found the car drop-off area hard to use"], "pools": ["Rooftop pool and terrace with loungers (TripAdvisor, Oyster)"], "activities": ["Gym", "Lounge 360° workspace and business center"], "wifi": "Free high-speed Wi-Fi in rooms and public areas.", "beachReality": ["No beach and no beach shuttle mentioned; Hotel Zone beaches are reached by taxi or by the buses that leave from Plaza Las Américas"], "walkable": ["Plaza Las Américas mall, attached", "Starbucks, Sushi Itto, Olive Garden and other chains within a few minutes", "Casinos about a 5–6 minute walk (Expedia)", "Malecón Tajamar nearby (Posadas fact sheet)"], "built": "Built 2012, renovated 2018 (Successful Meetings)"}
+ratings: [{"site": "TripAdvisor", "score": 4.0, "outOf": 5, "count": 928, "rank": "#89 of 251 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-d3159123", "checked": "Nov 2026"}, {"site": "Expedia", "score": 8.6, "outOf": 10, "count": 1001, "url": "https://www.expedia.com/Cancun-Hotels-Fiesta-Inn-Cancun-Las-Americas.h4968483.Hotel-Information", "checked": "Nov 2026"}]
+factsChecked: "2026-11"
+needsReview: false
+officialUrl: "https://www.fiestainn.com/en/fiesta-inn-cancun-las-americas"
+sources: [{"url": "https://directorio.posadas.com/fshoteles/finn/FICUC.pdf", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d3159123-Reviews-Fiesta_Inn_Cancun_Las_Americas-Cancun_Yucatan_Peninsula.html", "checked": "2026-11"}, {"url": "https://www.expedia.com/Cancun-Hotels-Fiesta-Inn-Cancun-Las-Americas.h4968483.Hotel-Information", "checked": "2026-11"}, {"url": "https://oyster.com/cancun/hotels/fiesta-inn-cancun-las-americas", "checked": "2026-11"}, {"url": "https://www.successfulmeetings.com/Meeting-Event-Venues/Cancun/Convention-Hotel/Fiesta-Inn-Cancun-Las-Americas-p5228825", "checked": "2026-11"}]
+photos: []
+---

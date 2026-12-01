@@ -142,11 +142,11 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 22 | Beach Palace | hotel-zone | ✅ added as `beach-palace` |
 | 23 | Grand Velas Riviera Maya | riviera-maya | ✅ added as `grand-velas-riviera-maya` |
 | 24 | Secrets Maroma Beach | riviera-maya | ✅ added as `secrets-maroma-beach` |
-| 25 | Iberostar Grand Paraíso | riviera-maya |
+| 25 | Iberostar Grand Paraíso | riviera-maya | ✅ added as `joia-paraiso-by-iberostar` (renamed JOIA Paraíso by Iberostar, adults-only) |
 | 26 | Valentin Imperial Riviera Maya | riviera-maya | ✅ added as `valentin-imperial-riviera-maya` |
 | 27 | The Fives Beach Hotel | playa-del-carmen | ✅ added as `the-fives-beach-hotel` |
 | 28 | Hard Rock Hotel Riviera Maya | riviera-maya | ✅ added as `hard-rock-hotel-riviera-maya` |
-| 29 | Bahia Principe Grand Tulum | tulum | (Google now lists it as Bahia Principe Explore Tulum: check the current name first) |
+| 29 | Bahia Principe Grand Tulum | tulum | ✅ added as `bahia-principe-explore-tulum` (renamed Bahia Principe Explore Tulum; it is in Akumal) |
 | 30 | Hotel Riu Caribe | hotel-zone | ✅ added as `riu-caribe` |
 | 31 | Hotel Riu Latino | costa-mujeres | ✅ added as `riu-latino` |
 | 32 | Riu Palace Costa Mujeres | costa-mujeres |✅ added as `riu-palace-costa-mujeres` |
@@ -192,14 +192,14 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 69 | Secrets Riviera Cancún | puerto-morelos | ✅ added as `secrets-riviera-cancun` |
 | 70 | Breathless Riviera Cancún | puerto-morelos | ✅ added as `breathless-riviera-cancun` |
 | 71 | Excellence Riviera Cancún | puerto-morelos | ✅ added as `excellence-riviera-cancun` |
-| 72 | Azul Beach Resort Riviera Cancún | puerto-morelos | skipped 2026-11-28: renamed Palmar Beach Resort & Spa Riviera Maya (Mar 2025); official site redirects to Villa del Palmar Cancún — confirm it is open before adding |
+| 72 | Azul Beach Resort Riviera Cancún | puerto-morelos | ✅ added as `iberostar-selection-riviera-cancun` (Azul Beach → Palmar Beach → Iberostar Selection Riviera Cancún, Nov 2025; map pin estimated: check it) |
 | 73 | Zoëtry Paraíso de la Bonita | puerto-morelos | ✅ added as `royalton-reserve-paraiso-de-la-bonita` (renamed Royalton Reserve, Oct 2025) |
 | 74 | Grand Residences Riviera Cancún | puerto-morelos | ✅ added as `grand-residences-riviera-cancun` |
 | 75 | Hotel Riu Palace Mexico | playa-del-carmen | ✅ added as `riu-palace-mexico` (now adults-only after renovation, 2026) |
 | 76 | Hotel Riu Yucatán | playa-del-carmen | ✅ added as `riu-yucatan` |
-| 77 | Hotel Riu Tequila | playa-del-carmen | |
-| 78 | Ocean Riviera Paradise | playa-del-carmen | |
-| 79 | Rosewood Mayakoba | riviera-maya | |
+| 77 | Hotel Riu Tequila | playa-del-carmen | ✅ added as `riu-tequila` |
+| 78 | Ocean Riviera Paradise | playa-del-carmen | ✅ added as `ocean-riviera-paradise` |
+| 79 | Rosewood Mayakoba | riviera-maya | ✅ added as `rosewood-mayakoba` |
 | 80 | Fairmont Mayakoba | riviera-maya | |
 | 81 | Banyan Tree Mayakoba | riviera-maya | |
 | 82 | Andaz Mayakoba | riviera-maya | |
@@ -231,9 +231,28 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 108 | Privilege Aluxes Isla Mujeres | isla-mujeres | ✅ added as `privilege-aluxes-isla-mujeres` |
 | 109 | Ixchel Beach Hotel | isla-mujeres | ✅ added as `ixchel-beach-hotel` |
 | 110 | Holiday Inn Cancún Arenas (now Ocean View Cancún Arenas) | hotel-zone | skipped 2026-11-29: no official site found |
-| 111 | Cyan Cancún Resort & Spa (ex Bel Air Collection) | hotel-zone | |
+| 111 | Cyan Cancún Resort & Spa (ex Bel Air Collection) | hotel-zone | ✅ added as `cyan-cancun-resort-and-spa` (map pin estimated: check it) |
+| 112 | Garza Blanca Resort & Spa Cancún | costa-mujeres | ✅ added as `garza-blanca-resort-and-spa-cancun` (map pin estimated: check it) |
+| 113 | Beloved Playa Mujeres by Excellence | costa-mujeres | ✅ added as `beloved-playa-mujeres` (map pin estimated: check it) |
+| 114 | Hotel Mousai Cancún | costa-mujeres | ✅ added as `hotel-mousai-cancun` (map pin estimated: check it) |
+| 115 | Isla Mujeres Palace | isla-mujeres | ✅ added as `almare-a-luxury-collection-resort-isla-mujeres` (now Almare, a Luxury Collection Resort; no photo yet) |
+| 116 | Hotel Na Balam Isla Mujeres | isla-mujeres | skipped 2026-11-30: no official website found |
+| 117 | The Royal Cancún (Royal Resorts) | hotel-zone | ✅ added as `the-royal-cancun` |
+| 118 | The Royal Islander | hotel-zone | ✅ skipped 2026-11-30: closed July 2023 |
+| 119 | Solymar Cancún Beach Resort | hotel-zone | ✅ added as `solymar-cancun-beach-resort` |
+| 120 | Hotel Kin Ha (now Beachscape Kin Ha Villas & Suites) | hotel-zone | ✅ added as `beachscape-kin-ha-villas-and-suites` |
+| 121 | Canopy by Hilton Cancún La Isla | hotel-zone | ✅ added as `canopy-by-hilton-cancun-la-isla` |
+| 122 | Krystal Urban Cancún | downtown | ✅ added as `krystal-urban-cancun-and-beach-club` |
+| 123 | Fiesta Inn Cancún Las Américas | downtown | ✅ added as `fiesta-inn-cancun-las-americas` (pin estimated, no photo yet) |
+| 124 | Courtyard by Marriott Cancún Airport | other | ✅ added as `courtyard-cancun-airport` |
+| 125 | Laguna Suites Golf & Spa | hotel-zone | ✅ added as `laguna-suites-golf-and-spa` (pin approximate, no photo yet) |
+| 126 | Smart Cancún by Oasis | downtown | closed until 2026-12-15: add after it reopens |
+| 127 | Ocean Dream Cancún by GuruHotel | hotel-zone | skipped 2026-11-30: no official website found |
+| 128 | Hotel Margaritas Cancún | downtown | skipped 2026-11-30: no official site, no reviews since 2020 |
+| 129 | Imperial Las Perlas | hotel-zone | skipped 2026-11-30: no official website found |
+| 130 | Cancún Clipper Club | hotel-zone | skipped 2026-11-30: no official website found |
 
-Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 and rows 97–111 on 2026-11-29 (list ran low; more Cancún / Isla Mujeres hotels): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
+Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 rows 97–111 on 2026-11-29 and rows 112–130 on 2026-11-30 (list ran low; more Cancún / Isla Mujeres hotels): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
 
 ## Nightly seaweed map refresh
 
