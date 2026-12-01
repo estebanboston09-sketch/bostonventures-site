@@ -17,6 +17,8 @@ export interface Tour {
   travel: string;
   months?: number[]; // 1–12, only for seasonal tours
   localTip: string;
+  photo?: string; // free-licensed (Wikimedia Commons) or official photo; never guest photos
+  photoCredit?: { text: string; url: string };
   goodFor: string;
   skipIf: string;
   where?: [number, number]; // approximate map pin
@@ -121,6 +123,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'xplor-park', where: [20.5905, -87.13], name: 'Xplor park',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vista_Parque_Xplor_desde_torre_escénica.JPG?width=1200', photoCredit: { text: 'Photo: Jose David Martinez Ramirez / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Vista_Parque_Xplor_desde_torre_escénica.JPG' },
     short: 'Ziplines, amphibious jeeps, underground river swims and cave rafting.',
     interests: ['adrenaline', 'theme-parks', 'cenotes'], kids: 'ok', energy: 3, length: 'full',
     travel: 'About 1 hour 15 minutes south',
@@ -148,6 +151,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'cozumel-snorkel', where: [20.5083, -86.9458], name: 'Cozumel reef snorkel',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Arrecifes_de_Cozumel_National_Park.jpg?width=1200', photoCredit: { text: 'Photo: Matthew T Rader / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Arrecifes_de_Cozumel_National_Park.jpg' },
     short: 'Some of the best reef snorkeling in Mexico, reached by ferry from Playa del Carmen.',
     interests: ['sea-life', 'beach', 'nature'], kids: 'ok', energy: 2, length: 'full',
     travel: 'About 1 hour to Playa del Carmen, then a ferry',
@@ -157,6 +161,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'holbox-day-trip', where: [21.5229, -87.3794], name: 'Holbox island',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Beach_Holbox_island_Mexico_Strand_(20185025201).jpg?width=1200', photoCredit: { text: 'Photo: dronepicr / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Beach_Holbox_island_Mexico_Strand_(20185025201).jpg' },
     short: 'Car-free island with sandbars, flamingos and a slow, barefoot vibe.',
     interests: ['beach', 'nature', 'food-culture'], kids: 'ok', energy: 1, length: 'full',
     travel: 'About 2 hours to Chiquilá, then a ferry',
@@ -175,6 +180,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'jungle-tour-speedboat', where: [21.1, -86.77], name: 'Jungle tour speedboat',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nichupte_Lagoon_(13061048535).jpg?width=1200', photoCredit: { text: 'Photo: David Stanley / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Nichupte_Lagoon_(13061048535).jpg' },
     short: 'Drive your own speedboat through the mangroves of the lagoon, then snorkel the reef.',
     interests: ['adrenaline', 'sea-life', 'nature'], kids: 'ok', energy: 2, length: 'half',
     travel: 'Leaves from the Hotel Zone lagoon side',
@@ -184,6 +190,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'musa-underwater-museum', where: [21.031, -86.78], name: 'MUSA underwater museum',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen_Underwater_(21722501543).jpg?width=1200', photoCredit: { text: 'Photo: Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Volkswagen_Underwater_(21722501543).jpg' },
     short: 'Snorkel or dive over hundreds of underwater sculptures that became an artificial reef.',
     interests: ['sea-life', 'nature'], kids: 'ok', energy: 2, length: 'half',
     travel: 'Boats leave from the Hotel Zone or Isla Mujeres',
@@ -234,6 +241,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'cancun-taco-tour', where: [21.161, -86.827], name: 'Downtown taco & food night',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tacos_2.jpg?width=1200', photoCredit: { text: 'Photo: Popo le Chien / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Tacos_2.jpg' },
     short: 'Eat where locals eat in downtown Cancún: tacos al pastor, marquesitas, mezcal.',
     interests: ['food-culture', 'party'], kids: 'great', energy: 1, length: 'half',
     travel: 'About 20–30 minutes from the Hotel Zone',
@@ -243,6 +251,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'coco-bongo-night', where: [21.1338, -86.7465], name: 'Night out in the party zone',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Coco_Bongo,_puts_Vegas_nightlife_to_shame.jpg?width=1200', photoCredit: { text: 'Photo: Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Coco_Bongo,_puts_Vegas_nightlife_to_shame.jpg' },
     short: 'Coco Bongo and the clubs at Punta Cancún — shows, acrobats and big-club nights.',
     interests: ['party'], kids: 'no', energy: 2, length: 'half',
     travel: 'In the Hotel Zone, around Km 9 (Punta Cancún)',
@@ -297,6 +306,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'isla-contoy', where: [21.48, -86.795], name: 'Isla Contoy',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_Isla_Contoy,_Quintana_Roo.jpg?width=1200', photoCredit: { text: 'Photo: Suwanosejima / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Parque_Nacional_Isla_Contoy,_Quintana_Roo.jpg' },
     short: 'A protected island national park north of Isla Mujeres, with a limited number of visitors each day.',
     interests: ['beach', 'nature', 'sea-life'], kids: 'ok', energy: 1, length: 'full',
     travel: 'By boat from Cancún or Isla Mujeres; usually combined with Isla Mujeres',
@@ -306,6 +316,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'puerto-morelos-reef-snorkel', where: [20.85, -86.868], name: 'Puerto Morelos reef snorkel',
+    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Arrecifes_de_coral_Puerto_Morelos.jpg?width=1200', photoCredit: { text: 'Photo: Rulotrsurf / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Arrecifes_de_coral_Puerto_Morelos.jpg' },
     short: 'Short boat ride from a quiet fishing town to a shallow, protected coral reef.',
     interests: ['sea-life', 'nature'], kids: 'ok', energy: 2, length: 'half',
     travel: 'About 35 minutes south of Cancún',

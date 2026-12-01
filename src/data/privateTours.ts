@@ -490,3 +490,13 @@ export const placeFacts = (t: PrivateTour) => ({
 export const privateBySlug = (s: string) => PRIVATE_TOURS.find((t) => t.slug === s);
 export const privateForDests = (dests: Dest[], exclude?: string) => PRIVATE_TOURS.filter((t) => t.slug !== exclude && t.dests.some((d) => dests.includes(d)));
 export const perPerson2 = (t: PrivateTour) => t.price.table?.find(([n]) => n === 2)?.[1];
+
+// One photo for a tour guide page or card: our own photo, then Esteban's video thumbnail,
+// then the matching private tour's photo, then any private tour to the same place.
+export const tourPhoto = (t: { slug: string; photo?: string; reviewed?: { videoId?: string } }): string | undefined => {
+  if (t.photo) return t.photo;
+  if (t.reviewed?.videoId) return `https://i.ytimg.com/vi/${t.reviewed.videoId}/hqdefault.jpg`;
+  const p = GUIDE_PRIMARY[t.slug] && privateBySlug(GUIDE_PRIMARY[t.slug].slug);
+  if (p?.photos[0]) return p.photos[0];
+  return privateForDests(GUIDE_DESTS[t.slug] ?? [])[0]?.photos[0];
+};

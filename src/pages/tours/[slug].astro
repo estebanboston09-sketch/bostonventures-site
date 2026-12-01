@@ -8,13 +8,14 @@ import { TOURS, INTEREST_LABELS } from '../../data/tours';
 import { AFFILIATE } from '../../lib/site';
 import { TOUR_INFO, BEFORE_YOU_BOOK } from '../../data/tourInfo';
 import { MONTHS } from '../../lib/tourMatch';
-import { GUIDE_DESTS, privateForDests, DEST_LABELS, GUIDE_PRIMARY, privateBySlug, placeFacts } from '../../data/privateTours';
+import { GUIDE_DESTS, privateForDests, DEST_LABELS, GUIDE_PRIMARY, privateBySlug, placeFacts, tourPhoto } from '../../data/privateTours';
 export function getStaticPaths() { return TOURS.map((t) => ({ params: { slug: t.slug }, props: { t } })); }
 const { t } = Astro.props;
 const privates = GUIDE_DESTS[t.slug] ? privateForDests(GUIDE_DESTS[t.slug]) : [];
 const primaryRef = GUIDE_PRIMARY[t.slug];
 const primary = primaryRef ? privateBySlug(primaryRef.slug) : undefined;
-const photos = primary?.photos ?? (t.reviewed?.videoId ? [`https://i.ytimg.com/vi/${t.reviewed.videoId}/maxresdefault.jpg`] : []);
+const ownPhoto = t.photo ?? (t.reviewed?.videoId ? `https://i.ytimg.com/vi/${t.reviewed.videoId}/maxresdefault.jpg` : tourPhoto(t));
+const photos = t.photo ? [t.photo] : primary?.photos ?? (ownPhoto ? [ownPhoto] : []);
 const facts = primary ? placeFacts(primary) : null;
 const info = TOUR_INFO[t.slug];
 const rating = info?.ratings?.[0];
@@ -44,7 +45,7 @@ if (closing) faq.push({ q: 'What time does it close?', a: closing });
   <section class="relative overflow-hidden bg-navy pb-10 pt-8 text-white">
     {photos[0] && <img src={photos[0]} alt="" class="absolute inset-0 h-full w-full object-cover" onerror="this.remove()" />}
     {photos[0] && <div class="absolute inset-0 bg-gradient-to-r from-[#063f56]/95 via-[#063f56]/70 to-[#063f56]/25"></div>}
-    {primary?.photos?.[0] && <p class="absolute bottom-2 right-3 z-10 text-[10px] text-white/60">Photo: USA Transfers</p>}
+    {t.photoCredit ? <a href={t.photoCredit.url} target="_blank" rel="noopener" class="absolute bottom-2 right-3 z-10 text-[10px] text-white/70 underline">{t.photoCredit.text}</a> : photos[0]?.includes("usa-transfers") && <p class="absolute bottom-2 right-3 z-10 text-[10px] text-white/60">Photo: USA Transfers</p>}
     <div class="wrap relative">
     <nav class="text-sm text-white/60"><a href="/tours" class="hover:text-white">Tours</a></nav>
     {t.reviewed?.videoId && <span class="mt-4 inline-flex items-center gap-2 rounded-full bg-sun px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy">★ I did this tour</span>}
