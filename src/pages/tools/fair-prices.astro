@@ -2,164 +2,157 @@
 import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { AFFILIATE } from '../../lib/site';
-// Price ranges below come from the sources listed at the bottom of the page (checked Nov 2026).
-const CHECKS = [
-  { id: 'airport-taxi', label: 'Airport taxi → Hotel Zone', unit: 'MXN', low: 900, high: 1200, airport: true, tip: 'Airport taxis are the priciest way in. A pre-booked transfer or the 140-peso ADO bus is usually cheaper.' },
-  { id: 'private-transfer', label: 'Private transfer airport → Hotel Zone (whole car, one way)', unit: 'USD', low: 30, high: 65, airport: true, tip: 'Priced per vehicle, not per person, so for 2+ people it often costs about the same as a taxi or shuttle. Book ahead online; the airport desks charge more.' },
-  { id: 'shuttle', label: 'Shared shuttle → Hotel Zone (per person)', unit: 'USD', low: 15, high: 22, airport: true, tip: 'You stop at other hotels first, so allow 30–45 minutes.' },
-  { id: 'ado', label: 'ADO bus airport → Hotel Zone', unit: 'MXN', low: 140, high: 140, airport: true, tip: 'Fixed fare. Buy at the ADO counter or on ado.com.mx.' },
-  { id: 'uber-airport', label: 'Uber Hotel Zone → airport', unit: 'MXN', low: 400, high: 600, tip: 'Typical UberX fare is around 500 pesos; it changes with demand.' },
-  { id: 'housekeeping', label: 'Housekeeping tip (per night)', unit: 'MXN', low: 20, high: 50, tip: 'Leave it daily — staff rotate, so one big tip at the end may not reach everyone.' },
-  { id: 'bellhop', label: 'Bellhop tip', unit: 'MXN', low: 25, high: 50, tip: 'Lean higher if you have several bags.' },
-  { id: 'bartender', label: 'Bartender tip (per round)', unit: 'MXN', low: 40, high: 50, tip: 'About $2 a round. Pesos are better for staff than dollars.' },
+
+// Fair price ranges from Cancún airport, checked Nov–Dec 2026 against the sources at the bottom of the page.
+// Private transfers and taxis are per vehicle (1–3 people); shuttles and the bus are per person.
+// Leave a cell out (undefined) when no source gives a price for that route.
+type Mode = 'private' | 'taxi' | 'shuttle' | 'bus' | 'uber';
+type Range = { low: number; high: number; unit: 'USD' | 'MXN' };
+const DESTS: { id: string; label: string; time: string; prices: Partial<Record<Mode, Range>> }[] = [
+  { id: 'hotel-zone', label: 'Cancún Hotel Zone', time: '20–30 min', prices: {
+    private: { low: 30, high: 65, unit: 'USD' }, taxi: { low: 30, high: 65, unit: 'USD' }, shuttle: { low: 15, high: 22, unit: 'USD' },
+    bus: { low: 140, high: 140, unit: 'MXN' }, uber: { low: 400, high: 600, unit: 'MXN' } } },
+  { id: 'downtown', label: 'Downtown Cancún', time: '15–25 min', prices: {
+    private: { low: 28, high: 38, unit: 'USD' }, taxi: { low: 28, high: 45, unit: 'USD' }, shuttle: { low: 15, high: 22, unit: 'USD' },
+    bus: { low: 140, high: 140, unit: 'MXN' } } },
+  { id: 'costa-mujeres', label: 'Costa Mujeres / Playa Mujeres', time: '35–50 min', prices: {
+    private: { low: 45, high: 60, unit: 'USD' }, taxi: { low: 45, high: 60, unit: 'USD' } } },
+  { id: 'puerto-morelos', label: 'Puerto Morelos', time: '25–35 min', prices: {
+    private: { low: 45, high: 65, unit: 'USD' }, taxi: { low: 40, high: 65, unit: 'USD' }, shuttle: { low: 20, high: 25, unit: 'USD' } } },
+  { id: 'playa-del-carmen', label: 'Playa del Carmen', time: '50–70 min', prices: {
+    private: { low: 55, high: 85, unit: 'USD' }, taxi: { low: 60, high: 85, unit: 'USD' }, shuttle: { low: 27, high: 36, unit: 'USD' },
+    bus: { low: 200, high: 250, unit: 'MXN' } } },
+  { id: 'tulum', label: 'Tulum', time: '1.5–2 hours', prices: {
+    private: { low: 110, high: 165, unit: 'USD' }, taxi: { low: 140, high: 165, unit: 'USD' }, shuttle: { low: 52, high: 79, unit: 'USD' },
+    bus: { low: 350, high: 420, unit: 'MXN' } } },
 ];
+const MODES: Record<Mode, { label: string; per: string; note: string }> = {
+  private: { label: 'Private transfer', per: 'per vehicle', note: 'Just your group, booked ahead at a fixed price. Priced per vehicle, so for 3–4 people it often costs about the same as everyone taking a shuttle.' },
+  taxi: { label: 'Airport taxi', per: 'per vehicle', note: 'Bought at the airport counters. Usually the priciest way in, and cash only.' },
+  shuttle: { label: 'Shared shuttle', per: 'per person', note: 'Cheaper per person, but you stop at other hotels first and may wait for the van to fill.' },
+  bus: { label: 'ADO bus', per: 'per person', note: 'The cheapest option. Fixed fare at the ADO counter or on ado.com.mx. Best for light luggage.' },
+  uber: { label: 'Uber (to the airport)', per: 'per car', note: 'Fine for going to the airport. Uber pickups at the airport have led to run-ins with taxi drivers, so don\'t count on it when you land.' },
+};
 ---
-<Base title="Cancún Fair Price Checker: Taxis, Tips & Pesos" description="Is that price fair? Check taxi and shuttle fares, how much to tip in Cancún, and convert dollars to pesos with today's rate — from a local.">
+<Base title="Cancún Airport Transportation Prices (2026): Is Your Quote Fair?" description="What a private transfer, taxi, shuttle or ADO bus should cost from Cancún airport to the Hotel Zone, Playa del Carmen, Tulum, Puerto Morelos and Costa Mujeres, and how to choose a transfer company.">
   <section class="bg-navy py-10 text-white">
     <div class="wrap max-w-4xl">
       <p class="eyebrow">Free tool</p>
-      <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Fair price checker</h1>
-      <p class="mt-2 text-white/75">Don't get ripped off. Check a price, work out a tip and convert to pesos with today's rate.</p>
-      <div class="mt-5 rounded-2xl bg-white p-4 text-ink shadow-lg">
-        <p class="text-sm font-bold text-navy">Quick answer: what's normal right now</p>
-        <ul class="mt-2 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
-          {CHECKS.filter((c) => ['airport-taxi', 'private-transfer', 'ado', 'uber-airport', 'housekeeping', 'bartender'].includes(c.id)).map((c) => (
-            <li class="flex justify-between gap-3 border-b border-navy/5 py-1"><span class="text-ink/70">{c.label.replace(' (whole car, one way)', '')}</span><b class="shrink-0 text-navy">{c.low === c.high ? `${c.low}` : `${c.low}–${c.high}`} {c.unit}</b></li>
-          ))}
-        </ul>
-        <div class="mt-3 flex flex-wrap items-center gap-3">
-          <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-sun text-sm">🚐 Fixed-price airport transfer →</a>
-          <a href="#check" class="text-sm font-semibold text-navy underline">Check a price you were quoted ↓</a>
-        </div>
-      </div>
+      <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Cancún airport transportation: is your price fair?</h1>
+      <p class="mt-2 text-white/75">What transfers, taxis, shuttles and the bus should cost to every main area, and how to pick a company you can trust.</p>
     </div>
   </section>
-  <div class="wrap mt-8 max-w-4xl space-y-8">
 
-    <section class="card reveal p-6">
-      <h2 class="text-xl font-bold text-navy">💱 Dollars ↔ pesos</h2>
-      <p id="rate-line" class="mt-1 text-sm text-ink/60">Loading today's rate…</p>
-      <div class="mt-4 grid items-end gap-3 sm:grid-cols-[1fr_auto_1fr]">
-        <label class="block"><span class="text-sm font-semibold">You pay</span>
-          <div class="mt-1 flex gap-2"><input id="amt" type="number" min="0" step="any" value="100" class="field" /><select id="from" class="field w-28"><option>USD</option><option>CAD</option><option>MXN</option></select></div>
+  <div class="wrap max-w-4xl space-y-8 py-8">
+    <section class="card reveal p-5 sm:p-6" id="check">
+      <h2 class="text-xl font-bold text-navy">🧾 Check a price</h2>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3">
+        <label class="text-sm font-semibold">Going to
+          <select id="dest" class="field mt-1 w-full">{DESTS.map((d) => <option value={d.id}>{d.label}</option>)}</select>
         </label>
-        <button id="swap" type="button" class="btn-ghost mb-0.5 justify-self-center" aria-label="Swap currencies">⇄</button>
-        <div class="rounded-xl bg-sand p-3"><span class="text-sm font-semibold">That's</span><p class="font-serif text-2xl font-bold text-navy"><span id="res">—</span> <span id="to-lab" class="text-base">MXN</span></p></div>
+        <label class="text-sm font-semibold">Type
+          <select id="mode" class="field mt-1 w-full"></select>
+        </label>
+        <label class="text-sm font-semibold">Price you were quoted
+          <span class="mt-1 flex gap-2"><input id="quote" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 60" class="field w-full" /><select id="qcur" class="field w-24"><option>USD</option><option>MXN</option></select></span>
+        </label>
       </div>
-      <div class="mt-3 flex flex-wrap gap-2" id="quick">
-        {[20, 50, 100, 200, 500, 1000].map((n) => <button type="button" class="chip-btn" data-mxn={n}>{n} pesos</button>)}
-      </div>
-      <p class="mt-3 text-sm text-ink/60">💡 When a card machine asks "pay in USD or MXN?", choose <b>MXN</b> — paying in dollars usually means a worse rate.</p>
-    </section>
+      <div id="verdict" class="mt-4 hidden rounded-2xl p-5" aria-live="polite"></div>
 
-    <section class="card reveal p-6" id="check">
-      <h2 class="text-xl font-bold text-navy">🧾 Is this price fair?</h2>
-      <p class="mt-1 text-sm text-ink/60">Pick what you're paying for and type the price you were quoted.</p>
-      <div class="mt-4 grid gap-3 sm:grid-cols-[1fr_180px]">
-        <select id="item" class="field">{CHECKS.map((c) => <option value={c.id}>{c.label}</option>)}</select>
-        <div class="flex gap-2"><input id="quote" type="number" min="0" step="any" placeholder="Price" class="field" /><select id="qcur" class="field w-24"><option>MXN</option><option>USD</option></select></div>
-      </div>
-      <div id="verdict" class="mt-4 hidden rounded-2xl p-5"></div>
-      <div id="transfer-cta" class="mt-4 flex flex-col gap-3 rounded-2xl border-2 border-gold/40 bg-gold/10 p-5 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <p class="font-bold text-navy">🚐 Skip the airport haggling</p>
-          <p class="mt-1 text-sm text-ink/70">The transfer I recommend in my videos: a private van just for your group, booked online at a fixed price, so there is nothing to negotiate when you land.</p>
+      <div class="mt-6">
+        <p class="font-bold text-navy">Normal prices from the airport to <span data-dest-name></span> <span class="font-normal text-ink/60">(<span data-dest-time></span>)</span></p>
+        <div class="mt-2 overflow-hidden rounded-xl ring-1 ring-navy/10">
+          <table class="w-full text-left text-sm">
+            <tbody id="table"></tbody>
+          </table>
         </div>
-        <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-sun shrink-0 justify-center">Check {AFFILIATE.transfers.name} prices →</a>
+        <p class="mt-2 text-xs text-ink/50">Private transfers and taxis are per vehicle (1–3 people; vans for bigger groups cost more). Shuttles and the bus are per person. One way.</p>
       </div>
-      <p class="mt-2 text-xs text-ink/45">Affiliate link: if you book, I earn a small commission at no extra cost to you.</p>
     </section>
 
-    <section class="card reveal p-6">
-      <h2 class="text-xl font-bold text-navy">🍽️ Tip calculator</h2>
+    <section class="reveal" id="choose">
+      <h2 class="text-2xl font-bold text-navy">How to choose a transfer company</h2>
+      <p class="mt-2 text-ink/70">People ask me this all the time. There are dozens of companies and most are fine. Here's what actually separates a smooth arrival from a bad one:</p>
       <div class="mt-4 grid gap-3 sm:grid-cols-2">
-        <label class="block"><span class="text-sm font-semibold">Bill</span><div class="mt-1 flex gap-2"><input id="bill" type="number" min="0" step="any" value="1200" class="field" /><select id="bcur" class="field w-24"><option>MXN</option><option>USD</option></select></div></label>
-        <div><span class="text-sm font-semibold">Service</span>
-          <div class="mt-1 grid grid-cols-3 gap-2" id="svc">
-            <button type="button" class="opt px-2 py-2 text-center text-sm" data-p="10" aria-pressed="false">OK · 10%</button>
-            <button type="button" class="opt px-2 py-2 text-center text-sm" data-p="15" aria-pressed="true">Good · 15%</button>
-            <button type="button" class="opt px-2 py-2 text-center text-sm" data-p="20" aria-pressed="false">Great · 20%</button>
-          </div>
-        </div>
-      </div>
-      <label class="mt-4 flex items-center gap-2 text-sm font-semibold"><input id="included" type="checkbox" class="h-4 w-4 accent-navy" /> The bill already says "servicio" or "propina"</label>
-      <div id="tip-out" class="mt-4 rounded-2xl bg-sand p-5"></div>
-    </section>
-
-    <section class="reveal">
-      <h2 class="text-xl font-bold text-navy">Quick tipping guide</h2>
-      <div class="mt-3 grid gap-3 sm:grid-cols-2">
         {[
-          ['🍽️ Restaurants', '10–15% for good service. Check the bill first — a tip can\'t legally be forced on you.'],
-          ['🛏️ Housekeeping', '20–50 pesos a night, left daily.'],
-          ['🧳 Bellhops', '25–50 pesos, more for lots of bags.'],
-          ['🍹 Bartenders', 'About 40–50 pesos (~$2) a round.'],
-          ['🏖️ All-inclusive staff', 'Not required — many resorts include it — but appreciated. Ask if your resort has a no-tipping policy.'],
-          ['💵 Pesos or dollars?', 'Pesos. Staff lose money changing dollars.'],
-        ].map(([t, d]) => <div class="card p-4"><p class="font-bold text-navy">{t}</p><p class="mt-1 text-sm text-ink/70">{d}</p></div>)}
+          ['💵', 'A fixed price in writing', 'The total for your group, taxes included, in your confirmation email. No "we\'ll see when you land".'],
+          ['✈️', 'They track your flight', 'Ask what happens if you\'re delayed. Good companies watch your flight and wait at no extra cost.'],
+          ['🪧', 'Meet & greet outside', 'Your driver waits outside the terminal with a sign showing your name. Know exactly where, and keep their WhatsApp number.'],
+          ['🔁', 'Easy cancellation', 'Free cancellation up to about 24 hours before is normal.'],
+          ['👶', 'Car seats if you need them', 'Ask ahead. Not every company has them, and some charge extra.'],
+          ['⭐', 'Recent reviews', 'Look at reviews from the last few months, not just the star rating. Late pickups show up in reviews fast.'],
+        ].map(([i, t, d]) => <div class="card p-4"><p class="font-bold text-navy"><span aria-hidden="true">{i}</span> {t}</p><p class="mt-1 text-sm text-ink/70">{d}</p></div>)}
+      </div>
+
+      <div class="mt-5 rounded-2xl border-l-4 border-[#ff6b4a] bg-[#ff6b4a]/10 p-5">
+        <p class="font-bold text-navy">🚩 Red flags when you land</p>
+        <ul class="mt-2 space-y-1.5 text-sm">
+          <li>• People inside the terminal offering "free" transport or tours: that's usually a timeshare pitch. Walk straight outside.</li>
+          <li>• Someone saying your driver "isn't coming" and offering another ride.</li>
+          <li>• A price that's far below the ranges above (often a sales pitch) or a price that only appears once you're in the car.</li>
+        </ul>
+      </div>
+
+      <div class="mt-5 rounded-2xl bg-sand p-5">
+        <p class="font-bold text-navy">My simple advice</p>
+        <p class="mt-1 text-sm text-ink/75">Get 2–3 quotes for your exact hotel and group size, check them in the tool above, and pick the one that ticks the boxes. For 1–2 people with light bags, the ADO bus is honestly hard to beat. For families, late arrivals or anywhere past Puerto Morelos, a pre-booked private transfer is worth it.</p>
+        <p class="mt-3 text-sm text-ink/75">If you want a starting point: the company I use myself <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="font-semibold text-navy underline">shows its fixed prices online</a>, so it's an easy one to compare against.</p>
+        <p class="mt-1 text-xs text-ink/45">That link is an affiliate link: if you book, I earn a small commission at no extra cost to you.</p>
       </div>
     </section>
 
-    <p class="text-xs text-ink/50">Ranges checked November 2026 from: Mexico News Daily (ADO bus), How is the Sargassum and The Better Vacation (shuttles, private transfers and airport taxis), AAA TripCanvas transfer listings (private transfer prices), Welcome Pickups (Uber fares), AFAR, The Cancún Sun and Travel Binger (tipping, PROFECO warning). Exchange rate from open.er-api.com. Prices change — use these as a guide, not a guarantee.</p>
     <NextSteps from="fair-prices" steps={[
-      ['/guides/cancun-airport', '✈️', 'Airport guide', 'Terminals, transfers and what to skip'],
+      ['/guides/cancun-airport', '✈️', 'Airport guide', 'Terminals, where to meet your driver'],
       ['/tools/trip-planner', '🗓️', 'Plan my days', 'A day-by-day plan in a minute'],
-      ['/tools/hotel-match', '🏨', 'Find my hotel', '6 questions, your 10 best matches'],
+      ['/tools/hotel-match', '🏨', 'Find my hotel', '6 questions, your best matches'],
     ]} />
+
+    <p class="text-xs text-ink/50">Ranges checked November–December 2026 from: The Better Vacation (private transfers, shuttles, ADO and airport taxis to every area), How is the Sargassum (ADO fares to Playa del Carmen and Tulum), Welcome Pickups (taxi fares to Puerto Morelos and Playa del Carmen; Uber fares), AAA TripCanvas listings (private and shared transfer prices), Park Magazine and Airportsdata (private transfer ranges to Playa del Carmen and Tulum), and Mexico News Daily (the airport–Hotel Zone ADO route). Prices change with the season and group size, so use these as a guide, not a guarantee.</p>
   </div>
-  <script id="checks" type="application/json" set:html={JSON.stringify(CHECKS)} />
+  <script id="fp-data" type="application/json" set:html={JSON.stringify({ DESTS, MODES })} />
 </Base>
 <script>
-  type C = { id: string; label: string; unit: 'MXN' | 'USD'; low: number; high: number; tip: string; airport?: boolean };
-  const CHECKS: C[] = JSON.parse(document.getElementById('checks')!.textContent!);
+  type Range = { low: number; high: number; unit: 'USD' | 'MXN' };
+  const { DESTS, MODES } = JSON.parse(document.getElementById('fp-data')!.textContent!) as { DESTS: { id: string; label: string; time: string; prices: Record<string, Range> }[]; MODES: Record<string, { label: string; per: string; note: string }> };
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
-  let rates: Record<string, number> = { USD: 1, MXN: 18, CAD: 1.38 }; // fallback until live rate loads
-  let live = false;
-  const toMXN = (v: number, cur: string) => (v / rates[cur]) * rates.MXN;
-  const fromMXN = (v: number, cur: string) => (v / rates.MXN) * rates[cur];
-  const money = (n: number, cur: string) => (cur === 'MXN' ? `${Math.round(n).toLocaleString()} pesos` : `${cur === 'CAD' ? 'CA$' : '$'}${n.toFixed(2)}`);
+  let mxnPerUsd = 18; // fallback until the live rate loads
+  fetch('https://open.er-api.com/v6/latest/USD').then((r) => r.json()).then((d) => { mxnPerUsd = d.rates.MXN; draw(); }).catch(() => {});
+  const money = (n: number, unit: string) => (unit === 'MXN' ? `${Math.round(n).toLocaleString()} pesos` : `$${Math.round(n)} USD`);
+  const range = (r: Range) => (r.low === r.high ? money(r.low, r.unit) : `${r.unit === 'USD' ? '$' : ''}${r.low.toLocaleString()}–${r.unit === 'USD' ? '$' : ''}${r.high.toLocaleString()}${r.unit === 'USD' ? ' USD' : ' pesos'}`);
+  const other = (r: Range) => r.unit === 'USD' ? `≈ ${Math.round(r.low * mxnPerUsd).toLocaleString()}–${Math.round(r.high * mxnPerUsd).toLocaleString()} pesos` : `≈ $${Math.round(r.low / mxnPerUsd)}–${Math.round(r.high / mxnPerUsd)} USD`;
+  const dest = () => DESTS.find((d) => d.id === $<HTMLSelectElement>('dest').value)!;
+  let timer: number | undefined;
 
-  function convert() {
-    const a = Number($<HTMLInputElement>('amt').value) || 0, f = $<HTMLSelectElement>('from').value;
-    const to = f === 'MXN' ? 'USD' : 'MXN';
-    $('to-lab').textContent = to;
-    const v = f === 'MXN' ? fromMXN(a, 'USD') : toMXN(a, f);
-    $('res').textContent = to === 'MXN' ? Math.round(v).toLocaleString() : v.toFixed(2);
+  function fillModes() {
+    const d = dest(), sel = $<HTMLSelectElement>('mode'), prev = sel.value;
+    sel.innerHTML = Object.keys(d.prices).map((m) => `<option value="${m}">${MODES[m].label}</option>`).join('');
+    if (d.prices[prev]) sel.value = prev;
+    const r = d.prices[sel.value]; if (r) $<HTMLSelectElement>('qcur').value = r.unit;
   }
-  fetch('https://open.er-api.com/v6/latest/USD').then((r) => r.json()).then((d) => {
-    rates = { USD: 1, MXN: d.rates.MXN, CAD: d.rates.CAD }; live = true;
-    $('rate-line').textContent = `Today: $1 USD = ${d.rates.MXN.toFixed(2)} pesos · CA$1 = ${(d.rates.MXN / d.rates.CAD).toFixed(2)} pesos`;
-    convert(); check(); tip();
-  }).catch(() => { $('rate-line').textContent = 'Live rate unavailable — using an approximate rate.'; });
-  ['amt', 'from'].forEach((id) => $(id).addEventListener('input', convert));
-  $('swap').addEventListener('click', () => { const s = $<HTMLSelectElement>('from'); s.value = s.value === 'MXN' ? 'USD' : 'MXN'; convert(); });
-  $('quick').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-mxn]'); if (!b) return; $<HTMLInputElement>('amt').value = b.dataset.mxn!; $<HTMLSelectElement>('from').value = 'MXN'; convert(); });
-
+  function draw() {
+    const d = dest();
+    document.querySelectorAll('[data-dest-name]').forEach((e) => (e.textContent = d.label));
+    document.querySelectorAll('[data-dest-time]').forEach((e) => (e.textContent = d.time));
+    $('table').innerHTML = Object.entries(d.prices).map(([m, r], i) => `<tr class="${i % 2 ? 'bg-sand/50' : 'bg-white'}"><td class="px-3 py-2.5"><b class="text-navy">${MODES[m].label}</b><span class="block text-xs text-ink/55">${MODES[m].per}</span></td><td class="px-3 py-2.5 text-right"><b>${range(r)}</b><span class="block text-xs text-ink/55">${other(r)}</span></td></tr>`).join('');
+    check();
+  }
   function check() {
-    const c = CHECKS.find((x) => x.id === $<HTMLSelectElement>('item').value)!;
-    const raw = Number($<HTMLInputElement>('quote').value), cur = $<HTMLSelectElement>('qcur').value;
-    const box = $('verdict');
-    $('transfer-cta').classList.toggle('pop', !!c.airport);
-    if (!raw) { box.classList.add('hidden'); return; }
-    const inUnit = cur === c.unit ? raw : c.unit === 'MXN' ? toMXN(raw, 'USD') : fromMXN(raw, 'USD');
-    const r = inUnit / c.high;
-    const [tone, head] = inUnit < c.low * 0.8 ? ['bg-teal/30', '🤔 Suspiciously cheap'] : r <= 1.05 ? ['bg-[#22B07D]/15', '✅ Fair price'] : r <= 1.4 ? ['bg-sun/30', '⚠️ A bit high'] : ['bg-[#ff6b4a]/15', '🚩 Too high'];
-    const range = c.low === c.high ? `${money(c.low, c.unit)}` : `${money(c.low, c.unit)}–${money(c.high, c.unit)}`;
+    const d = dest(), m = $<HTMLSelectElement>('mode').value, r = d.prices[m];
+    const raw = Number($<HTMLInputElement>('quote').value), cur = $<HTMLSelectElement>('qcur').value, box = $('verdict');
+    if (!raw || !r) { box.classList.add('hidden'); return; }
+    const v = cur === r.unit ? raw : r.unit === 'USD' ? raw / mxnPerUsd : raw * mxnPerUsd;
+    const ratio = v / r.high;
+    const [tone, head] = v < r.low * 0.8 ? ['bg-teal/20', '🤔 Suspiciously cheap'] : ratio <= 1.05 ? ['bg-[#22B07D]/15', '✅ Fair price'] : ratio <= 1.35 ? ['bg-sun/30', '⚠️ A bit high'] : ['bg-[#ff6b4a]/15', '🚩 Too high'];
+    const cheapNote = v < r.low * 0.8 ? ' Very low prices at the airport are often a timeshare pitch. Make sure it is a real, licensed transfer.' : '';
     box.className = `mt-4 rounded-2xl p-5 fade-in ${tone}`;
-    box.innerHTML = `<p class="text-lg font-bold text-navy">${head}</p><p class="mt-1 text-sm">You were quoted <b>${money(raw, cur)}</b>${cur !== c.unit ? ` (≈ ${money(inUnit, c.unit)})` : ''}. The usual range is <b>${range}</b>.</p><p class="mt-2 text-sm text-ink/70">💡 ${c.tip}</p>`;
+    box.innerHTML = `<p class="text-lg font-bold text-navy">${head}</p><p class="mt-1 text-sm">${MODES[m].label} to ${d.label}: you were quoted <b>${money(raw, cur)}</b>${cur !== r.unit ? ` (≈ ${money(v, r.unit)})` : ''}. The usual range is <b>${range(r)}</b> ${MODES[m].per}.</p><p class="mt-2 text-sm text-ink/70">💡 ${MODES[m].note}${cheapNote}</p>`;
+    clearTimeout(timer);
+    timer = window.setTimeout(() => (window as any).posthog?.capture('price_check', { dest: d.id, mode: m, verdict: head.slice(2).trim() }), 1200);
   }
-  ['item', 'quote', 'qcur'].forEach((id) => $(id).addEventListener('input', check));
-
-  let pct = 15;
-  function tip() {
-    const b = Number($<HTMLInputElement>('bill').value) || 0, cur = $<HTMLSelectElement>('bcur').value, inc = $<HTMLInputElement>('included').checked;
-    const t = (b * pct) / 100;
-    const other = cur === 'MXN' ? money(fromMXN(t, 'USD'), 'USD') : money(toMXN(t, 'USD'), 'MXN');
-    $('tip-out').innerHTML = inc
-      ? `<p class="font-bold text-navy">The tip is already on the bill.</p><p class="mt-1 text-sm">You don't need to add more unless the service was special. Under Mexican law a tip can't be forced on you — if you didn't agree to it, you can ask for it to be removed.</p>`
-      : `<p class="text-sm">Leave a tip of</p><p class="font-serif text-3xl font-bold text-navy">${money(t, cur)}</p><p class="text-sm text-ink/60">≈ ${other} · total ${money(b + t, cur)}${live ? '' : ' (approximate rate)'}</p>`;
-  }
-  $('svc').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-p]'); if (!b) return; pct = Number(b.dataset.p); $('svc').querySelectorAll('[data-p]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); tip(); });
-  ['bill', 'bcur', 'included'].forEach((id) => $(id).addEventListener('input', tip));
-  convert(); tip();
+  $('dest').addEventListener('input', () => { fillModes(); draw(); });
+  $('mode').addEventListener('input', () => { const r = dest().prices[$<HTMLSelectElement>('mode').value]; if (r) $<HTMLSelectElement>('qcur').value = r.unit; check(); });
+  ['quote', 'qcur'].forEach((id) => $(id).addEventListener('input', check));
+  const q = new URLSearchParams(location.search).get('to');
+  if (q && DESTS.some((d) => d.id === q)) $<HTMLSelectElement>('dest').value = q;
+  fillModes(); draw();
 </script>

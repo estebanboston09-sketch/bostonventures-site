@@ -44,7 +44,7 @@ ${PRIVATE_TOURS.map((t) => `- [${t.name}](${u(`/tours/private/${t.slug}`)}): ${t
 - [Hotel matcher](${u('/tools/hotel-match')}): answer a few questions, get matching hotels.
 - [Tour finder](${u('/tools/tour-finder')}): tours ranked by your interests, energy and month.
 - [Trip planner](${u('/tools/trip-planner')}): a day-by-day plan you can share.
-- [Fair price checker](${u('/tools/fair-prices')}): pesos/dollars converter and fair prices for taxis, tips and tours.
+- [Airport transport prices](${u('/tools/fair-prices')}): fair prices for private transfers, taxis, shuttles and the ADO bus from Cancún airport to every area, and how to choose a transfer company.
 - [Seaweed map](${u('/tools/seaweed-map')}): sargassum level by beach from the official Quintana Roo monitoring map, plus the seaweed season by month.
 - [Best time to visit](${u('/tools/best-time')}): weather, sea temperature, hurricane season, seaweed, crowds and prices for each month.
 - [Real trip cost](${u('/tools/trip-cost')}): calculator for hotel, food, airport transfers, tours, tips and the Visitax tourist tax.
