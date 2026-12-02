@@ -21,5 +21,5 @@ factsChecked: "2026-11"
 needsReview: false
 officialUrl: "https://www.sunsetworldresorts.com/sw2018/resorts/laguna-suites-golf-spa/"
 sources: [{"url": "https://www.sunsetworldresorts.com/sw2018/resorts/laguna-suites-golf-spa/", "checked": "2026-11"}, {"url": "https://sunsetworldresorts.com/Factsheets_Sunset_World_Resorts/FACT_SHEET_HOTEL_LS_EN.pdf", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d249860-Reviews-Laguna_Suites-Cancun_Yucatan_Peninsula.html", "checked": "2026-11"}, {"url": "https://www.expedia.com/Cancun-Hotels-Laguna-Suites-Golf-Spa.h1170643.Hotel-Information", "checked": "2026-11"}, {"url": "https://www.7across.com/resorts/Mexico/Cancun/Laguna-Suites", "checked": "2026-11"}, {"url": "https://www.redweek.com/resort/P326-laguna-suites-golf-spa/map", "checked": "2026-11"}]
-photos: []
+photos: [{"src": "/hotels/laguna-suites-golf-and-spa/main.webp", "alt": "Laguna Suites Golf & Spa: view of the resort", "credit": "Photo: Laguna Suites Golf & Spa"}]
 ---

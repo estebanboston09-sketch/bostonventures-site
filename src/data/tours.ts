@@ -183,7 +183,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'jungle-tour-speedboat', where: [21.1, -86.77], name: 'Jungle tour speedboat',
-    photo: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nichupte_Lagoon_(13061048535).jpg?width=1200', photoCredit: { text: 'Photo: David Stanley / Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Nichupte_Lagoon_(13061048535).jpg' },
+    photo: '/tours/jungle-tour-speedboat/main.webp',
     short: 'Drive your own speedboat through the mangroves of the lagoon, then snorkel the reef.',
     interests: ['adrenaline', 'sea-life', 'nature'], kids: 'ok', energy: 2, length: 'half',
     travel: 'Leaves from the Hotel Zone lagoon side',

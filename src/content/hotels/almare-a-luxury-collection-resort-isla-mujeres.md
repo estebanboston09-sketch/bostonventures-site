@@ -21,5 +21,5 @@ factsChecked: "2026-11"
 needsReview: false
 officialUrl: "https://www.marriott.com/en-us/hotels/cunim-almare-a-luxury-collection-resort-isla-mujeres-cancun-adult-all-inclusive/overview/"
 sources: [{"url": "https://www.marriott.com/en-us/hotels/cunim-almare-a-luxury-collection-resort-isla-mujeres-cancun-adult-all-inclusive/overview/", "checked": "2026-11"}, {"url": "https://www.marriott.com/hotels/travel/cunim/", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d27709073-Reviews-or10-Almare_a_Luxury_Collection_Resort_Isla_Mujeres_Cancun_Adult_All_Inclusive-Isla_M.html", "checked": "2026-11"}, {"url": "https://www.expedia.com/Isla-Mujeres-Hotels-Almare.h1803011.Hotel-Information", "checked": "2026-11"}]
-photos: []
+photos: [{"src": "/hotels/almare-a-luxury-collection-resort-isla-mujeres/main.webp", "alt": "Almare, a Luxury Collection Resort, Isla Mujeres: view of the resort", "credit": "Photo: Almare, a Luxury Collection Resort, Isla Mujeres"}]
 ---

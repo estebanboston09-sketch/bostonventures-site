@@ -23,5 +23,5 @@ factsChecked: "2026-11"
 needsReview: false
 officialUrl: "https://www.fiestainn.com/en/fiesta-inn-cancun-las-americas"
 sources: [{"url": "https://directorio.posadas.com/fshoteles/finn/FICUC.pdf", "checked": "2026-11"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d3159123-Reviews-Fiesta_Inn_Cancun_Las_Americas-Cancun_Yucatan_Peninsula.html", "checked": "2026-11"}, {"url": "https://www.expedia.com/Cancun-Hotels-Fiesta-Inn-Cancun-Las-Americas.h4968483.Hotel-Information", "checked": "2026-11"}, {"url": "https://oyster.com/cancun/hotels/fiesta-inn-cancun-las-americas", "checked": "2026-11"}, {"url": "https://www.successfulmeetings.com/Meeting-Event-Venues/Cancun/Convention-Hotel/Fiesta-Inn-Cancun-Las-Americas-p5228825", "checked": "2026-11"}]
-photos: []
+photos: [{"src": "/hotels/fiesta-inn-cancun-las-americas/main.webp", "alt": "Fiesta Inn Cancún Las Américas: view of the resort", "credit": "Photo: Fiesta Inn Cancún Las Américas"}]
 ---
