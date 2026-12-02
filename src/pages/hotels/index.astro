@@ -7,7 +7,7 @@ const hotels = (await getCollection('hotels')).sort((a, b) => (Number(!!b.data.r
 const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h.data.area) === c));
 ---
 <Base title="Cancún & Riviera Maya Hotels: Honest Local Guide" description="Every hotel in Cancún and the Riviera Maya with honest, local information — filter by area, all-inclusive, adults-only and family. Reviewed hotels include real scores and video.">
-  <section class="bg-navy py-12 text-white">
+  <section class="bg-navy py-8 text-white sm:py-12">
     <div class="wrap">
       <p class="eyebrow">Hotels</p>
       <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Cancún & Riviera Maya hotels</h1>
@@ -19,30 +19,35 @@ const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h
       </div>
     </div>
   </section>
-  <section class="wrap mt-8">
-    <form id="filters" class="card grid gap-3 p-4 sm:grid-cols-2 lg:grid-cols-7" onsubmit="return false">
-      <input id="q" type="search" placeholder="Search a hotel…" class="field lg:col-span-2" aria-label="Search hotels" />
-      <select id="area" class="field" aria-label="City">
-        <option value="">All areas</option>
-        {citiesUsed.map((c) => <option value={c}>{CITIES[c]}</option>)}
-      </select>
-      <select id="who" class="field" aria-label="Who">
-        <option value="">Adults & families</option>
-        <option value="adults">Adults-only</option>
-        <option value="kids">Kids welcome</option>
-      </select>
-      <select id="plan" class="field" aria-label="Meal plan">
-        <option value="">Any meal plan</option>
-        <option value="ai">All-inclusive</option>
-        <option value="ep">Not all-inclusive</option>
-      </select>
-      <select id="sort" class="field" aria-label="Sort">
-        <option value="reviewed">Reviewed first</option>
-        <option value="score">Top rated</option>
-        <option value="price">Price: low to high</option>
-        <option value="name">A–Z</option>
-      </select>
-      <label class="flex cursor-pointer items-center gap-2 rounded-xl px-2 text-sm font-semibold"><input id="reviewed" type="checkbox" class="h-4 w-4 accent-navy" /> Reviewed only</label>
+  <section class="wrap mt-5 sm:mt-8">
+    <form id="filters" class="card scroll-mt-20 p-3 sm:p-4" onsubmit="return false">
+      <div class="relative">
+        <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">🔎</span>
+        <input id="q" type="search" placeholder="Search a hotel…" class="field w-full !py-2.5 pl-10" aria-label="Search hotels" />
+      </div>
+      <div class="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:flex lg:flex-wrap lg:items-center">
+        <select id="area" class="field !py-1.5 !text-sm lg:w-auto" aria-label="City">
+          <option value="">All areas</option>
+          {citiesUsed.map((c) => <option value={c}>{CITIES[c]}</option>)}
+        </select>
+        <select id="who" class="field !py-1.5 !text-sm lg:w-auto" aria-label="Who">
+          <option value="">Adults & kids</option>
+          <option value="adults">Adults-only</option>
+          <option value="kids">Kids welcome</option>
+        </select>
+        <select id="plan" class="field !py-1.5 !text-sm lg:w-auto" aria-label="Meal plan">
+          <option value="">Any meal plan</option>
+          <option value="ai">All-inclusive</option>
+          <option value="ep">Not all-inclusive</option>
+        </select>
+        <select id="sort" class="field !py-1.5 !text-sm lg:w-auto" aria-label="Sort">
+          <option value="reviewed">Reviewed first</option>
+          <option value="score">Top rated</option>
+          <option value="price">Price: low to high</option>
+          <option value="name">A–Z</option>
+        </select>
+        <label class="col-span-2 flex cursor-pointer items-center gap-2 px-1 text-sm font-semibold sm:col-span-4 lg:col-span-1"><input id="reviewed" type="checkbox" class="h-4 w-4 accent-navy" /> Only hotels I reviewed</label>
+      </div>
     </form>
     <p id="count" class="mt-4 text-sm text-ink/60"></p>
     <div id="grid" class="mt-3 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -58,6 +63,8 @@ const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h
   const params = new URLSearchParams(location.search);
   if (params.get('reviewed')) $('reviewed').checked = true;
   if (params.get('area')) { const a = params.get('area')!; $('area').value = ['hotel-zone', 'downtown', 'south-cancun'].includes(a) ? 'cancun' : a; }
+  // On phones, lift the search box to the top so the results show above the keyboard.
+  $('q').addEventListener('focus', () => { if (innerWidth < 640) setTimeout(() => document.getElementById('filters')!.scrollIntoView({ block: 'start', behavior: 'smooth' }), 250); });
   function apply() {
     const q = $('q').value.trim().toLowerCase(), area = $('area').value, who = $('who').value, plan = $('plan').value, rev = $('reviewed').checked;
     let n = 0;
