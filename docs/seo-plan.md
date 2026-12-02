@@ -167,8 +167,8 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 44c | ⭐⭐ Impression Isla Mujeres by Secrets (searched by visitors) | isla-mujeres | ✅ added as `impression-isla-mujeres-by-secrets` (map pin estimated: check it) |
 | 44d | ⭐⭐ Impression Moxché by Secrets (searched by visitors, Dec 1) | playa-del-carmen | |
 | 44e | ⭐⭐ Hyatt Zilara Riviera Maya (searched by visitors) | playa-del-carmen | |
-| 44f | ⭐⭐ Dreams Tulum (searched by visitors) | tulum | |
-| 44g | ⭐⭐ SLS Cancún / SLS Playa Mujeres (searched as "SLS"; add whichever exist as hotels) | cancun | |
+| 44f | ⭐⭐ Dreams Tulum (searched by visitors) | tulum | ✅ added as `dreams-tulum-resort-and-spa` |
+| 44g | ⭐⭐ SLS Cancún / SLS Playa Mujeres (searched as "SLS"; add whichever exist as hotels) | cancun | ✅ added as `sls-playa-mujeres` |
 | 44h | ⭐⭐ Magic Blue (searched 3 times; find the exact hotel, likely Playa del Carmen, and confirm it exists before adding) | playa-del-carmen | |
 | 44i | ⭐⭐ "Riu Ventura" (searched twice; confirm the real hotel name before adding, skip if no such hotel) | ? | |
 | 44j | ⭐⭐ "Ocean Allure" (searched once; confirm the real hotel name, maybe an Ocean by H10 hotel, skip if unsure) | ? | |
@@ -212,7 +212,7 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 82 | Andaz Mayakoba | riviera-maya | |
 | 83 | Barceló Maya Palace | riviera-maya | |
 | 84 | Secrets Akumal Riviera Maya | riviera-maya | |
-| 85 | Dreams Tulum Resort & Spa | riviera-maya | |
+| 85 | Dreams Tulum Resort & Spa | riviera-maya | ✅ duplicate of row 44f (`dreams-tulum-resort-and-spa`) |
 | 86 | UNICO 20°87° Hotel Riviera Maya | riviera-maya | |
 | 87 | Grand Oasis Palm (same complex as Oasis Palm, own TripAdvisor page) | hotel-zone | ✅ added as `grand-oasis-palm` |
 | 88 | Hotel NYX Cancún | hotel-zone | ✅ added as `hotel-nyx-cancun` |
