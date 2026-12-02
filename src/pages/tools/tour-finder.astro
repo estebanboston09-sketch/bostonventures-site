@@ -1,4 +1,5 @@
 ---
+import { tourPhoto, GUIDE_PRIMARY } from '../../data/privateTours';
 import NextSteps from '../../components/NextSteps.astro';
 import Base from '../../layouts/Base.astro';
 import { TOURS, INTEREST_LABELS } from '../../data/tours';
@@ -48,14 +49,25 @@ import { TOURS, INTEREST_LABELS } from '../../data/tours';
       ]} />
     </div>
   </div>
-  <script id="tour-data" type="application/json" set:html={JSON.stringify(TOURS)} />
+  <script id="tour-data" type="application/json" set:html={JSON.stringify(TOURS.map((t) => ({ ...t, photo: tourPhoto(t), book: GUIDE_PRIMARY[t.slug]?.slug })))} />
 </Base>
 <script>
   import { rankTours, seasonNote, type Prefs } from '../../lib/tourMatch';
   import type { Tour } from '../../data/tours';
-  const TOURS: Tour[] = JSON.parse(document.getElementById('tour-data')!.textContent!);
+  const TOURS: (Tour & { photo?: string; book?: string })[] = JSON.parse(document.getElementById('tour-data')!.textContent!);
   const $ = (id: string) => document.getElementById(id)!;
   const p: Prefs = { interests: [], kids: 'none', energy: 2 };
+  const url = (...parts: string[]) => ['', ...parts].join('/');
+  const ph = () => (window as any).posthog;
+  let timer: number | undefined;
+  const track = (slugs: string[]) => {
+    clearTimeout(timer);
+    timer = window.setTimeout(() => ph()?.capture('tour_finder_results', { interests: p.interests, month: p.month, kids: p.kids, energy: p.energy, top: slugs.slice(0, 3), count: slugs.length }), 1500);
+  };
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('[data-tf]');
+    if (a) ph()?.capture('tour_finder_click', { to: a.getAttribute('href'), kind: a.dataset.tf, interests: p.interests });
+  });
 
   $('interests').addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
@@ -74,18 +86,24 @@ import { TOURS, INTEREST_LABELS } from '../../data/tours';
     $('season').innerHTML = seasonNote(p.month).map((n) => `<p class="rounded-xl bg-sun/30 px-4 py-2.5 text-sm">${n}</p>`).join('');
     $('hint').style.display = p.interests.length ? 'none' : '';
     const ranked = p.interests.length ? rankTours(TOURS, p).slice(0, 6) : [];
+    if (p.interests.length) track(ranked.map((m) => m.tour.slug));
     $('list').innerHTML = ranked.map((m, n) => `
       <li class="card p-5">
         <div class="flex items-start gap-3">
           <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full ${n === 0 ? 'bg-sun' : 'bg-sand-2'} text-sm font-bold text-navy">${n + 1}</span>
-          <div class="min-w-0">
-            <a href="/tours/${m.tour.slug}" class="text-lg font-bold text-navy hover:underline">${m.tour.name}</a>
+          <div class="min-w-0 flex-1">
+            <a href="${url('tours', m.tour.slug)}" data-tf="title" class="text-lg font-bold text-navy hover:underline">${m.tour.name}</a>
             <p class="text-sm text-ink/70">${m.tour.short}</p>
             <p class="mt-1 text-xs text-ink/50">${m.tour.length === 'half' ? 'Half day' : 'Full day'} · ${m.tour.travel}</p>
             <div class="mt-2 flex flex-wrap gap-1.5">${m.why.map((w) => `<span class="chip">${w}</span>`).join('')}</div>
             <p class="mt-3 rounded-lg bg-sand px-3 py-2 text-sm"><b>Local tip:</b> ${m.tour.localTip}</p>
             ${m.warn ? `<p class="mt-2 text-sm font-semibold text-[#9a5b00]">⚠ ${m.warn}</p>` : ''}
+            <div class="mt-3 flex flex-wrap gap-2">
+              <a href="${url('tours', m.tour.slug)}" data-tf="details" class="btn-ghost !py-2 text-sm">See tour details →</a>
+              ${m.tour.book ? `<a href="${url('tours', 'private', m.tour.book)}" data-tf="book" class="btn-sun !py-2 text-sm">Book it with private transport</a>` : ''}
+            </div>
           </div>
+          ${m.tour.photo ? `<img src="${m.tour.photo}" alt="" loading="lazy" onerror="this.remove()" class="hidden h-24 w-32 shrink-0 rounded-xl object-cover sm:block" />` : ''}
         </div>
       </li>`).join('') || (p.interests.length ? '<li class="card p-6">Nothing matches every filter — try another month or interest.</li>' : '');
   }

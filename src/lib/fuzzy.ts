@@ -49,12 +49,12 @@ const FILLER = new Set(['hotel', 'hotels', 'resort', 'resorts', 'and', 'spa', 't
  * Returns [] unless every meaningful typed word matches a hotel's distinctive name words.
  * Several results means the name fits more than one hotel equally well (e.g. "secrets").
  */
-export function findHotels<T extends { name: string }>(query: string, hotels: T[]): T[] {
+export function findHotels<T extends { name: string; k?: string }>(query: string, hotels: T[]): T[] {
   const words = norm(query).split(' ').filter((w) => w && !FILLER.has(w));
   if (!words.length || words.length > 4) return [];
   const scored: { h: T; score: number }[] = [];
   for (const h of hotels) {
-    const key = norm(h.name).split(' ').filter((w) => !FILLER.has(w)).join(' ');
+    const key = norm(`${h.name} ${h.k ?? ''}`).split(' ').filter((w) => !FILLER.has(w)).join(' ');
     if (!key || !words.every((w) => wordMatches(w, key))) continue;
     const keyWords = key.split(' ');
     const exact = words.filter((w) => keyWords.includes(w)).length;

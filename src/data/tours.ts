@@ -19,6 +19,7 @@ export interface Tour {
   localTip: string;
   photo?: string; // free-licensed (Wikimedia Commons) or official photo; never guest photos
   photoCredit?: { text: string; url: string };
+  seoTitle?: string; // page title when people search with different words than the tour name
   goodFor: string;
   skipIf: string;
   where?: [number, number]; // approximate map pin
@@ -40,6 +41,7 @@ export const INTEREST_LABELS: Record<Interest, string> = {
 export const TOURS: Tour[] = [
   {
     slug: 'whale-shark-tour-cancun', where: [21.2587, -86.748], name: 'Swim with whale sharks',
+    seoTitle: 'Swimming With Whale Sharks in Cancún: My Honest Review',
     short: 'Boat out from Cancún to open water and snorkel next to the biggest fish on the planet. No need to go to Holbox.',
     interests: ['sea-life', 'nature', 'adrenaline'], kids: 'ok', energy: 3, length: 'full',
     travel: 'Boats leave from Cancún, right next to the Isla Mujeres ferry; about 1 hour by boat to the sharks',
@@ -66,6 +68,7 @@ export const TOURS: Tour[] = [
   },
   {
     slug: 'chichen-itza-day-trip', where: [20.6843, -88.5678], name: 'Chichén Itzá day trip',
+    seoTitle: 'Chichén Itzá Day Trip From Cancún: Honest Local Guide',
     short: 'The famous pyramid of El Castillo, usually combined with a cenote swim and lunch in Valladolid.',
     interests: ['ruins', 'cenotes', 'food-culture'], kids: 'ok', energy: 2, length: 'full',
     travel: 'About 2.5–3 hours each way',

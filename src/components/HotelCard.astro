@@ -21,7 +21,7 @@ const img = hotelImage(d);
   data-price={d.priceLevel ?? ''}
   data-score={overall ?? ''}
   data-tags={d.bestFor.join(' ')}
-  data-name={d.name.toLowerCase()}>
+  data-name={[d.name, ...d.aliases].join(' ').toLowerCase()}>
   <div class="relative h-44 overflow-hidden bg-sand-2">
     <AreaArt area={d.area} seed={hotel.id} class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105" />
     {img && <img src={img.src} alt={img.alt} loading="lazy" onerror="this.remove()" class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />}

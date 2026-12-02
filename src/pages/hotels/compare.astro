@@ -25,7 +25,7 @@ function guestInfo(d: any) {
 }
 const hotels = (await getCollection('hotels'))
   .map((h) => ({
-    id: h.id, name: h.data.name, area: AREAS[h.data.area]?.label ?? '', ai: h.data.allInclusive, adults: h.data.adultsOnly,
+    id: h.id, name: h.data.name, k: h.data.aliases.join(' '), area: AREAS[h.data.area]?.label ?? '', ai: h.data.allInclusive, adults: h.data.adultsOnly,
     price: h.data.priceLevel ?? 0, priceText: h.data.review?.pricePaid ?? (h.data.priceRangeUSD ? `$${h.data.priceRangeUSD.low}–${h.data.priceRangeUSD.high}/night` : ''),
     overall: overallScore(h.data.review), scores: h.data.review?.scores ?? [], verdict: h.data.review?.verdict ?? '',
     reviewed: !!h.data.review, bestFor: h.data.bestFor, airport: h.data.airportMinutes ?? null,
@@ -86,7 +86,7 @@ const hotels = (await getCollection('hotels'))
     const pool = ALL.filter((h) => !picked.includes(h.id));
     const words = q.split(/\s+/).filter(Boolean);
     const hits = words.length
-      ? pool.filter((h) => { const t = norm(`${h.name} ${h.area} ${h.bestFor.join(' ')} ${h.adults ? 'adults only' : ''} ${h.ai ? 'all inclusive' : ''}`); return words.every((w) => wordMatches(w, t)); })
+      ? pool.filter((h) => { const t = norm(`${h.name} ${(h as any).k ?? ''} ${h.area} ${h.bestFor.join(' ')} ${h.adults ? 'adults only' : ''} ${h.ai ? 'all inclusive' : ''}`); return words.every((w) => wordMatches(w, t)); })
       : pool.filter((h) => h.reviewed);
     const shown = hits.slice(0, 8);
     results.innerHTML = (words.length ? '' : '<p class="text-xs font-semibold text-ink/50">Hotels I reviewed — or type to search all</p>') +

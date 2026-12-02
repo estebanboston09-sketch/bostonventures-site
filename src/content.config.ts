@@ -10,6 +10,7 @@ const hotels = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/hotels' }),
   schema: z.object({
     name: z.string(),
+    aliases: z.array(z.string()).default([]), // other names people search for (e.g. a room level like "Coral Level")
     brand: z.string().optional(),
     area: z.enum(['hotel-zone', 'downtown', 'costa-mujeres', 'south-cancun', 'puerto-morelos', 'playa-del-carmen', 'tulum', 'isla-mujeres', 'riviera-maya', 'other']),
     address: z.string().optional(),

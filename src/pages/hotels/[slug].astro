@@ -33,10 +33,10 @@ const area = AREAS[d.area];
 const year = new Date().getFullYear();
 const monthName = (ym?: string) => (ym && ym.length >= 7 ? new Date(ym + '-15').toLocaleString('en-US', { month: 'long', year: 'numeric' }) : ym);
 
-const title = reviewed ? `${d.name} Review (${year}): Honest Local Take` : `${d.name}: What to Know Before Booking`;
+const title = reviewed ? `${d.name} Review (${year}): Honest Local Take` : d.travelers ? `${d.name} Reviews: What Guests Love & Complain About` : `${d.name}: What to Know Before Booking`;
 const description = reviewed
   ? `My honest video review of ${d.name} after a real stay: the room, food, beach and pool, activities and service, plus who should book it and who should skip it.`
-  : `${d.name} in ${area?.label ?? 'the Riviera Maya'}: ${d.allInclusive ? 'all-inclusive' : 'room-only'}, ${d.adultsOnly ? 'adults-only' : 'family-friendly'}. Checked facts, getting there from the airport and local tips.`;
+  : `${d.name} reviews summarized: what guests love, the common complaints${guestScore(d.ratings) != null ? ` and a ${guestScore(d.ratings)!.toFixed(1)}/10 average guest score` : ''}. ${d.allInclusive ? 'All-inclusive' : 'Room-only'}, ${d.adultsOnly ? 'adults-only' : 'family-friendly'} in ${area?.label ?? 'the Riviera Maya'}, with checked facts and local tips.`;
 
 // Similar hotels: same adults-only setting, shared tags, prefer reviewed.
 const similar = all

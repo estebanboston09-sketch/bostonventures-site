@@ -20,6 +20,18 @@ const CHECKS = [
       <p class="eyebrow">Free tool</p>
       <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Fair price checker</h1>
       <p class="mt-2 text-white/75">Don't get ripped off. Check a price, work out a tip and convert to pesos with today's rate.</p>
+      <div class="mt-5 rounded-2xl bg-white p-4 text-ink shadow-lg">
+        <p class="text-sm font-bold text-navy">Quick answer: what's normal right now</p>
+        <ul class="mt-2 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
+          {CHECKS.filter((c) => ['airport-taxi', 'private-transfer', 'ado', 'uber-airport', 'housekeeping', 'bartender'].includes(c.id)).map((c) => (
+            <li class="flex justify-between gap-3 border-b border-navy/5 py-1"><span class="text-ink/70">{c.label.replace(' (whole car, one way)', '')}</span><b class="shrink-0 text-navy">{c.low === c.high ? `${c.low}` : `${c.low}–${c.high}`} {c.unit}</b></li>
+          ))}
+        </ul>
+        <div class="mt-3 flex flex-wrap items-center gap-3">
+          <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-sun text-sm">🚐 Fixed-price airport transfer →</a>
+          <a href="#check" class="text-sm font-semibold text-navy underline">Check a price you were quoted ↓</a>
+        </div>
+      </div>
     </div>
   </section>
   <div class="wrap mt-8 max-w-4xl space-y-8">
@@ -40,7 +52,7 @@ const CHECKS = [
       <p class="mt-3 text-sm text-ink/60">💡 When a card machine asks "pay in USD or MXN?", choose <b>MXN</b> — paying in dollars usually means a worse rate.</p>
     </section>
 
-    <section class="card reveal p-6">
+    <section class="card reveal p-6" id="check">
       <h2 class="text-xl font-bold text-navy">🧾 Is this price fair?</h2>
       <p class="mt-1 text-sm text-ink/60">Pick what you're paying for and type the price you were quoted.</p>
       <div class="mt-4 grid gap-3 sm:grid-cols-[1fr_180px]">

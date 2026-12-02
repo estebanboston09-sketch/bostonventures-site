@@ -7,6 +7,7 @@ export async function GET() {
   const hotels = (await getCollection('hotels')).map((h) => ({
     s: h.id,
     name: h.data.name,
+    k: h.data.aliases.join(' ') || undefined,
     area: AREAS[h.data.area]?.label ?? h.data.area,
     g: guestScore(h.data.ratings),
     m: overallScore(h.data.review),

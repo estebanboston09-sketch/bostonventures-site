@@ -8,7 +8,7 @@ import { AREAS } from '../lib/site';
 import { overallScore } from '../lib/score';
 
 const hotels = (await getCollection('hotels')).filter((h) => h.data.location).map((h) => ({
-  kind: 'hotel', reviewed: !!h.data.review, id: h.id, name: h.data.name, url: `/hotels/${h.id}`, lat: h.data.location!.lat, lng: h.data.location!.lng,
+  kind: 'hotel', reviewed: !!h.data.review, id: h.id, name: h.data.name, k: h.data.aliases.join(' '), url: `/hotels/${h.id}`, lat: h.data.location!.lat, lng: h.data.location!.lng,
   sub: `${AREAS[h.data.area]?.label ?? ''} · ${h.data.allInclusive ? 'All-inclusive' : 'Room only'} · ${h.data.adultsOnly ? 'Adults only' : 'All ages'}`,
   score: overallScore(h.data.review),
 }));
@@ -136,7 +136,7 @@ const points = [...hotels, ...tours, ...beaches];
   inp.addEventListener('input', () => {
     const q = inp.value.trim(); clearTimeout(miss);
     if (q.length < 2) { dd.classList.add('hidden'); return; }
-    hits = pts.filter((p) => fuzzyMatch(q, p.name)).sort((a, b) => Number(b.kind === 'hotel') - Number(a.kind === 'hotel')).slice(0, 8);
+    hits = pts.filter((p) => fuzzyMatch(q, `${p.name} ${(p as any).k ?? ''}`)).sort((a, b) => Number(b.kind === 'hotel') - Number(a.kind === 'hotel')).slice(0, 8);
     dd.innerHTML = hits.length
       ? hits.map((p, i) => `<button type="button" data-i="${i}" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-sand">${ICON[p.kind]} <b class="text-navy">${p.reviewed ? '★ ' : ''}${esc(p.name)}</b> <span class="text-sm text-ink/50">· ${esc(p.sub.split(' · ')[0])}</span></button>`).join('')
       : `<p class="px-3 py-2 text-sm text-ink/70">"${esc(q)}" isn't on the map yet. New hotels are added every night.</p>`;

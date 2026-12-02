@@ -165,6 +165,13 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 44a | ⭐⭐ Royalton Riviera Cancún (searched by visitors) | puerto-morelos | ✅ added as `royalton-riviera-cancun` (it is in Puerto Morelos) |
 | 44b | ⭐⭐ TRS Yucatán Hotel (searched by visitors) | riviera-maya | ✅ added as `trs-yucatan-hotel` |
 | 44c | ⭐⭐ Impression Isla Mujeres by Secrets (searched by visitors) | isla-mujeres | ✅ added as `impression-isla-mujeres-by-secrets` (map pin estimated: check it) |
+| 44d | ⭐⭐ Impression Moxché by Secrets (searched by visitors, Dec 1) | playa-del-carmen | |
+| 44e | ⭐⭐ Hyatt Zilara Riviera Maya (searched by visitors) | playa-del-carmen | |
+| 44f | ⭐⭐ Dreams Tulum (searched by visitors) | tulum | |
+| 44g | ⭐⭐ SLS Cancún / SLS Playa Mujeres (searched as "SLS"; add whichever exist as hotels) | cancun | |
+| 44h | ⭐⭐ Magic Blue (searched 3 times; find the exact hotel, likely Playa del Carmen, and confirm it exists before adding) | playa-del-carmen | |
+| 44i | ⭐⭐ "Riu Ventura" (searched twice; confirm the real hotel name before adding, skip if no such hotel) | ? | |
+| 44j | ⭐⭐ "Ocean Allure" (searched once; confirm the real hotel name, maybe an Ocean by H10 hotel, skip if unsure) | ? | |
 | 45 | ⭐ Grand Hyatt Playa del Carmen | playa-del-carmen | ✅ added as `devossion-by-live-aqua-playa-del-carmen` (renamed Devossion by Live Aqua, Oct 2025) |
 | 46 | ⭐ Paradisus Playa del Carmen | playa-del-carmen | ✅ added as `paradisus-playa-del-carmen` |
 | 47 | ⭐ Thompson Playa del Carmen | playa-del-carmen | ✅ added as `hyatt-centric-playa-del-carmen` (renamed Hyatt Centric, 2024) |
@@ -269,3 +276,7 @@ The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. A YouTube
 3. If the page has no YouTube embed any more, or the camera no longer shows a beach, remove that cam. Never guess an ID.
 4. Optional: if webcamsdemexico.com lists a new Quintana Roo beach camera, add it the same way (real beach view only, approximate `at` pin from the hotel's location).
 5. Build, then commit and push to `main` with the hotel batch. Mention any changed or removed cams in the nightly message.
+
+## Visitor searches that found nothing
+
+Every few days, check PostHog for `hotel_not_found` events (property `q`). For each real hotel name that isn't on the site, add a ⭐⭐ row near the top of the hotel list. If the search is an old name, a room level (like "Coral Level") or a nickname of a hotel we already have, add it to that hotel's `aliases` instead, so every search box finds it.
