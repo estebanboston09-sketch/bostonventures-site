@@ -20,6 +20,7 @@ const tourExtras = Object.fromEntries(TOURS.map((t) => {
   const privateCount = GUIDE_DESTS[t.slug] ? privateForDests(GUIDE_DESTS[t.slug]).length : 0;
   return [t.slug, { bring, privateCount }];
 }));
+const cenoteList = (await getCollection('cenotes')).map((c) => ({ id: c.id, name: c.data.name, loc: c.data.location, tours: c.data.relatedTours }));
 const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at, level: b.level, label: LEVELS[b.level].label }));
 ---
 <Base title="Free Cancún Trip Planner: Day-by-Day Itinerary" description="Tell me your hotel, dates and what you like: get a local guide's day-by-day Cancún and Riviera Maya plan with pickup times, beaches near you, evenings out and tour links.">
@@ -111,11 +112,11 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
     <NextSteps from="trip-planner" steps={[
       ['/tools/tour-finder', '🐋', 'Find tours', 'The ones worth it, and the ones to skip'],
       ['/tools/fair-prices', '💵', 'Fair prices', 'What taxis, tours and tips should cost'],
-      ['/hotels/compare', '⚖️', 'Compare hotels', 'Side by side, with guest scores'],
+      ['/tools/cenote-finder', '💧', 'Pick a cenote', 'The ones near you, with prices'],
     ]} />
   </div>
   <script id="tour-data" type="application/json" set:html={JSON.stringify(TOURS)} />
-  <script id="plan-data" type="application/json" set:html={JSON.stringify({ hotels: hotelList, guide: AREA_GUIDE, beaches, report: REPORT.date, months: MONTHS, extras: tourExtras })} />
+  <script id="plan-data" type="application/json" set:html={JSON.stringify({ hotels: hotelList, guide: AREA_GUIDE, beaches, report: REPORT.date, months: MONTHS, extras: tourExtras, cenotes: cenoteList })} />
 </Base>
 <script>
   const hotelUrl = (id: string) => ['', 'hotels', id].join('/');
@@ -184,6 +185,7 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
     return 'hotel-zone-north';
   };
 
+  const cenoteLinks = (slug: string) => { const cs = (D.cenotes as any[]).filter((c) => c.tours.includes(slug)); return cs.length ? ` <a href="/cenotes" class="btn-ghost text-sm" data-track="plan_to_cenotes">💧 Cenotes on this trip (${cs.length})</a>` : ''; };
   type Block = { when: string; text: string };
   type Day = { date: Date; tag: string; title: string; link?: string; blocks: Block[]; actions?: string; tip?: string };
 
@@ -265,7 +267,7 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
           { when: full ? 'Afternoon' : 'Afternoon', text: full ? 'Most of the day is on the tour. Expect to be back in the late afternoon or early evening.' : 'Back for lunch and pool time.' },
           { when: 'Evening', text: full ? 'Easy dinner at your hotel: full-day trips are tiring.' : `<b>${esc(ev.title)}.</b> ${esc(ev.text)}` },
         ], tip: `${esc(t.localTip)}${ex.bring.length ? ` <b>Bring:</b> ${ex.bring.map(esc).join('; ')}.` : ''}`,
-          actions: `<a href="/tours/${t.slug}" class="btn-sun text-sm">See this tour →</a>${ex.privateCount ? ` <a href="/tours/${t.slug}#book" class="btn-ghost text-sm">Private options (${ex.privateCount})</a>` : ''}` });
+          actions: `<a href="/tours/${t.slug}" class="btn-sun text-sm">See this tour →</a>${ex.privateCount ? ` <a href="/tours/${t.slug}#book" class="btn-ghost text-sm">Private options (${ex.privateCount})</a>` : ''}${cenoteLinks(t.slug)}` });
         if (full) evening--; // didn't use the evening idea
       } else {
         const bch = nearBeaches[beachIdx++ % Math.max(1, nearBeaches.length)];
@@ -284,6 +286,9 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at
     const tempF = (c: number) => Math.round(c * 9 / 5 + 32);
     $('season').innerHTML = [
       `<div class="card p-4 text-sm"><p class="font-bold text-navy">📍 Your base: ${esc(G.label)}</p><p class="mt-1 text-ink/70">${esc(G.vibe)} ${esc(G.gettingAround)}</p>${hotel ? `<a href="${hotelUrl(hotel.id)}" class="mt-2 inline-block font-semibold underline">Your hotel's page →</a>` : ''}</div>`,
+      (() => { const r = Math.PI / 180, kmTo = (p: any) => 6371 * 2 * Math.asin(Math.sqrt(Math.sin((p.lat - base.lat) * r / 2) ** 2 + Math.cos(base.lat * r) * Math.cos(p.lat * r) * Math.sin((p.lng - base.lng) * r / 2) ** 2));
+        const cs = (D.cenotes as any[]).map((c) => ({ c, k: kmTo(c.loc) })).sort((x, y) => x.k - y.k).slice(0, 3);
+        return `<p class="rounded-xl bg-sand px-4 py-2.5 text-sm">💧 Cenotes closest to you: ${cs.map(({ c, k }) => `<a href="${['', 'cenotes', c.id].join('/')}" class="font-semibold underline">${esc(c.name)}</a> (${Math.round(k)} km)`).join(' · ')}. <a href="/tools/cenote-finder" class="font-semibold underline">Which cenote fits you? →</a></p>`; })(),
       `<p class="rounded-xl bg-sand px-4 py-2.5 text-sm">🌤️ ${M.name}: highs around ${M.highC}°C (${tempF(M.highC)}°F), sea ${M.seaC}°C (${tempF(M.seaC)}°F), about ${M.rainDays} rainy days. ${esc(M.note)}${M.wildlife ? ' ' + esc(M.wildlife) : ''}</p>`,
       ...seasonNote(month).map((n) => `<p class="rounded-xl bg-sun/30 px-4 py-2.5 text-sm">${n}</p>`),
     ].join('');

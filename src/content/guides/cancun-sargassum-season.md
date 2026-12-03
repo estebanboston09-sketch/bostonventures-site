@@ -107,7 +107,7 @@ If you want a bay-side beach in the Hotel Zone, hotels like the [Riu Palace Peni
 - **Go early.** Crews rake most beaches in the morning, so the first hours are usually the cleanest.
 - **Switch beaches.** Levels can be very different a few kilometers apart. Check the map and take the bus or a taxi to a low beach.
 - **Take the ferry.** A day on [Isla Mujeres](/tours/isla-mujeres-day-trip) is easy and cheap, and Playa Norte faces the calm side.
-- **Swim inland.** A [cenote tour](/tours/cenote-tour) is seaweed-free all year.
+- **Swim inland.** [Cenotes](/cenotes) are seaweed-free all year: go on your own or on a [cenote tour](/tours/cenote-tour).
 - **Book a good pool.** From May to August, a hotel with great pools matters more than the beach photos.
 
 Don't sit next to big rotting piles. The US EPA says decaying sargassum releases hydrogen sulfide and ammonia, and it can irritate your airways, especially for kids, older people and anyone with asthma.

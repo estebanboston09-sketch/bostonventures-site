@@ -101,7 +101,7 @@ export const AREA_GUIDE: Record<GuideArea, AreaGuide> = {
     rainy: ['Crococun zoo is close by', 'Spa afternoon', 'Cenotes are good even on cloudy days'],
     nearby: [
       { title: 'Reef snorkel from town', text: 'Boats leave from the town beach to the Puerto Morelos reef national park, minutes offshore.' },
-      { title: 'Ruta de los Cenotes', text: 'A road of cenotes just inland from town: swimming, zip lines and jungle.', link: '/tours/cenote-tour' },
+      { title: 'Ruta de los Cenotes', text: 'A road of cenotes just inland from town: swimming, zip lines and jungle.', link: '/cenotes?area=ruta-de-los-cenotes' },
       { title: 'Crococun zoo', text: 'Small, hands-on zoo with crocodiles, monkeys and deer. Great with kids.', link: '/tours/crococun-zoo' },
     ],
   },
@@ -137,7 +137,7 @@ export const AREA_GUIDE: Record<GuideArea, AreaGuide> = {
     rainy: ['Cenotes (you get wet anyway)', 'Spa or temazcal', 'Cobá ruins under the jungle canopy'],
     nearby: [
       { title: 'Tulum ruins first thing', text: 'Be at the gate at opening to beat the heat and the tour buses.', link: '/tours/tulum-ruins-and-beach' },
-      { title: 'Cenotes by bike', text: 'Several cenotes are a short ride from town on the road to Cobá.', link: '/tours/cenote-tour' },
+      { title: 'Cenotes by bike', text: 'Several cenotes are a short ride from town on the road to Cobá.', link: '/cenotes?area=tulum' },
       { title: 'Xel-Há park', text: 'About 15 minutes north: snorkeling, floating and an all-inclusive day.', link: '/tours/xel-ha-park' },
     ],
   },

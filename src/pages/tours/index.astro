@@ -17,7 +17,7 @@ const groups = GROUPS.map(([label, ds]) => ({ label, list: PRIVATE_TOURS.filter(
       <input id="tour-search" type="search" autocomplete="off" placeholder="Search tours: whale sharks, Tulum, cenotes, Xcaret…" class="field w-full rounded-full py-3 pl-11 pr-4 text-base text-ink" />
       <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-lg" aria-hidden="true">🔎</span>
     </div>
-    <div class="mt-4 flex flex-wrap gap-3"><a href="/tools/tour-finder" class="btn-sun">Find the tours that fit you →</a><a href="#private" class="btn-ghost !border-white/40 !text-white">Book a private tour ↓</a></div>
+    <div class="mt-4 flex flex-wrap gap-3"><a href="/tools/tour-finder" class="btn-sun">Find the tours that fit you →</a><a href="/cenotes" class="btn-ghost !border-white/40 !text-white">💧 Cenotes guide</a><a href="#private" class="btn-ghost !border-white/40 !text-white">Book a private tour ↓</a></div>
   </div></section>
   <p id="tour-none" class="wrap mt-8 hidden rounded-xl bg-sand p-4 text-sm">No tour matches "<span data-q></span>". Try a place (Tulum, Cozumel) or an activity (snorkel, ruins), or <a href="/tools/tour-finder" class="font-semibold underline">let the Tour Finder pick for you</a>.</p>
   <div class="wrap mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="tour-grid">

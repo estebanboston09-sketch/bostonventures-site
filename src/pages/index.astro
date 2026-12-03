@@ -42,7 +42,7 @@ const areaPick = ['hotel-zone', 'playa-del-carmen', 'south-cancun', 'costa-mujer
           </a>
         ))}
       </div>
-      <p class="mt-4 text-sm text-white/70">Or <a href="/tools/trip-planner" data-track="home_hero_click" class="font-semibold text-white underline">plan your whole trip</a> · <a href="/tours" data-track="home_hero_click" class="font-semibold text-white underline">see the tours</a></p>
+      <p class="mt-4 text-sm text-white/70">Or <a href="/tools/trip-planner" data-track="home_hero_click" class="font-semibold text-white underline">plan your whole trip</a> · <a href="/tours" data-track="home_hero_click" class="font-semibold text-white underline">see the tours</a> · <a href="/cenotes" data-track="home_hero_click" class="font-semibold text-white underline">find a cenote</a></p>
       <script id="home-hotels" type="application/json" set:html={JSON.stringify(hotels.map((h) => ({ s: h.id, n: h.data.name, a: AREAS[h.data.area]?.label ?? '', k: h.data.aliases.join(' ') })))} />
       <dl class="mt-10 hidden max-w-3xl grid-cols-2 sm:grid gap-x-10 gap-y-4 sm:grid-cols-4">
         <div><dt class="text-xs font-bold uppercase tracking-widest text-teal">Hotels reviewed</dt><dd class="font-serif text-4xl font-bold"><span class="countup" data-to={reviewedCount}>0</span></dd></div>
@@ -109,7 +109,7 @@ const areaPick = ['hotel-zone', 'playa-del-carmen', 'south-cancun', 'costa-mujer
           </a>
         ))}
       </div>
-      <a href="/tools/tour-finder" class="btn-sun mt-8">Which tours fit me? →</a>
+      <div class="mt-8 flex flex-wrap gap-3"><a href="/tools/tour-finder" class="btn-sun">Which tours fit me? →</a><a href="/cenotes" class="btn-ghost" data-track="home_to_cenotes">💧 Cenotes map & prices →</a></div>
     </div>
   </section>
 

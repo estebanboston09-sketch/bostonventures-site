@@ -82,7 +82,7 @@ If you like resorts, there are big ones just outside Playa. At [Hotel Xcaret Art
 
 ## Tulum: ruins, cenotes and boutique hotels
 
-Tulum is the most different of the three. The Mayan ruins sit on a cliff above the sea, there are cenotes all around, and the beach road is lined with small hotels and beach clubs rather than big resorts. It's the pick for people who want a slower, more nature-focused trip.
+Tulum is the most different of the three. The Mayan ruins sit on a cliff above the sea, there are [cenotes](/cenotes?area=tulum) all around, and the beach road is lined with small hotels and beach clubs rather than big resorts. It's the pick for people who want a slower, more nature-focused trip.
 
 My honest take on the ruins: they're small, and an hour is enough. Pair them with a beach or a cenote and you have a full day. Entrance fees for the ruins and the national park around them changed more than once in 2026, so check the current price before you go and bring pesos.
 
