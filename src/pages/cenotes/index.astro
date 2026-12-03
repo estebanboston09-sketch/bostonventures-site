@@ -8,7 +8,6 @@ const cenotes = await allCenotes();
 const AREA_ORDER: CenoteArea[] = ['ruta-de-los-cenotes', 'riviera-maya', 'tulum', 'valladolid', 'chichen-itza'];
 const areaColor: Record<string, string> = { 'ruta-de-los-cenotes': '#22B07D', 'riviera-maya': '#14A3C7', tulum: '#0A6E94', valladolid: '#E8833A', 'chichen-itza': '#B5523B', cancun: '#7A5AF8' };
 const usedAreas = AREA_ORDER.filter((a) => cenotes.some((c) => c.data.area === a));
-const GOOD_KEYS = ['kids', 'snorkeling', 'jumping', 'photos', 'turtles', 'diving', 'quiet', 'adventure'] as const;
 const pts = cenotes.map((c) => ({
   id: c.id, name: c.data.name, lat: c.data.location.lat, lng: c.data.location.lng, area: c.data.area, type: c.data.type,
   color: areaColor[c.data.area], short: c.data.short, score: c.data.ratings[0]?.score ?? null,
@@ -45,13 +44,6 @@ const faq = [
       <button type="button" class="chip-btn !py-1 !text-xs sm:!py-1.5 sm:!text-sm" data-area="" aria-pressed="true">All areas</button>
       {usedAreas.map((a) => <button type="button" class="chip-btn !py-1 !text-xs sm:!py-1.5 sm:!text-sm" data-area={a} aria-pressed="false"><span class="h-2.5 w-2.5 rounded-full" style={`background:${areaColor[a]}`}></span>{a === 'riviera-maya' ? 'Playa → Tulum road' : CENOTE_AREAS[a].label.replace(' (Puerto Morelos)', '')}</button>)}
     </div>
-    <div class="mt-2 flex flex-wrap gap-2" role="group" aria-label="Good for">
-      {GOOD_KEYS.map((g) => <button type="button" class="chip-btn !py-1 !text-xs" data-good={g} aria-pressed="false">{GOOD_FOR_LABEL[g]}</button>)}
-      <select id="c-type" class="field !w-auto !py-1 !text-xs" aria-label="Cenote type">
-        <option value="">Any type</option>
-        {Object.entries(TYPE_LABEL).map(([k, v]) => <option value={k}>{v.label}</option>)}
-      </select>
-    </div>
   </div>
 
   <div class="wrap mt-4">
@@ -59,7 +51,7 @@ const faq = [
     <p class="mt-2 text-xs text-ink/50">Tap a pin for details. Pins are approximate; use "Directions" for the exact spot. Map data © OpenStreetMap contributors.</p>
   </div>
 
-  <p id="c-none" class="wrap mt-6 hidden rounded-xl bg-sand p-4 text-sm">No cenote matches. Try fewer filters, or <a href="/tools/cenote-finder" class="font-semibold underline">let the Cenote Finder pick for you</a>.</p>
+  <p id="c-none" class="wrap mt-6 hidden rounded-xl bg-sand p-4 text-sm">No cenote matches. Try another word or area, or <a href="/tools/cenote-finder" class="font-semibold underline">let the Cenote Finder pick for you</a>.</p>
   <div class="wrap mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="c-grid">
     {cenotes.map((c) => { const d = c.data; const r = d.ratings[0]; return (
       <a href={`/cenotes/${c.id}`} class="card lift group flex flex-col overflow-hidden" data-card data-id={c.id} data-area={d.area} data-type={d.type} data-good={d.goodFor.join(' ')}
@@ -143,9 +135,8 @@ const faq = [
 
   const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
   const input = document.getElementById('c-search') as HTMLInputElement;
-  const typeSel = document.getElementById('c-type') as HTMLSelectElement;
   const none = document.getElementById('c-none')!;
-  let area = ''; const goods = new Set<string>(); let timer: number | undefined;
+  let area = ''; let timer: number | undefined;
   const run = () => {
     const q = input.value.trim(), nq = norm(q);
     const textOk = (c: HTMLElement) => !q || nq.split(' ').every((w) => norm(c.dataset.search ?? '').includes(w));
@@ -153,8 +144,7 @@ const faq = [
     let shown = 0; const vis: string[] = [];
     cards.forEach((c) => {
       const ok = (anyExact ? textOk(c) : fuzzyMatch(q, c.dataset.search ?? ''))
-        && (!area || c.dataset.area === area) && (!typeSel.value || c.dataset.type === typeSel.value)
-        && [...goods].every((g) => (c.dataset.good ?? '').split(' ').includes(g));
+        && (!area || c.dataset.area === area);
       c.hidden = !ok; if (ok) { shown++; vis.push(c.dataset.id!); }
     });
     markers.forEach((m, id) => (vis.includes(id) ? m.addTo(map) : m.remove()));
@@ -169,14 +159,10 @@ const faq = [
     if (b.dataset.area !== undefined) {
       area = b.dataset.area;
       document.querySelectorAll('[data-area]').forEach((x) => x.tagName === 'BUTTON' && x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.area === area)));
-    } else if (b.dataset.good) {
-      const g = b.dataset.good; goods.has(g) ? goods.delete(g) : goods.add(g);
-      b.setAttribute('aria-pressed', String(goods.has(g)));
     }
     run();
-    (window as any).posthog?.capture?.('cenote_filter', { area, good: [...goods].join(','), type: typeSel.value });
+    (window as any).posthog?.capture?.('cenote_filter', { area });
   });
-  typeSel.addEventListener('change', run);
   input.addEventListener('input', run);
   // /cenotes?area=tulum preselects an area
   const qa = new URLSearchParams(location.search).get('area');
