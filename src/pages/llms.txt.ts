@@ -43,6 +43,8 @@ ${PRIVATE_TOURS.map((t) => `- [${t.name}](${u(`/tours/private/${t.slug}`)}): ${t
 ## Free tools
 - [Hotel matcher](${u('/tools/hotel-match')}): answer a few questions, get matching hotels.
 - [Tour finder](${u('/tools/tour-finder')}): tours ranked by your interests, energy and month.
+- [Cenotes](${u('/cenotes')}): every popular cenote near Cancún, Playa del Carmen, Tulum and Valladolid on a map, with prices visitors paid, hours and tips.
+- [Cenote finder](${u('/tools/cenote-finder')}): cenotes ranked by where you stay, kids, car and what you want.
 - [Trip planner](${u('/tools/trip-planner')}): a day-by-day plan you can share.
 - [Airport transport prices](${u('/tools/fair-prices')}): fair prices for private transfers, taxis, shuttles and the ADO bus from Cancún airport to every area, and how to choose a transfer company.
 - [Seaweed map](${u('/tools/seaweed-map')}): sargassum level by beach from the official Quintana Roo monitoring map, plus the seaweed season by month.

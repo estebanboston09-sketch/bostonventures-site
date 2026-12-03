@@ -114,4 +114,37 @@ const guides = defineCollection({
   }),
 });
 
-export const collections = { hotels, guides };
+// One Markdown file per cenote in src/content/cenotes/. Facts come from public listings and reviews,
+// summarized in our own words; prices are what visitors reported (with month), never guessed.
+const cenotes = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/cenotes' }),
+  schema: z.object({
+    name: z.string(),
+    aliases: z.array(z.string()).default([]),
+    area: z.enum(['chichen-itza', 'valladolid', 'tulum', 'riviera-maya', 'ruta-de-los-cenotes', 'cancun']),
+    type: z.enum(['open', 'semi-open', 'cave']),
+    location: z.object({ lat: z.number(), lng: z.number(), approx: z.boolean().default(false) }),
+    short: z.string(),                       // one line for cards
+    about: z.string(),                       // 2–4 sentences, own words
+    fee: z.object({ text: z.string(), source: z.string(), url: z.string().url().optional() }).optional(),
+    hours: z.object({ text: z.string(), source: z.string() }).optional(),
+    facilities: z.array(z.enum(['life-jackets', 'lockers', 'showers', 'changing-rooms', 'restaurant', 'snacks', 'parking', 'snorkel-rental', 'pool', 'hotel', 'zipline', 'restrooms'])).default([]),
+    noFacilities: z.array(z.string()).default([]), // things reviewers said are missing (e.g. "No lockers")
+    goodFor: z.array(z.enum(['swimming', 'snorkeling', 'diving', 'jumping', 'kids', 'photos', 'quiet', 'turtles', 'adventure'])).default([]),
+    jump: z.string().optional(),             // "Platform about 6 m (park listing)"
+    ratings: z.array(z.object({ site: z.string(), score: z.number(), outOf: z.number().default(5), count: z.number().optional(), rank: z.string().optional(), url: z.string().url(), checked: z.string() })).default([]),
+    love: z.array(z.string()).default([]),
+    complaints: z.array(z.string()).default([]),
+    tips: z.array(z.string()).default([]),
+    gettingThere: z.array(z.object({ from: z.string(), how: z.string() })).default([]),
+    bestTime: z.string().optional(),
+    combine: z.array(z.string()).default([]), // other cenote slugs commonly paired
+    relatedTours: z.array(z.string()).default([]),
+    photo: z.object({ src: z.string(), alt: z.string(), credit: z.string(), creditUrl: z.string().url().optional() }).optional(),
+    basedOn: z.string(),
+    sources: z.array(z.object({ title: z.string(), url: z.string().url() })).min(1),
+    updated: z.string(),
+  }),
+});
+
+export const collections = { hotels, guides, cenotes };

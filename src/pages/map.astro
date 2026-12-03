@@ -18,13 +18,14 @@ const beaches = BEACHES.filter((b) => b.at).map((b) => ({
   kind: 'beach', reviewed: false, id: b.name, name: b.name, url: '/tools/seaweed-map', lat: b.at![0], lng: b.at![1],
   sub: `${b.area} · Beach`, score: null,
 }));
-const points = [...hotels, ...tours, ...beaches];
+const cenotes = (await getCollection('cenotes')).map((c) => ({ kind: 'cenote', reviewed: false, id: c.id, name: c.data.name, k: c.data.aliases.join(' '), url: `/cenotes/${c.id}`, lat: c.data.location.lat, lng: c.data.location.lng, sub: `Cenote · ${c.data.short}`, score: c.data.ratings[0]?.score ?? null }));
+const points = [...hotels, ...tours, ...beaches, ...cenotes];
 ---
-<Base title="Map of Cancún & Riviera Maya Hotels, Tours and Beaches" description="Find your hotel on the map, see every beach with today's seaweed level, and how far the tours really are — Hotel Zone, Costa Mujeres, Playa del Carmen, Tulum and more.">
+<Base title="Map of Cancún & Riviera Maya Hotels, Tours, Cenotes and Beaches" description="Find your hotel on the map, see every beach with today's seaweed level, nearby cenotes, and how far the tours really are — Hotel Zone, Costa Mujeres, Playa del Carmen, Tulum and more.">
   <section class="bg-navy py-8 text-white">
     <div class="wrap">
       <p class="eyebrow">Map</p>
-      <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Hotels, tours and beaches on one map</h1>
+      <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Hotels, tours, cenotes and beaches on one map</h1>
       <p class="mt-2 max-w-2xl text-white/75">Search your hotel to see where it is, what beaches are nearby and how far the tours are. Tap a pin for details.</p>
       <a href="/tools/seaweed-map" class="mt-5 inline-flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-3 ring-1 ring-white/20 transition hover:bg-white/15" data-track="map_to_seaweed">
         <span class="text-2xl" aria-hidden="true">🌊</span>
@@ -35,13 +36,14 @@ const points = [...hotels, ...tours, ...beaches];
   <div class="wrap mt-6">
     <div class="relative max-w-xl">
       <label for="map-search" class="sr-only">Search the map</label>
-      <input id="map-search" type="search" autocomplete="off" class="field w-full" placeholder="🔎 Find your hotel, a tour or a beach" aria-controls="map-dd" />
+      <input id="map-search" type="search" autocomplete="off" class="field w-full" placeholder="🔎 Find your hotel, a tour, a cenote or a beach" aria-controls="map-dd" />
       <div id="map-dd" class="absolute inset-x-0 top-full z-[1200] mt-1 hidden max-h-80 overflow-y-auto rounded-xl bg-white p-1 shadow-2xl ring-1 ring-navy/10" role="listbox"></div>
     </div>
     <div class="mt-3 flex flex-wrap items-center gap-2" id="filters">
       <button type="button" class="chip-btn" data-k="hotel" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#14A3C7]"></span> Hotels ({hotels.length})</button>
       <button type="button" class="chip-btn" data-k="tour" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#22B07D]"></span> Tours & day trips</button>
       <button type="button" class="chip-btn" data-k="beach" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#F2C230]"></span> Beaches</button>
+      <button type="button" class="chip-btn" data-k="cenote" aria-pressed="true"><span class="h-3 w-3 rounded-full bg-[#7A5AF8]"></span> Cenotes ({cenotes.length})</button>
       <label class="ml-1 flex cursor-pointer items-center gap-2 text-sm font-semibold text-navy"><input id="only-reviewed" type="checkbox" class="h-4 w-4 accent-navy" /> ★ Only hotels I reviewed</label>
     </div>
     <div id="map" class="mt-4 h-[70vh] min-h-[420px] overflow-hidden rounded-2xl shadow-sm ring-1 ring-navy/10"></div>
@@ -50,6 +52,7 @@ const points = [...hotels, ...tours, ...beaches];
       <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#14A3C7] align-middle"></span>Other hotels</span>
       <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#22B07D] align-middle"></span>Tours</span>
       <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#F2C230] align-middle"></span>Beaches</span>
+      <span><span class="mr-1 inline-block h-3 w-3 rounded-full bg-[#7A5AF8] align-middle"></span>Cenotes</span>
     </div>
     <p class="mt-2 text-xs text-ink/50">Pins show approximate locations. Use "Directions" for the exact spot. For today's seaweed by beach, see the <a href="/tools/seaweed-map" class="underline">sargassum map</a>. Map data © OpenStreetMap contributors.</p>
   </div>
@@ -62,6 +65,7 @@ const points = [...hotels, ...tours, ...beaches];
   .bv-pin.reviewed { background: #FFD54A; border-color: #0A6E94; width: 22px; height: 22px; }
   .bv-pin.hotel { background: #14A3C7; }
   .bv-pin.tour { background: #22B07D; }
+  .bv-pin.cenote { background: #7A5AF8; width: 16px; height: 16px; }
   .bv-pin.beach { background: #F2C230; width: 15px; height: 15px; border-width: 2px; }
   .bv-pin.hit { transform: scale(1.6); box-shadow: 0 0 0 6px rgba(255,213,74,.6); }
   .leaflet-popup-content { margin: 12px 14px; font-family: var(--font-sans); }
@@ -75,7 +79,7 @@ const points = [...hotels, ...tours, ...beaches];
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19,
   }).addTo(map);
-  const layers: Record<string, L.LayerGroup> = { reviewed: L.layerGroup().addTo(map), hotel: L.layerGroup().addTo(map), tour: L.layerGroup().addTo(map), beach: L.layerGroup().addTo(map) };
+  const layers: Record<string, L.LayerGroup> = { reviewed: L.layerGroup().addTo(map), hotel: L.layerGroup().addTo(map), tour: L.layerGroup().addTo(map), beach: L.layerGroup().addTo(map), cenote: L.layerGroup().addTo(map) };
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
   const markers = new Map<P, L.Marker>();
   const layerOf = (p: P) => (p.kind === 'hotel' && p.reviewed ? 'reviewed' : p.kind);
@@ -94,7 +98,7 @@ const points = [...hotels, ...tours, ...beaches];
   });
 
   // Filters: Hotels (all, including reviewed), Tours, Beaches, plus "only reviewed".
-  const state: Record<string, boolean> = { hotel: true, tour: true, beach: true };
+  const state: Record<string, boolean> = { hotel: true, tour: true, beach: true, cenote: true };
   const onlyReviewed = document.getElementById('only-reviewed') as HTMLInputElement;
   const apply = () => {
     const show = (k: string, on: boolean) => (on ? layers[k].addTo(map) : layers[k].remove());
@@ -102,6 +106,7 @@ const points = [...hotels, ...tours, ...beaches];
     show('hotel', state.hotel && !onlyReviewed.checked);
     show('tour', state.tour);
     show('beach', state.beach);
+    show('cenote', state.cenote);
   };
   document.getElementById('filters')!.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-k]'); if (!b) return;
@@ -116,7 +121,7 @@ const points = [...hotels, ...tours, ...beaches];
 
   // Search: find a hotel, tour or beach (typos are fine) and fly to it.
   const inp = document.getElementById('map-search') as HTMLInputElement, dd = document.getElementById('map-dd')!;
-  const ICON: Record<string, string> = { hotel: '🏨', tour: '🐋', beach: '🏖️' };
+  const ICON: Record<string, string> = { hotel: '🏨', tour: '🐋', beach: '🏖️', cenote: '💧' };
   let hits: P[] = [], miss: any;
   const focus = (p: P) => {
     const k = p.kind === 'hotel' ? 'hotel' : p.kind;

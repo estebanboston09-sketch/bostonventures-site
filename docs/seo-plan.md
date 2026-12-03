@@ -305,6 +305,47 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 
 Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 rows 97–111 on 2026-11-29 and rows 112–130 on 2026-11-30, rows 143–174 on 2026-12-02 (list ran low; more Cancún / Isla Mujeres hotels): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
 
+## Nightly cenote batch (up to 10 cenotes per night, goal: every cenote visitors ask about)
+
+Cenotes live in `src/content/cenotes/<slug>.md` (one JSON frontmatter line, schema in `src/content.config.ts`).
+They show up automatically on /cenotes (map + filters), /cenotes/<slug>, the Cenote Finder, /map and tour pages (via `relatedTours`).
+
+For each cenote, in order from the list below (skip any already in the folder):
+1. Find its Tripadvisor page (WebSearch with allowed_domains tripadvisor.com). Read: rating, review count, rank, hours, and the most recent entry price a reviewer reported (with month/year).
+2. Write `love`, `complaints` and `tips` as 4 short lines each, in our own words. Never copy review text. Never invent a price, depth or fact: leave the field out if no source says it.
+3. Fee text always says who reported it and when ("Reported by a Tripadvisor reviewer, Mar 2026"). If the newest price is older than 2024, add "(check current price)".
+4. Location: look it up on OpenStreetMap Nominatim (via the browser pane if the fetch is blocked). If not found, use the address km marker and set `approx: true`.
+5. Photo only from Wikimedia Commons (Special:FilePath URL + credit + creditUrl). No photo is fine.
+6. Set `area`, `type`, `goodFor`, `facilities`, `combine` (nearby cenotes already on the site) and `relatedTours` (existing tour slugs only).
+7. Build, open /cenotes and the new pages at 390 px, then push to main. Note the cenotes added in the nightly report.
+
+### Cenote list (in order)
+Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras.
+
+1. Cenote Kin Ha (Ruta de los Cenotes)
+2. Cenote Boca del Puma (Ruta de los Cenotes)
+3. Cenote La Noria (Ruta de los Cenotes)
+4. Cenote Zapote (Ruta de los Cenotes)
+5. Selvática cenote (Ruta de los Cenotes)
+6. Cenote Chikin Ha (Playa del Carmen)
+7. Cenote Kantun Chi / Sac Actun ecopark (Riviera Maya)
+8. Cenote Tankach-Ha (Riviera Maya)
+9. Cenote Angelita (Tulum)
+10. Cenote Zacil-Ha (Tulum)
+11. Cenote Escondido and Cenote Cristal (Tulum)
+12. Cenote Nicte-Ha (Tulum)
+13. Cenote Tak Be Ha (Tulum)
+14. Yal-Ku Lagoon (Akumal)
+15. Cenote Saamal / Hacienda Selva Maya (Valladolid)
+16. Cenote X'Canché (Ek Balam)
+17. Cenote Xcajum (Yucatán)
+18. Cenote Yokdzonot (near Chichén Itzá)
+19. Cenote Hubiku (near Ek Balam)
+20. Cenote Azul and Cenote Cocalitos (Bacalar)
+21. Cenote El Pit (Tulum, divers)
+22. Cenote Corazón (Tulum)
+23. Cenotes of Homún and Cuzamá (Santa Rosa, Bal-Mil, Chelentún), Mérida side
+
 ## Nightly seaweed map refresh
 
 1. Search the news for the latest SEMA Quintana Roo "Semáforo del Sargazo" (zona norte y sur). Use only reports that name beaches and levels.

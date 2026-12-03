@@ -1,0 +1,114 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allCenotes } from '../../lib/cenotes';
+import { CENOTE_AREAS, GOOD_FOR_LABEL, TYPE_LABEL } from '../../data/cenoteAreas';
+
+const cenotes = await allCenotes();
+const data = cenotes.map((c) => ({
+  id: c.id, name: c.data.name, short: c.data.short, area: c.data.area, areaLabel: CENOTE_AREAS[c.data.area].label, type: c.data.type, typeLabel: TYPE_LABEL[c.data.type].label,
+  good: c.data.goodFor, fac: c.data.facilities, score: c.data.ratings[0]?.score ?? 4, count: c.data.ratings[0]?.count ?? 0,
+  fee: c.data.fee?.text.split(';')[0].split('(')[0] ?? '', photo: c.data.photo?.src ?? '', goodLabels: c.data.goodFor.slice(0, 3).map((g) => GOOD_FOR_LABEL[g]),
+}));
+const BASES = [
+  ['cancun', 'Cancún / Costa Mujeres'], ['puerto-morelos', 'Puerto Morelos'], ['playa', 'Playa del Carmen / Riviera Maya'], ['tulum', 'Tulum'], ['valladolid', 'Valladolid or a Chichén Itzá day'],
+];
+const WANTS = [
+  ['relax', '😌 Easy, relaxing swim'], ['snorkeling', '🤿 Snorkel, fish & turtles'], ['jumping', '🤸 Jumps, ziplines, adventure'], ['photos', '📸 The famous photo'], ['diving', '🫧 Scuba / cavern dive'], ['quiet', '🤫 Avoid crowds'],
+];
+---
+<Base title="Which Cenote Should I Visit? Free Cenote Finder (Cancún, Tulum, Valladolid)" description="Tell me where you're staying, who's coming and what you want. Get the cenotes near Cancún, Playa del Carmen, Tulum and Valladolid that fit you, with prices and tips.">
+  <section class="bg-navy py-10 text-white">
+    <div class="wrap max-w-3xl">
+      <p class="eyebrow">Free tool</p>
+      <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Which cenote should I visit?</h1>
+      <p class="mt-2 text-white/75">Four quick questions. You get the cenotes that fit your trip, not just the famous ones.</p>
+    </div>
+  </section>
+  <div class="wrap mt-8 grid max-w-5xl gap-8 lg:grid-cols-[360px_1fr]">
+    <form id="f" class="card space-y-6 self-start p-5" onsubmit="return false">
+      <label class="block"><span class="font-bold text-navy">Where are you staying?</span>
+        <select id="base" class="field mt-2">{BASES.map(([v, l]) => <option value={v}>{l}</option>)}</select>
+      </label>
+      <fieldset>
+        <legend class="font-bold text-navy">What do you want? <span class="font-normal text-ink/50">(pick any)</span></legend>
+        <div class="mt-3 grid grid-cols-1 gap-2" id="wants">
+          {WANTS.map(([k, l]) => <button type="button" class="opt px-3 py-2 text-left text-sm" data-w={k} aria-pressed="false">{l}</button>)}
+        </div>
+      </fieldset>
+      <label class="block"><span class="font-bold text-navy">Kids or weak swimmers coming?</span>
+        <select id="kids" class="field mt-2"><option value="no">No</option><option value="yes">Yes</option></select>
+      </label>
+      <label class="block"><span class="font-bold text-navy">Will you have a car?</span>
+        <select id="car" class="field mt-2"><option value="no">No, taxi / colectivo / tour</option><option value="yes">Yes, rental car</option></select>
+      </label>
+    </form>
+    <div>
+      <p id="summary" class="text-sm text-ink/60" aria-live="polite"></p>
+      <div id="results" class="mt-3 space-y-4"></div>
+      <p class="mt-6 text-sm"><a href="/cenotes" class="font-bold text-navy underline">See every cenote on the map →</a></p>
+      <p class="mt-2 text-xs text-ink/50">Ranking uses each cenote's location, what it's good for, its facilities and its public rating. Prices are what visitors reported; see each page for the month.</p>
+    </div>
+  </div>
+  <script id="cd" type="application/json" set:html={JSON.stringify(data)} />
+</Base>
+<script>
+  type C = { id: string; name: string; short: string; area: string; areaLabel: string; type: string; typeLabel: string; good: string[]; fac: string[]; score: number; count: number; fee: string; photo: string; goodLabels: string[] };
+  const all: C[] = JSON.parse(document.getElementById('cd')!.textContent!);
+  const $ = (id: string) => document.getElementById(id) as HTMLSelectElement;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  const url = (id: string) => ['', 'cenotes', id].join('/');
+  // How close each cenote area is from where you sleep (0 = right there, 3 = a long day trip).
+  const DIST: Record<string, Record<string, number>> = {
+    cancun: { 'ruta-de-los-cenotes': 0, 'riviera-maya': 2, tulum: 3, valladolid: 3, 'chichen-itza': 3, cancun: 0 },
+    'puerto-morelos': { 'ruta-de-los-cenotes': 0, 'riviera-maya': 1, tulum: 2, valladolid: 3, 'chichen-itza': 3, cancun: 1 },
+    playa: { 'ruta-de-los-cenotes': 1, 'riviera-maya': 0, tulum: 1, valladolid: 3, 'chichen-itza': 3, cancun: 2 },
+    tulum: { 'ruta-de-los-cenotes': 2, 'riviera-maya': 1, tulum: 0, valladolid: 2, 'chichen-itza': 3, cancun: 3 },
+    valladolid: { 'ruta-de-los-cenotes': 3, 'riviera-maya': 3, tulum: 2, valladolid: 0, 'chichen-itza': 0, cancun: 3 },
+  };
+  const NEEDS_CAR = new Set(['siete-bocas', 'las-mojarras', 'verde-lucero', 'dos-ojos', 'jardin-del-eden', 'car-wash']);
+  const wants = new Set<string>();
+  const score = (c: C) => {
+    const base = $('base').value, kids = $('kids').value === 'yes', car = $('car').value === 'yes';
+    let s = (3 - (DIST[base]?.[c.area] ?? 3)) * 3 + (c.score - 4) * 4 + Math.min(c.count, 5000) / 2500;
+    const why: string[] = [];
+    if ((DIST[base]?.[c.area] ?? 3) === 0) why.push('close to where you stay');
+    wants.forEach((w) => {
+      if (w === 'relax') { if (c.type === 'open' || c.fac.includes('pool')) { s += 3; why.push('easy open water'); } if (c.good.includes('adventure')) s -= 1; }
+      else if (w === 'quiet') { if (c.good.includes('quiet')) { s += 3; why.push('fewer crowds'); } if (c.count > 3000) s -= 2; }
+      else if (c.good.includes(w) || (w === 'jumping' && c.good.includes('adventure')) || (w === 'snorkeling' && c.good.includes('turtles'))) { s += 4; why.push(w === 'jumping' ? 'jumps & fun' : w === 'photos' ? 'the famous photo' : w); }
+    });
+    if (kids) { if (c.good.includes('kids')) { s += 4; why.push('good for kids'); } if (c.type === 'cave' || c.id === 'calavera') s -= 3; if (c.fac.includes('life-jackets')) s += 1; }
+    if (!car && NEEDS_CAR.has(c.id)) s -= 2;
+    return { s, why: [...new Set(why)].slice(0, 3) };
+  };
+  const render = () => {
+    const ranked = all.map((c) => ({ c, ...score(c) })).sort((a, b) => b.s - a.s).slice(0, 4);
+    document.getElementById('summary')!.textContent = `Your best ${ranked.length} cenotes:`;
+    const car = $('car').value === 'yes';
+    document.getElementById('results')!.innerHTML = ranked.map(({ c, why }, i) => `
+      <a href="${url(c.id)}" class="card lift flex gap-4 overflow-hidden p-3" data-pick="${c.id}">
+        <div class="h-24 w-28 shrink-0 overflow-hidden rounded-xl bg-navy">${c.photo ? `<img src="${c.photo}" alt="" loading="lazy" onerror="this.remove()" class="h-full w-full object-cover">` : '<div class="grid h-full place-items-center text-3xl">💧</div>'}</div>
+        <div class="min-w-0">
+          <p class="text-xs font-semibold uppercase text-ink/55">${i === 0 ? '⭐ Top pick · ' : ''}${esc(c.areaLabel)} · ${esc(c.typeLabel)}</p>
+          <p class="font-bold text-navy">${esc(c.name)} <span class="text-sm font-semibold text-ink/60">★ ${c.score}</span></p>
+          <p class="text-sm text-ink/70">${esc(c.short)}</p>
+          ${why.length ? `<p class="mt-1 text-xs font-semibold text-[#00794d]">✓ ${why.map(esc).join(' · ')}</p>` : ''}
+          ${c.fee ? `<p class="mt-1 text-xs text-ink/55">💵 ${esc(c.fee)}</p>` : ''}
+          ${!car && NEEDS_CAR.has(c.id) ? '<p class="mt-1 text-xs text-[#a75a00]">🚕 No bus goes there: taxi or tour</p>' : ''}
+        </div>
+      </a>`).join('');
+  };
+  document.getElementById('wants')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-w]'); if (!b) return;
+    const w = b.dataset.w!; wants.has(w) ? wants.delete(w) : wants.add(w);
+    b.setAttribute('aria-pressed', String(wants.has(w))); render();
+  });
+  ['base', 'kids', 'car'].forEach((id) => $(id).addEventListener('change', render));
+  document.getElementById('results')!.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLElement>('[data-pick]');
+    if (a) (window as any).posthog?.capture?.('cenote_finder_click', { cenote: a.dataset.pick, base: $('base').value, wants: [...wants].join(',') });
+  });
+  let t: number | undefined;
+  document.getElementById('f')!.addEventListener('change', () => { clearTimeout(t); t = window.setTimeout(() => (window as any).posthog?.capture?.('cenote_finder_results', { base: $('base').value, wants: [...wants].join(','), kids: $('kids').value, car: $('car').value }), 1500); });
+  render();
+</script>

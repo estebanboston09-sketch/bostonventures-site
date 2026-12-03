@@ -1,6 +1,7 @@
 ---
 import { isoUploadDate } from '../../lib/videoDate';
 import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
 import TravelEssentials from '../../components/TravelEssentials.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import LiteYouTube from '../../components/LiteYouTube.astro';
@@ -23,6 +24,7 @@ const checkedText = info ? new Date(info.checked + '-15').toLocaleDateString('en
 const bring = [...new Set([...(info?.bring ?? []), ...(facts?.bring ?? [])])];
 const beforeBook = [...new Set(t.interests.flatMap((i) => BEFORE_YOU_BOOK[i] ?? []))].slice(0, 5);
 const money = (n: number) => '$' + n.toFixed(2).replace(/\.00$/, '');
+const tourCenotes = (await getCollection('cenotes')).filter((c) => c.data.relatedTours.includes(t.slug));
 const related = TOURS.filter((x) => x.slug !== t.slug && x.interests.some((i) => t.interests.includes(i))).slice(0, 3);
 const season = t.months ? `${MONTHS[t.months[0] - 1]} to ${MONTHS[t.months[t.months.length - 1] - 1]}` : 'All year';
 const faq = [
@@ -155,6 +157,10 @@ if (closing) faq.push({ q: 'What time does it close?', a: closing });
       <Disclosure />
     </aside>
   </div>
+  {tourCenotes.length > 0 && <section class="wrap mt-14"><h2 class="text-2xl font-bold text-navy">Cenotes on or near this trip</h2>
+    <p class="mt-1 text-ink/70">Prices visitors paid, hours and tips for each one.</p>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{tourCenotes.map((c) => <a href={`/cenotes/${c.id}`} class="card p-4 hover:shadow-md" data-track="tour_to_cenote"><p class="font-bold text-navy">💧 {c.data.name}</p><p class="mt-1 text-sm text-ink/70">{c.data.short}</p></a>)}</div>
+    <a href="/cenotes" class="mt-4 inline-block text-sm font-bold text-navy">All cenotes on the map →</a></section>}
   {related.length > 0 && <section class="wrap mt-14"><h2 class="text-2xl font-bold text-navy">You might also like</h2>
     <div class="mt-5 grid gap-5 sm:grid-cols-3">{related.map((r) => <a href={`/tours/${r.slug}`} class="card p-5 hover:shadow-md"><p class="font-bold text-navy">{r.name}</p><p class="mt-1 text-sm text-ink/70">{r.short}</p></a>)}</div></section>}
 </Base>

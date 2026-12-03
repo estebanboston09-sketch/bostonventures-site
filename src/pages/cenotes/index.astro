@@ -1,0 +1,184 @@
+---
+import Base from '../../layouts/Base.astro';
+import 'leaflet/dist/leaflet.css';
+import { allCenotes, CENOTE_RULES } from '../../lib/cenotes';
+import { CENOTE_AREAS, GOOD_FOR_LABEL, TYPE_LABEL, type CenoteArea } from '../../data/cenoteAreas';
+
+const cenotes = await allCenotes();
+const AREA_ORDER: CenoteArea[] = ['ruta-de-los-cenotes', 'riviera-maya', 'tulum', 'valladolid', 'chichen-itza'];
+const areaColor: Record<string, string> = { 'ruta-de-los-cenotes': '#22B07D', 'riviera-maya': '#14A3C7', tulum: '#0A6E94', valladolid: '#E8833A', 'chichen-itza': '#B5523B', cancun: '#7A5AF8' };
+const usedAreas = AREA_ORDER.filter((a) => cenotes.some((c) => c.data.area === a));
+const GOOD_KEYS = ['kids', 'snorkeling', 'jumping', 'photos', 'turtles', 'diving', 'quiet', 'adventure'] as const;
+const pts = cenotes.map((c) => ({
+  id: c.id, name: c.data.name, lat: c.data.location.lat, lng: c.data.location.lng, area: c.data.area, type: c.data.type,
+  color: areaColor[c.data.area], short: c.data.short, score: c.data.ratings[0]?.score ?? null,
+}));
+const faq = [
+  { q: 'What is the closest cenote to Cancún?', a: 'The closest real cenotes are on the Ruta de los Cenotes, a jungle road inland from Puerto Morelos, about 40 minutes from Cancún. Siete Bocas, Verde Lucero and Las Mojarras are all there. You need a car, taxi or tour because there is no public bus on that road.' },
+  { q: 'Which cenote is best for kids?', a: 'Open cenotes with shallow areas are easiest: Cenote Azul and Cenote Cristalino, side by side south of Playa del Carmen, both have parts where kids can stand. Hacienda Oxman near Valladolid also has a pool next to the cenote.' },
+  { q: 'Which cenote is best for snorkeling?', a: 'Gran Cenote near Tulum (turtles, a swim-through cave and very clear water) and Dos Ojos (cavern formations). Bring your own mask to save on rentals.' },
+  { q: 'What is the famous cenote with the platform and light beam?', a: 'That is Cenote Suytun, outside Valladolid. The light beam lands on the platform around midday on sunny days, and staff run a photo line.' },
+  { q: 'Can I wear sunscreen in a cenote?', a: 'Many cenotes ask you not to wear any sunscreen, lotion or bug spray in the water, even biodegradable ones, and to shower first. A rash guard is the easy fix.' },
+  { q: 'How much does a cenote cost?', a: 'It ranges a lot. Visitors reported about 150 MXN at Cenote Zací in Valladolid (Jul 2026), around 350 MXN at Verde Lucero (Mar 2026) and 500 MXN at Gran Cenote (Mar 2026). Each cenote page shows the latest price visitors reported, with the month.' },
+];
+---
+<Base title="Cenotes near Cancún, Playa del Carmen & Tulum: Map, Prices & Honest Reviews" description="Every popular cenote near Cancún on one map: Ik Kil, Suytun, Gran Cenote, Dos Ojos, Azul and more. Prices visitors paid, hours, who each one suits, and how to get there."
+  schema={[{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Cenotes near Cancún', itemListElement: cenotes.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(`/cenotes/${c.id}`, Astro.site).href, name: c.data.name })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]}>
+  <section class="bg-navy py-12 text-white"><div class="wrap">
+    <p class="eyebrow">Cenotes</p>
+    <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Cenotes near Cancún, honestly</h1>
+    <p class="mt-2 max-w-2xl text-white/75">{cenotes.length} cenotes on one map, with the price visitors actually paid, what they loved, what they complained about, and how to get there. New cenotes are added every week.</p>
+    <div class="relative mt-6 max-w-xl">
+      <label for="c-search" class="sr-only">Search cenotes</label>
+      <input id="c-search" type="search" autocomplete="off" placeholder="Search: Ik Kil, Tulum, turtles, jump…" class="field w-full rounded-full py-3 pl-11 pr-4 text-base text-ink" />
+      <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-lg" aria-hidden="true">🔎</span>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-3">
+      <a href="/tools/cenote-finder" class="btn-sun" data-track="cenotes_to_finder">Which cenote is right for me? →</a>
+      <a href="#c-map" class="btn-ghost !border-white/40 !text-white">See the map ↓</a>
+    </div>
+  </div></section>
+
+  <div class="wrap mt-6" id="c-filters">
+    <div class="flex flex-wrap gap-2" role="group" aria-label="Area">
+      <button type="button" class="chip-btn !py-1 !text-xs sm:!py-1.5 sm:!text-sm" data-area="" aria-pressed="true">All areas</button>
+      {usedAreas.map((a) => <button type="button" class="chip-btn !py-1 !text-xs sm:!py-1.5 sm:!text-sm" data-area={a} aria-pressed="false"><span class="h-2.5 w-2.5 rounded-full" style={`background:${areaColor[a]}`}></span>{a === 'riviera-maya' ? 'Playa → Tulum road' : CENOTE_AREAS[a].label.replace(' (Puerto Morelos)', '')}</button>)}
+    </div>
+    <div class="mt-2 flex flex-wrap gap-2" role="group" aria-label="Good for">
+      {GOOD_KEYS.map((g) => <button type="button" class="chip-btn !py-1 !text-xs" data-good={g} aria-pressed="false">{GOOD_FOR_LABEL[g]}</button>)}
+      <select id="c-type" class="field !w-auto !py-1 !text-xs" aria-label="Cenote type">
+        <option value="">Any type</option>
+        {Object.entries(TYPE_LABEL).map(([k, v]) => <option value={k}>{v.label}</option>)}
+      </select>
+    </div>
+  </div>
+
+  <div class="wrap mt-4">
+    <div id="c-map" class="h-[55vh] min-h-[360px] scroll-mt-20 overflow-hidden rounded-2xl shadow-sm ring-1 ring-navy/10"></div>
+    <p class="mt-2 text-xs text-ink/50">Tap a pin for details. Pins are approximate; use "Directions" for the exact spot. Map data © OpenStreetMap contributors.</p>
+  </div>
+
+  <p id="c-none" class="wrap mt-6 hidden rounded-xl bg-sand p-4 text-sm">No cenote matches. Try fewer filters, or <a href="/tools/cenote-finder" class="font-semibold underline">let the Cenote Finder pick for you</a>.</p>
+  <div class="wrap mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="c-grid">
+    {cenotes.map((c) => { const d = c.data; const r = d.ratings[0]; return (
+      <a href={`/cenotes/${c.id}`} class="card lift group flex flex-col overflow-hidden" data-card data-id={c.id} data-area={d.area} data-type={d.type} data-good={d.goodFor.join(' ')}
+        data-search={[d.name, ...d.aliases, CENOTE_AREAS[d.area].label, TYPE_LABEL[d.type].label, ...d.goodFor.map((g) => GOOD_FOR_LABEL[g])].join(' ')}>
+        <div class="relative aspect-video overflow-hidden" style={`background:linear-gradient(135deg, ${areaColor[d.area]}, #0A2A3A)`}>
+          {d.photo ? <img src={d.photo.src} alt={d.photo.alt} loading="lazy" onerror="this.remove()" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" /> : <span class="absolute inset-0 grid place-items-center text-5xl" aria-hidden="true">💧</span>}
+          <span class="absolute left-2 top-2 rounded-full bg-white/90 px-2 py-0.5 text-xs font-bold text-navy">{TYPE_LABEL[d.type].label}</span>
+          {r && <span class="absolute right-2 top-2 rounded-full bg-navy px-2 py-0.5 text-xs font-bold text-sun">★ {r.score}</span>}
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <p class="text-xs font-semibold uppercase tracking-wide" style={`color:${areaColor[d.area]}`}>{CENOTE_AREAS[d.area].label}</p>
+          <h2 class="mt-1 text-lg font-bold text-navy group-hover:underline">{d.name}</h2>
+          <p class="mt-1 flex-1 text-sm text-ink/70">{d.short}</p>
+          <div class="mt-3 flex flex-wrap gap-1.5">{d.goodFor.slice(0, 3).map((g) => <span class="chip !text-xs">{GOOD_FOR_LABEL[g]}</span>)}</div>
+          {d.fee && <p class="mt-3 text-xs text-ink/60">💵 {d.fee.text.split(';')[0].split('(')[0]}</p>}
+        </div>
+      </a>
+    ); })}
+  </div>
+
+  <section class="wrap mt-16 grid gap-8 lg:grid-cols-2">
+    <div>
+      <h2 class="text-2xl font-bold text-navy">Open, semi-open or cave?</h2>
+      <ul class="mt-4 space-y-3">{Object.values(TYPE_LABEL).map((t) => <li class="rounded-xl bg-sand p-4"><b class="text-navy">{t.label}:</b> {t.text}</li>)}</ul>
+    </div>
+    <div>
+      <h2 class="text-2xl font-bold text-navy">Rules almost every cenote has</h2>
+      <ul class="mt-4 space-y-2">{CENOTE_RULES.map((r) => <li class="flex gap-2"><span class="text-[#00aa6c]" aria-hidden="true">✓</span><span>{r}</span></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="wrap mt-16">
+    <h2 class="text-2xl font-bold text-navy">Cenote areas, and how far they are</h2>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {usedAreas.map((a) => (
+        <div class="card p-5">
+          <p class="text-2xl" aria-hidden="true">{CENOTE_AREAS[a].emoji}</p>
+          <h3 class="mt-1 font-bold text-navy">{CENOTE_AREAS[a].label}</h3>
+          <p class="text-sm font-semibold text-ink/60">{CENOTE_AREAS[a].fromCancun}</p>
+          <p class="mt-2 text-sm text-ink/75">{CENOTE_AREAS[a].blurb}</p>
+          <p class="mt-3 text-sm">{cenotes.filter((c) => c.data.area === a).map((c, i) => <>{i > 0 && ' · '}<a href={`/cenotes/${c.id}`} class="font-semibold text-navy underline">{c.data.name.replace(/^Cenotes? /, '')}</a></>)}</p>
+          {CENOTE_AREAS[a].tourSlug && <a href={`/tours/${CENOTE_AREAS[a].tourSlug}`} class="mt-3 inline-block text-sm font-bold text-navy">Tour that goes here →</a>}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap mt-16 max-w-3xl">
+    <h2 class="text-2xl font-bold text-navy">Cenote questions</h2>
+    <div class="mt-4 divide-y divide-navy/10">{faq.map((f) => <details class="py-3"><summary class="cursor-pointer font-semibold text-navy">{f.q}</summary><p class="mt-2 text-ink/80">{f.a}</p></details>)}</div>
+    <p class="mt-6 text-xs text-ink/50">Ratings, prices and hours come from public listings and traveler reviews (mostly Tripadvisor), read Dec 2026, summarized in my own words. Prices change often; each page shows the month a visitor reported it.</p>
+  </section>
+
+  <script id="c-pts" type="application/json" set:html={JSON.stringify(pts)} />
+</Base>
+<style is:global>
+  .cn-pin { width: 18px; height: 18px; border-radius: 9999px; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
+  #c-filters [aria-pressed="true"] { }
+  .leaflet-popup-content { margin: 12px 14px; font-family: var(--font-sans); }
+</style>
+<script>
+  import L from 'leaflet';
+  import { fuzzyMatch, norm } from '../../lib/fuzzy';
+  type P = { id: string; name: string; lat: number; lng: number; area: string; type: string; color: string; short: string; score: number | null };
+  const pts: P[] = JSON.parse(document.getElementById('c-pts')!.textContent!);
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  const url = (id: string) => ['', 'cenotes', id].join('/');
+  const map = L.map('c-map', { scrollWheelZoom: false }).setView([20.6, -87.6], 8);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19 }).addTo(map);
+  const markers = new Map<string, L.Marker>();
+  pts.forEach((p) => {
+    const icon = L.divIcon({ className: '', html: `<div class="cn-pin" style="background:${p.color}"></div>`, iconSize: [18, 18], iconAnchor: [9, 9] });
+    const dir = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ' cenote Mexico')}`;
+    markers.set(p.id, L.marker([p.lat, p.lng], { icon, title: p.name }).bindPopup(
+      `<p style="font-weight:700;color:#0A6E94;font-size:15px;margin:0">${esc(p.name)}${p.score ? ` <span style="background:#0A6E94;color:#FFD54A;border-radius:99px;padding:1px 7px;font-size:12px">★ ${p.score}</span>` : ''}</p>
+       <p style="margin:4px 0 8px;font-size:12px;color:#456">${esc(p.short)}</p>
+       <a href="${url(p.id)}" style="font-weight:700;color:#0A6E94">Open page →</a> &nbsp; <a href="${dir}" target="_blank" rel="noopener" style="color:#456">Directions</a>`).addTo(map));
+  });
+  map.fitBounds(L.latLngBounds(pts.map((p) => [p.lat, p.lng] as [number, number])), { padding: [30, 30] });
+  map.on('click', () => map.scrollWheelZoom.enable());
+
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
+  const input = document.getElementById('c-search') as HTMLInputElement;
+  const typeSel = document.getElementById('c-type') as HTMLSelectElement;
+  const none = document.getElementById('c-none')!;
+  let area = ''; const goods = new Set<string>(); let timer: number | undefined;
+  const run = () => {
+    const q = input.value.trim(), nq = norm(q);
+    const textOk = (c: HTMLElement) => !q || nq.split(' ').every((w) => norm(c.dataset.search ?? '').includes(w));
+    const anyExact = !q || cards.some(textOk);
+    let shown = 0; const vis: string[] = [];
+    cards.forEach((c) => {
+      const ok = (anyExact ? textOk(c) : fuzzyMatch(q, c.dataset.search ?? ''))
+        && (!area || c.dataset.area === area) && (!typeSel.value || c.dataset.type === typeSel.value)
+        && [...goods].every((g) => (c.dataset.good ?? '').split(' ').includes(g));
+      c.hidden = !ok; if (ok) { shown++; vis.push(c.dataset.id!); }
+    });
+    markers.forEach((m, id) => (vis.includes(id) ? m.addTo(map) : m.remove()));
+    const sel = pts.filter((p) => vis.includes(p.id));
+    if (sel.length) map.fitBounds(L.latLngBounds(sel.map((p) => [p.lat, p.lng] as [number, number])), { padding: [30, 30], maxZoom: 13 });
+    none.classList.toggle('hidden', shown > 0);
+    clearTimeout(timer);
+    if (q.length > 2) timer = window.setTimeout(() => (window as any).posthog?.capture?.('cenote_search', { q, results: shown }), 1200);
+  };
+  document.getElementById('c-filters')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return;
+    if (b.dataset.area !== undefined) {
+      area = b.dataset.area;
+      document.querySelectorAll('[data-area]').forEach((x) => x.tagName === 'BUTTON' && x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.area === area)));
+    } else if (b.dataset.good) {
+      const g = b.dataset.good; goods.has(g) ? goods.delete(g) : goods.add(g);
+      b.setAttribute('aria-pressed', String(goods.has(g)));
+    }
+    run();
+    (window as any).posthog?.capture?.('cenote_filter', { area, good: [...goods].join(','), type: typeSel.value });
+  });
+  typeSel.addEventListener('change', run);
+  input.addEventListener('input', run);
+  // /cenotes?area=tulum preselects an area
+  const qa = new URLSearchParams(location.search).get('area');
+  if (qa) (document.querySelector(`button[data-area="${qa}"]`) as HTMLElement | null)?.click();
+</script>

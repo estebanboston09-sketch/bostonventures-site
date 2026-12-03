@@ -37,6 +37,20 @@ export const GET: APIRoute = async () => {
       ].filter(Boolean).join(' '),
     });
   }
+  for (const c of await getCollection('cenotes')) {
+    const d = c.data; const r = d.ratings[0];
+    chunks.push({
+      title: d.name, url: `/cenotes/${c.id}`,
+      text: [
+        `${d.name} (${d.aliases.join(', ')}) — ${d.type} cenote, area: ${d.area}. ${d.short} ${d.about}`,
+        r ? `Rated ${r.score}/5 on ${r.site} (${r.count} reviews, checked ${r.checked}).` : '',
+        d.fee ? `Price: ${d.fee.text} (${d.fee.source}).` : 'Price: not confirmed.', d.hours ? `Hours: ${d.hours.text} (${d.hours.source}).` : '',
+        `Good for: ${d.goodFor.join(', ')}. Facilities: ${d.facilities.join(', ')}.`, d.noFacilities.length ? `Missing: ${list(d.noFacilities)}.` : '',
+        `Visitors love: ${list(d.love)}. Complaints: ${list(d.complaints)}. Tips: ${list(d.tips)}.`,
+        `Getting there: ${d.gettingThere.map((g) => `from ${g.from}: ${g.how}`).join(' ')}`, d.bestTime ? `Best time: ${d.bestTime}.` : '',
+      ].filter(Boolean).join(' '),
+    });
+  }
   for (const g of await getCollection('guides')) {
     const d: any = g.data;
     chunks.push({ title: d.title, url: `/guides/${g.id}`, text: `${d.title}. ${d.description} ${clean(g.body ?? '').slice(0, 3500)} ${d.faqs.map((f: any) => `Q: ${f.q} A: ${f.a}`).join(' ')}` });
