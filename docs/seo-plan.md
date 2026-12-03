@@ -361,6 +361,7 @@ The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. A YouTube
 3. If the page has no YouTube embed any more, or the camera no longer shows a beach, remove that cam. Never guess an ID.
 4. Optional: if webcamsdemexico.com lists a new Quintana Roo beach camera, add it the same way (real beach view only, approximate `at` pin from the hotel's location).
 5. Build, then commit and push to `main` with the hotel batch. Mention any changed or removed cams in the nightly message.
+6. **Then run the "Nightly cenote batch" section above** (up to 10 new cenotes, published straight to `main` like the hotel batch). List the cenotes added in the nightly message.
 
 ## Visitor searches that found nothing
 
