@@ -354,13 +354,13 @@ Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran
 
 ## Nightly beach cam check
 
-The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. A YouTube live video ID changes whenever its stream restarts, so check them every night:
+The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. Webcams de México restarts its streams often, and every restart gets a **new YouTube video ID**. The old ID still exists on YouTube (as an ended stream), so a YouTube/oEmbed check alone is NOT enough: the player on our site then shows "video unavailable". Check every cam, every night:
 
-1. For each cam, WebFetch `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=<yt>` (one at a time; YouTube rate-limits parallel fetches, so wait and retry once). A title back means the video still exists.
-2. If it fails (404 or "not found"), WebFetch the cam's `page` on webcamsdemexico.com and read the YouTube embed ID it now uses. Confirm the new ID with the oEmbed check (the title must match the same place), then replace `yt`.
+1. For each cam, WebFetch its `page` on webcamsdemexico.com and read the YouTube embed ID it uses right now (`youtube.com/embed/<ID>`).
+2. If that ID is different from our `yt`, confirm it with `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=<ID>` (one at a time; YouTube rate-limits parallel fetches). The title must name the same place. Then replace `yt` and update the date in the comment at the top of the file.
 3. If the page has no YouTube embed any more, or the camera no longer shows a beach, remove that cam. Never guess an ID.
 4. Optional: if webcamsdemexico.com lists a new Quintana Roo beach camera, add it the same way (real beach view only, approximate `at` pin from the hotel's location).
-5. Build, then commit and push to `main` with the hotel batch. Mention any changed or removed cams in the nightly message.
+5. Build, then commit and push to `main` with the hotel batch. In the nightly message, list which cams got a new ID and which were removed (or "all 10 cams OK").
 6. **Then run the "Nightly cenote batch" section above** (up to 10 new cenotes, published straight to `main` like the hotel batch). List the cenotes added in the nightly message.
 
 ## Visitor searches that found nothing
