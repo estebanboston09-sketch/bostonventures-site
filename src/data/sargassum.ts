@@ -12,11 +12,11 @@ export const LEVELS: Record<Level, { label: string; es: string; color: string; a
 };
 
 export const REPORT = {
-  date: '2026-11-26',
+  date: '2026-12-03',
   source: 'Semáforo del Sargazo, SEMA Quintana Roo (Red de Monitoreo del Sargazo)',
   officialUrl: 'https://www.facebook.com/search/top?q=Red%20de%20Monitoreo%20del%20Sargazo%20de%20Quintana%20Roo',
-  north: { total: 100, excessive: 0, abundant: 0, moderate: 2, low: 95, none: 3 },
-  south: { total: 40, excessive: 3, abundant: 3, moderate: 4, low: 28, none: 2 },
+  north: { total: 100, excessive: 0, abundant: 0, moderate: 1, low: 96, none: 3 },
+  south: { total: 40, excessive: 2, abundant: 1, moderate: 1, low: 34, none: 2 },
 };
 
 export type Beach = { name: string; area: string; level: Level; at?: [number, number] };
@@ -54,12 +54,12 @@ export const BEACHES: Beach[] = [
   { area: 'Playa del Carmen', name: 'Playacar Fase 1', level: 'low', at: [20.616, -87.076] },
   { area: 'Playa del Carmen', name: 'Playacar Fase 2', level: 'low', at: [20.602, -87.086] },
   // Cozumel
-  { area: 'Cozumel', name: 'Punta Molas', level: 'moderate', at: [20.591, -86.734] },
-  { area: 'Cozumel', name: 'Playa Xhanan', level: 'abundant' },
-  { area: 'Cozumel', name: 'Playa El Castillo', level: 'moderate', at: [20.517, -86.788] },
-  { area: 'Cozumel', name: 'Playa Mezcalitos', level: 'moderate', at: [20.476, -86.813] },
-  { area: 'Cozumel', name: 'Playa Chumul', level: 'moderate' },
-  { area: 'Cozumel', name: 'Isla de la Pasión', level: 'moderate', at: [20.537, -86.933] },
+  { area: 'Cozumel', name: 'Punta Molas', level: 'low', at: [20.591, -86.734] },
+  { area: 'Cozumel', name: 'Playa Xhanan', level: 'low' },
+  { area: 'Cozumel', name: 'Playa El Castillo', level: 'low', at: [20.517, -86.788] },
+  { area: 'Cozumel', name: 'Playa Mezcalitos', level: 'low', at: [20.476, -86.813] },
+  { area: 'Cozumel', name: 'Playa Chumul', level: 'low' },
+  { area: 'Cozumel', name: 'Isla de la Pasión', level: 'low', at: [20.537, -86.933] },
   { area: 'Cozumel', name: 'Playa Las Uvas', level: 'low', at: [20.4745, -86.979] },
   { area: 'Cozumel', name: 'Chankanaab', level: 'low', at: [20.441, -86.997] },
   { area: 'Cozumel', name: 'San Francisco', level: 'low', at: [20.37, -87.023] },
