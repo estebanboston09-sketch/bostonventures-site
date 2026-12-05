@@ -1,0 +1,28 @@
+---
+name: "Hyatt Place Cancún Airport"
+aliases: ["Hyatt Place Cancun Airport", "Hyatt Place Cancún"]
+brand: "Hyatt Place (Hyatt)"
+area: "other"
+address: "Blvd. Luis Donaldo Colosio, MZ 07, Lt 7-01, 77567 Cancún, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+rooms: 156
+priceLevel: 2
+airportMinutes: 8
+bestFor: ["budget"]
+highlights: ["New airport hotel (2025) with a free 24-hour airport shuttle on request", "Outdoor pool, 24-hour gym and a lobby bar with food", "Pet-friendly (up to 2 pets)", "Free Wi-Fi and free parking"]
+goodToKnow: ["Not a beach hotel: the Hotel Zone is about 20 minutes away by car", "Book the shuttle at least 24 hours ahead; reviewers report waits of up to an hour", "Breakfast is extra unless your rate or Hyatt status includes it", "Groups of more than five need their own transport"]
+location: {"lat": 21.0545, "lng": -86.8475}
+about: "A modern Hyatt Place that opened in 2025 on Colosio Boulevard, the road between Cancún airport and the city. It is built for a night before or after a flight: a free airport shuttle, a pool, a 24-hour gym and simple food at the lobby bar. Rooms have a sitting area and suit families passing through."
+amenities: ["Free airport shuttle (24 h, book ahead)", "15 m outdoor pool", "24-hour gym", "The Placery lobby bar", "Grab-and-go market", "Free Wi-Fi", "Pet-friendly"]
+dining: [{"name": "The Placery", "type": "Lobby bar: burgers, salads, sandwiches, drinks"}, {"name": "Breakfast Bar", "type": "Breakfast buffet", "note": "Extra cost unless included in your rate"}, {"name": "The Market", "type": "Grab-and-go snacks"}]
+practical: [{"label": "Check-in / out", "value": "3 pm / 12 pm (Expedia)"}, {"label": "Airport shuttle", "value": "Free, 24 hours, reserve ahead (Expedia says 24 hours before arrival)"}, {"label": "Breakfast", "value": "About USD 22 adults, USD 11 children; kids 5 and under free (Expedia)"}, {"label": "Minimum check-in age", "value": "18"}, {"label": "Pets", "value": "Up to 2 pets, 34 kg combined; USD 50 per stay (plus USD 100 cleaning for 7+ nights)"}, {"label": "Parking", "value": "Free self parking (Expedia)"}, {"label": "Wi-Fi", "value": "Free"}]
+travelers: {"summary": "Travelers find it a clean, modern and good-value stop near the airport, with friendly staff, comfortable beds and a decent breakfast. The main gripes are shuttle waits and booking hassles, extra charges for breakfast or higher floors, a musty smell in some halls, and a gas station next to the pool area.", "praise": ["Clean, modern rooms with a sitting area", "Friendly staff, including helpful shuttle drivers", "Good value for an airport hotel", "Comfortable beds", "Pool and on-site food"], "complaints": ["Shuttle waits and confusing booking", "Extra fees for breakfast, early check-in or high floors", "Musty smell in some hallways", "Gas station and diesel smell near the pool"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d33440342-Reviews-Hyatt_Place_Cancun_Airport-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cancun-Hotels-Hyatt-Place-Cancun-Airport.h119188667.Hotel-Information"}]}
+extras: {"rooms": ["156 rooms and suites, most with a sitting area", "King, two-queen and king-plus-two-queen rooms; mangrove-view suites", "Accessible rooms with roll-in showers"], "kids": ["Children 5 and under eat breakfast free (Expedia)"], "extraCosts": ["Breakfast unless included in your rate", "High-floor rooms and early check-in", "Pet fee"], "accessibility": ["Elevator and stair-free entrance", "Rooms with roll-in showers", "Accessible airport shuttle (Expedia)"], "warnings": ["Limited shuttle capacity: book ahead and allow extra time", "Elevator needs your room key"], "pools": ["One 15 m outdoor pool with a deck"], "activities": ["24-hour fitness center"], "wifi": "Free; Expedia lists 25+ Mbps in rooms.", "walkable": ["Small plaza next door with taco places, a currency exchange and a convenience store", "Gas station with Subway and Burger King", "The airport itself is not walkable"], "bestRooms": ["Rooms with a sitting area", "Mangrove-view suites"], "avoidRooms": ["Paying extra for a high floor: one reviewer only saw rooftops"], "built": "Opened 2025"}
+ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 155, "rank": "#101 of 251 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d33440342-Reviews-Hyatt_Place_Cancun_Airport-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 9.2, "outOf": 10, "count": 1854, "url": "https://www.expedia.com/Cancun-Hotels-Hyatt-Place-Cancun-Airport.h119188667.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+officialUrl: "https://www.hyatt.com/hyatt-place/en-US/cunza-hyatt-place-cancun-airport"
+sources: [{"url": "https://www.hyatt.com/hyatt-place/en-US/cunza-hyatt-place-cancun-airport", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d33440342-Reviews-Hyatt_Place_Cancun_Airport-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hyatt-Place-Cancun-Airport.h119188667.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2025/11/26/1209/CUNZA-P0023-Exterior-Pool-View.jpg/CUNZA-P0023-Exterior-Pool-View.16x9.jpg?imwidth=2560", "alt": "Hyatt Place Cancún Airport: official photo", "credit": "Photo: Hyatt Place Cancún Airport", "creditUrl": "https://www.hyatt.com/hyatt-place/en-US/cunza-hyatt-place-cancun-airport"}]
+---
