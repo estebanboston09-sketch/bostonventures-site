@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-cancun-villas"
 sources: [{"url": "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-cancun-villas", "checked": "2026-12"}, {"url": "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-cancun-villas/amenities", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d540461-Reviews-Fiesta_Americana_Cancun_Villas-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Property.h16746.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/fiesta-americana-cancun-villas/main.webp", "alt": "Fiesta Americana Cancún Villas: view of the resort", "credit": "Photo: Fiesta Americana Cancún Villas"}]
 ---

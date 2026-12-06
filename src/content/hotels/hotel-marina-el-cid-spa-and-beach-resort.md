@@ -21,5 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.elcid.com/riviera-maya/hotel-marina-el-cid-spa-and-beach-resort/"
 sources: [{"url": "https://www.elcid.com/riviera-maya/hotel-marina-el-cid-spa-and-beach-resort/", "checked": "2026-12"}, {"url": "https://www.elcid.com/riviera-maya/hotel-marina-el-cid-spa-and-beach-resort/resort/", "checked": "2026-12"}, {"url": "https://www.elcid.com/riviera-maya/hotel-marina-el-cid-spa-and-beach-resort/directions/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d579133", "checked": "2026-12"}, {"url": "https://www.hotels.com/ho233543/hotel-marina-el-cid-spa-beach-resort-all-inclusive-puerto-morelos-mexico/", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/hotel-marina-el-cid-spa-and-beach-resort/main.webp", "alt": "Hotel Marina El Cid Spa & Beach Resort: view of the resort", "credit": "Photo: Hotel Marina El Cid Spa & Beach Resort"}]
 ---

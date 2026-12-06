@@ -24,4 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.iberostar.com/en/hotels/riviera-maya/iberostar-selection-paraiso-lindo/"
 sources: [{"url": "https://www.iberostar.com/en/hotels/riviera-maya/iberostar-selection-paraiso-lindo/", "checked": "2026-12"}, {"url": "https://www.iberostar.com/en/paraiso-complex/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g663501-d284824-Reviews-Iberostar_Selection_Paraiso_Lindo-Playa_Paraiso_Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Iberostar-Selection-Paraiso-Lindo-All-Inclusive.h2802482.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/iberostar-selection-paraiso-lindo/main.webp", "alt": "Iberostar Selection Paraíso Lindo: view of the resort", "credit": "Photo: Iberostar Selection Paraíso Lindo"}]
 ---

@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://barcelo.com/en-ca/occidental-at-xcaret-destination"
 sources: [{"url": "https://barcelo.com/en-ca/occidental-at-xcaret-destination", "checked": "2026-12"}, {"url": "https://www.barcelo.com/en-ca/occidental-at-xcaret-destination/cuisine", "checked": "2026-12"}, {"url": "https://barcelo.com/en-us/occidental-at-xcaret-destination/entertainment", "checked": "2026-12"}, {"url": "https://www.cvent.com/venues/playa-del-carmen/resort/occidental-at-xcaret-destination/venue-8f8487e1-6f3e-4a92-bbd7-6949767ce3a3", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d260444", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Occidental-At-Xcaret-Destination-All-Inclusive.h882765.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/occidental-at-xcaret-destination/main.webp", "alt": "Occidental at Xcaret Destination: view of the resort", "credit": "Photo: Occidental at Xcaret Destination"}]
 ---

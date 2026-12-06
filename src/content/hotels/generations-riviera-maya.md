@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-generations-riviera-in-riviera-maya/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-generations-riviera-in-riviera-maya/", "checked": "2026-12"}, {"url": "https://lomashospitality.com/en/our-resorts", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d5527618", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Generations-Riviera-Maya.h6585596.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/generations-riviera-maya/main.webp", "alt": "Generations Riviera Maya: view of the resort", "credit": "Photo: Generations Riviera Maya"}]
 ---

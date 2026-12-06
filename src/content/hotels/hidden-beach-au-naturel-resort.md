@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-hidden-beach-in-puerto-aventuras/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-hidden-beach-in-puerto-aventuras/", "checked": "2026-12"}, {"url": "https://www.lomashospitality.com/en/hotel-hidden-beach-in-puerto-aventuras/restaurants/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d288383", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hidden-beach-au-naturel-resort/main.webp", "alt": "Hidden Beach Au Naturel Resort: view of the resort", "credit": "Photo: Hidden Beach Au Naturel Resort"}]
 ---

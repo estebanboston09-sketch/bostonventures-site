@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-dorado-royale-in-riviera-maya/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-dorado-royale-in-riviera-maya/", "checked": "2026-12"}, {"url": "https://lomashospitality.com/en/our-resorts", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d574249", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-El-Dorado-Royale.h916205.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.breakingtravelnews.com/news/article/lomas-hospitality-invites-guests-to-live-the-world-cup-at-el-dorado-resorts/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/el-dorado-royale/main.webp", "alt": "El Dorado Royale: view of the resort", "credit": "Photo: El Dorado Royale"}]
 ---

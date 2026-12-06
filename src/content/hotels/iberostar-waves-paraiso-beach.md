@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.iberostar.com/en/hotels/riviera-maya/iberostar-waves-paraiso-beach/"
 sources: [{"url": "https://www.iberostar.com/en/hotels/riviera-maya/iberostar-waves-paraiso-beach/", "checked": "2026-12"}, {"url": "https://www.iberostar.com/en/paraiso-complex/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g663501-d259116-Reviews-Iberostar_Waves_Paraiso_Beach-Playa_Paraiso_Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/iberostar-waves-paraiso-beach/main.webp", "alt": "Iberostar Waves Paraíso Beach: view of the resort", "credit": "Photo: Iberostar Waves Paraíso Beach"}]
 ---

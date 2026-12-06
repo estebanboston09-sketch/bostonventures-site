@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.barcelo.com/en-us/barcelo-maya-colonial/"
 sources: [{"url": "https://www.barcelo.com/en-us/barcelo-maya-colonial/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g659488-d586539-Reviews-Barcelo_Maya_Colonial_All_Inclusive-Riviera_Maya_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Xpu-Ha-Hotels-Barcelo-Maya-Colonial-All-Inclusive.h1348113.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/barcelo-maya-colonial/main.webp", "alt": "Barceló Maya Colonial: view of the resort", "credit": "Photo: Barceló Maya Colonial"}]
 ---

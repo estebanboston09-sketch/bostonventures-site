@@ -24,4 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.barcelo.com/en-us/barcelo-maya-beach/"
 sources: [{"url": "https://www.barcelo.com/en-us/barcelo-maya-beach/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g153510-d254937-Reviews-Barcelo_Maya_Beach-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Xpu-Ha-Hotels-Barcelo-Maya-Beach-All-Inclusive.h804595.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/barcelo-maya-beach/main.webp", "alt": "Barceló Maya Beach: view of the resort", "credit": "Photo: Barceló Maya Beach"}]
 ---

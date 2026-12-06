@@ -20,4 +20,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.hotelsecreto.com"
 sources: [{"url": "https://www.hotelsecreto.com/", "checked": "2026-12"}, {"url": "https://hotels.cloudbeds.com/reservation/GhTkCU", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d282108-Reviews-Hotel_Secreto-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hoteles-Hotel-Secreto.h27046998.Informacion-Hotel", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-secreto-isla-mujeres/main.webp", "alt": "Hotel Secreto: view of the resort", "credit": "Photo: Hotel Secreto"}]
 ---

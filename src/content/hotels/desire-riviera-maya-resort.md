@@ -20,5 +20,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.desireresorts.com/en/hotels/mexico/cancun/desire-riviera-maya-resort"
 sources: [{"url": "https://www.desireresorts.com/en/hotels/mexico/cancun/desire-riviera-maya-resort/map", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d282105", "checked": "2026-12"}, {"url": "https://www.hotels.com/ho214313/desire-riviera-maya-resort-all-inclusive-couples-only-puerto-morelos-mexico/", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/desire-riviera-maya-resort/main.webp", "alt": "Desire Riviera Maya Resort: view of the resort", "credit": "Photo: Desire Riviera Maya Resort"}]
 ---

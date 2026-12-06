@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-dorado-maroma-in-playa-del-carmen"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-dorado-maroma-in-playa-del-carmen", "checked": "2026-12"}, {"url": "https://lomashospitality.com/en/our-resorts", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d1010527", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-El-Dorado-Maroma.h1854474.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/el-dorado-maroma/main.webp", "alt": "El Dorado Maroma: view of the resort", "credit": "Photo: El Dorado Maroma"}]
 ---

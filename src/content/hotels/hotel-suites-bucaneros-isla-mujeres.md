@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://bucaneros.com/en"
 sources: [{"url": "https://bucaneros.com/en", "checked": "2026-12"}, {"url": "https://bucaneros.com/en/our-services?currency=USD", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d456336-Reviews-Hotel_Suites_Bucaneros-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Restaurant-Bucaneros.h5429894.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-suites-bucaneros-isla-mujeres/main.webp", "alt": "Hotel & Suites Bucaneros: view of the resort", "credit": "Photo: Hotel & Suites Bucaneros"}]
 ---

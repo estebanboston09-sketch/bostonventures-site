@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.wyndhamhotels.com/esplendor/isla-mujeres-mexico/esplendor-isla-mujeres-all-inclusive/overview"
 sources: [{"url": "https://www.wyndhamhotels.com/esplendor/isla-mujeres-mexico/esplendor-isla-mujeres-all-inclusive/overview", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d19127466-Reviews-Esplendor_by_Wyndham_Isla_Mujeres_All_Inclusive_Hotel_Boutique-Isla_Mujeres_Yucatan_P.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/h39214791.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/esplendor-by-wyndham-isla-mujeres/main.webp", "alt": "Esplendor by Wyndham Isla Mujeres All Inclusive: view of the resort", "credit": "Photo: Esplendor by Wyndham Isla Mujeres All Inclusive"}]
 ---

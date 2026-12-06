@@ -24,4 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.barcelo.com/en-us/barcelo-maya-caribe/"
 sources: [{"url": "https://www.barcelo.com/en-us/barcelo-maya-caribe/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g12900715-d263373-Reviews-Barcelo_Maya_Caribe-Solidaridad_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Xpu-Ha-Hotels-Barcelo-Maya-Caribe-All-Inclusive.h1771738.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/barcelo-maya-caribe/main.webp", "alt": "Barceló Maya Caribe: view of the resort", "credit": "Photo: Barceló Maya Caribe"}]
 ---

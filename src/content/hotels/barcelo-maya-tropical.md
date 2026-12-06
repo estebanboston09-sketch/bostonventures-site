@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.barcelo.com/en-us/barcelo-maya-tropical/"
 sources: [{"url": "https://www.barcelo.com/en-us/barcelo-maya-tropical/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g153510-d586540-Reviews-Barcelo_Maya_Tropical-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Xpu-Ha-Hotels-Barcelo-Maya-Tropical-All-Inclusive.h1348114.Hotel-Reviews", "checked": "2026-12"}]
+photos: [{"src": "/hotels/barcelo-maya-tropical/main.webp", "alt": "Barceló Maya Tropical: view of the resort", "credit": "Photo: Barceló Maya Tropical"}]
 ---
