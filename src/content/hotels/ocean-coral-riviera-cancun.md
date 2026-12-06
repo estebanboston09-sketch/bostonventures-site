@@ -21,5 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://h10hotels.com/en/riviera-maya-hotels/ocean-coral-turquesa"
 sources: [{"url": "https://h10hotels.com/en/riviera-maya-hotels/ocean-coral-turquesa", "checked": "2026-12"}, {"url": "https://www.travelmarketreport.com/destinations/articles/ocean-signature-resorts-launches-transformation-projects-ahead-of-winter-season", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d1128762-Reviews-Ocean_Coral_Turquesa_El_Beso_Riviera_Maya-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Puerto-Morelos-Hotels-Ocean-Coral-Turquesa-All-Inclusive.h1823032.Hotel-Reviews", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/ocean-coral-riviera-cancun/main.webp", "alt": "Ocean Coral Riviera Cancún: view of the resort", "credit": "Photo: Ocean Coral Riviera Cancún"}]
 ---
