@@ -1,0 +1,27 @@
+---
+name: "Palmaïa – The House of AïA"
+aliases: ["Palmaia The House of AiA", "Palmaïa", "Palmaia", "The House of AïA", "Palmaïa All Inclusive Wellness Resort"]
+brand: "Palmaïa"
+area: "playa-del-carmen"
+address: "Paseo Xaman-Há, Playacar, 77710 Playa del Carmen, Quintana Roo"
+allInclusive: true
+adultsOnly: false
+rooms: 234
+priceLevel: 4
+bestFor: ["luxury", "couples", "quiet", "foodies"]
+highlights: ["All-inclusive wellness resort between jungle and sea at the south end of Playacar", "Plant-forward menus with options for vegans, gluten-free and meat or fish eaters", "More than 50 holistic activities included: yoga, breathwork, sound sessions", "Atlantis Spa set in the jungle"]
+goodToKnow: ["One of the priciest stays in Playa del Carmen; spa and private sessions cost extra", "Not adults-only: there is a kids club and family rooms", "Alcohol is served, but the focus is on mocktails and health drinks", "Seaweed can arrive in season; the hotel rakes the beach daily, reviewers say"]
+location: {"lat": 20.5925, "lng": -87.1095}
+about: "A wellness-focused all-inclusive in Playacar, just south of downtown Playa del Carmen, set between the beach and a strip of jungle with cenotes and monkeys. Meals are largely plant-based and the rate covers dozens of daily classes, from yoga to sound baths, plus guides who help plan your stay. It suits travelers who want a calm, healthy retreat rather than a party resort."
+amenities: ["Beach club and beach enclave", "50+ holistic activities included", "Atlantis Spa in the jungle", "Jungle gym and fitness center", "Bike sharing and health trail", "Kids club", "Free fiber-optic Wi-Fi"]
+dining: [{"name": "À la carte restaurants", "type": "Changing plant-forward menus for breakfast, lunch and dinner"}, {"name": "Health Café and Juice Bar", "type": "Juices, coffee and light bites"}, {"name": "Eolo Beach Club and Premium Bar", "type": "Beach club and bar"}, {"name": "Atlas Club Lounge", "type": "Lounge"}, {"name": "24-hour room service", "type": "Included"}]
+practical: [{"label": "Included", "value": "À la carte meals, 24-hour room service, drinks and mocktails, 50+ activities, valet parking"}, {"label": "Extra cost", "value": "Spa treatments and private one-to-one sessions"}, {"label": "Wi-Fi", "value": "Free fiber-optic Wi-Fi"}, {"label": "Parking", "value": "Valet included"}, {"label": "Kids", "value": "Kids club and indoor play area"}]
+travelers: {"summary": "Reviewers are close to unanimous: excellent plant-based food that still suits meat and fish eaters, a packed program of wellness classes, attentive guides and staff, a quiet jungle-and-beach setting and roomy ocean-view rooms. The main drawback is the high price; seaweed shows up occasionally but is cleared daily.", "praise": ["Excellent plant-forward food for all diets", "Daily yoga, breathwork and sound sessions", "Attentive staff and Nomadic Guides", "Quiet setting with beach, cenotes and monkeys", "Spacious rooms with big balconies"], "complaints": ["Very expensive", "Some seaweed in season", "Spa and private sessions cost extra"], "basedOn": "TripAdvisor reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d16859032-Reviews-Palmaia_The_House_of_AiA_All_Inclusive_Wellness_Resort-Playa_del_Carmen_Yucatan_Penin.html"}]}
+extras: {"rooms": ["Suites with large balconies; ocean-view and oceanfront suites are the most praised"], "kids": ["Kids club and indoor children's play area", "Family rooms"], "diningRules": ["All meals are à la carte; no buffet mentioned", "Menus are plant-based with fish and meat options, reviewers say"], "extraCosts": ["Atlantis Spa treatments", "Private one-to-one wellness sessions"], "awards": ["TripAdvisor Travelers' Choice Best of the Best 2026"], "warnings": [], "pools": ["Pool and beachside service included"], "activities": ["More than 50 holistic activities: yoga, breathwork, sound rituals", "Jungle gym and fitness center", "Health trail and bike sharing"], "spa": ["Atlantis Spa, a jungle spa (extra cost)"], "wifi": "Free fiber-optic Wi-Fi.", "beachReality": ["Beach with a beach club; seaweed appears at times but is raked daily, reviewers say"], "walkable": ["Playacar's quiet streets; downtown Playa del Carmen is a short taxi or bike ride"], "bestRooms": ["Ocean-view rooms and oceanfront suites with large balconies"]}
+ratings: [{"site": "TripAdvisor", "score": 4.9, "outOf": 5, "count": 1749, "rank": "#3 of 310 hotels in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d16859032-Reviews-Palmaia_The_House_of_AiA_All_Inclusive_Wellness_Resort-Playa_del_Carmen_Yucatan_Penin.html", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+officialUrl: "https://thehouseofaia.com/"
+sources: [{"url": "https://thehouseofaia.com/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d16859032-Reviews-Palmaia_The_House_of_AiA_All_Inclusive_Wellness_Resort-Playa_del_Carmen_Yucatan_Penin.html", "checked": "2026-12"}]
+photos: [{"src": "https://thehouseofaia.com/wp-content/uploads/2025/02/Drone-Palmaia.webp", "alt": "Palmaïa – The House of AïA: official photo", "credit": "Photo: Palmaïa – The House of AïA", "creditUrl": "https://thehouseofaia.com/"}, {"src": "https://thehouseofaia.com/wp-content/uploads/2025/05/Beach-Enclave-3-1.webp", "alt": "Palmaïa – The House of AïA: official photo", "credit": "Photo: Palmaïa – The House of AïA", "creditUrl": "https://thehouseofaia.com/"}]
+---
