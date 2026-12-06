@@ -111,6 +111,7 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
    - Check that every review/booking URL is for this exact hotel (names like Royalton CHIC vs Royalton Suites get mixed up).
    Leave out anything you can't confirm, and add each page you used to `sources`. Beach type, seaweed, distances, transfer price and the FAQ are worked out automatically from `location` and `area`, so every hotel needs an accurate `location` pin.
 7. **Backfill:** each night, also fill the missing `extras` fields above (including the new ones: pools, activities, spa, wifi, beachReality, walkable, bestRooms, avoidRooms, built) and `ratings` for the next 10 hotels already on the site that don't have them yet, reviewed hotels included (never touch Esteban's `review` scores or text). Commit them with the batch.
+**Never skip a hotel because its reviews are poor** (Esteban, 2026-12-06): the site gives travelers all the necessary information, good or bad. Add it like any other hotel and let the ratings, `travelers.complaints`, `avoidRooms` and `warnings` show the problems honestly. Only skip a hotel when it is closed, not open yet, or its facts can't be confirmed.
 8. Every new hotel has `needsReview: false` (Esteban, 2026-11-28: hotels publish automatically). `bestFor` only from facts (adults-only → adults-only, kids club → families, etc.).
 9. Build must pass and 2–3 new hotel pages must render (Playwright). Commit and push straight to `main`: hotels are published automatically (Esteban approved this on 2026-11-28). Leave out any hotel whose facts or URLs you could not confirm. In the nightly message, list the new hotel names with their live links and say Esteban can ask to fix or remove any.
 10. If Esteban asks to fix or remove a hotel, do it on main and push.
@@ -309,7 +310,7 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 179 | María del Mar Beach Hotel (Cabañas María del Mar) | isla-mujeres | ✅ skipped 2026-12-03: weak reviews (3.3) |
 | 180 | Hotel & Suites Bucaneros | isla-mujeres | ✅ added as `hotel-suites-bucaneros-isla-mujeres` (pin estimated, no photo yet) |
 | 181 | Nílu Cancún Zona Hotelera by Selina (ex Selina Cancún Laguna) | hotel-zone | skipped 2026-12-03: no official website found |
-| 182 | Hotel Xbalamqué Boutique & Spa | downtown | ✅ skipped 2026-12-03: poor reviews (2.9) |
+| 182 | ⭐ Hotel Xbalamqué Boutique & Spa | downtown | to add (was skipped for poor reviews; Esteban 2026-12-06: add hotels regardless of reviews) |
 | 183 | El Dorado Casitas Royale (confirm it has its own TripAdvisor page, else alias of El Dorado Royale) | riviera-maya | ✅ added as `el-dorado-casitas-royale` (2026-12-05; own TripAdvisor page d1720341; pin estimated, no photo yet) |
 | 184 | El Dorado Seaside Suites | riviera-maya | skipped 2026-12-04: now sold together with El Dorado Seaside Palms (two TripAdvisor pages, a reviewer says the Suites side closed); confirm before adding |
 | 185 | Hidden Beach Au Naturel Resort | riviera-maya | ✅ added as `hidden-beach-au-naturel-resort` (pin estimated, no photo yet) |
@@ -357,7 +358,7 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 227 | Catalonia Grand Costa Mujeres All Suites & Spa | costa-mujeres | ✅ added as `catalonia-grand-costa-mujeres` (2026-12-05; pin estimated) |
 | 228 | Royalton Hideaway Riviera Cancún (adults-only, relaunched Dec 2025) | puerto-morelos | ✅ added as `royalton-hideaway-riviera-cancun` (2026-12-05; inside the Royalton Riviera Cancún complex; pin estimated) |
 | 229 | Hotel Casa Turquesa (Hotel Zone) | hotel-zone | skipped 2026-12-05: no official website found |
-| 230 | Hotel Maya Caribe Faranda (Km 6) | hotel-zone | skipped 2026-12-05: weak reviews (TripAdvisor 2.9) |
+| 230 | ⭐ Hotel Maya Caribe Faranda (Km 6) | hotel-zone | to add (was skipped for weak reviews; Esteban 2026-12-06: add hotels regardless of reviews) |
 | 231 | Royalton Vessence Cancún (new) | hotel-zone | not open yet (opens March 2027): add after it opens |
 | 232 | Hotel Posada del Mar / Casa Coco / Lotus Beach Hotel (Isla Mujeres) | isla-mujeres | skipped 2026-12-05: no official websites found for Posada del Mar; others not checked yet |
 | 233 | BlueBay Grand Esmeralda (19,000+ reviews; now Marriott All-Inclusive) | riviera-maya | ✅ added as `bluebay-grand-esmeralda` (2026-12-05; Km 300 north of Playa; pin estimated) |
