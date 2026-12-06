@@ -1,12 +1,12 @@
 // Live beach cams. All streams are run by Webcams de México on YouTube.
-// Each video ID was checked against the webcamsdemexico.com page on 2026-12-04 (the Hotel Presidente Cancún page did not load that night; its ID is from 2026-12-03). If a stream stops,
+// Each video ID was checked against the webcamsdemexico.com page on 2026-12-05 (the Isla Mujeres page could not be fetched that night; its ID is from 2026-12-04). If a stream stops,
 // look up the new ID on the webcamsdemexico.com page in `page`.
 export interface BeachCam { id: string; yt: string; name: string; area: string; view: string; at: [number, number]; page: string }
 const W = 'https://webcamsdemexico.com/webcam/';
 export const CAMS: BeachCam[] = [
   { id: 'isla-mujeres', yt: 'UnlUBl62aWA', name: 'Playa Norte', area: 'Isla Mujeres', view: 'Playa Norte from the Ixchel Beach Hotel', at: [21.2605, -86.7515], page: W + 'isla-mujeres/' },
   { id: 'langosta', yt: 'GYZs0ijxUCc', name: 'Playa Langosta', area: 'Cancún', view: 'Calm bay-side beach at the start of the Hotel Zone', at: [21.1418, -86.789], page: W + 'cancun-playa-langosta/' },
-  { id: 'presidente', yt: 'cUFMvpU6tZw', name: 'Hotel Presidente beach', area: 'Cancún', view: 'Bay-side beach from Presidente InterContinental', at: [21.1372, -86.7585], page: W + 'cancun-playa-hotel-presidente/' },
+  { id: 'presidente', yt: 's5slWbxzar8', name: 'Hotel Presidente beach', area: 'Cancún', view: 'Bay-side beach from Presidente InterContinental', at: [21.1372, -86.7585], page: W + 'cancun-playa-hotel-presidente/' },
   { id: 'punta-cancun', yt: 'NeHO46kDJ20', name: 'Punta Cancún', area: 'Cancún', view: 'Panoramic view from the Krystal, at the point', at: [21.1348, -86.7425], page: W + 'punta-cancun/' },
   { id: 'punta-west', yt: '72Cy1h3u7qU', name: 'Punta Cancún (west)', area: 'Cancún', view: 'Looking west from Fiesta Americana Villas', at: [21.1362, -86.7462], page: W + 'punta-cancun-poniente/' },
   { id: 'grand-park-royal', yt: 'hAGNCcPGae8', name: 'Grand Park Royal', area: 'Cancún', view: 'Caribbean side of the Hotel Zone', at: [21.1205, -86.752], page: W + 'cancun-grand-park-royal/' },

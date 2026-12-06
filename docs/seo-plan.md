@@ -368,7 +368,7 @@ For each cenote, in order from the list below (skip any already in the folder):
 7. Build, open /cenotes and the new pages at 390 px, then push to main. Note the cenotes added in the nightly report.
 
 ### Cenote list (in order)
-Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
+Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha, Cristal & Escondido, Nicte-Ha, Taak Bi Ha, Yal-Ku, Saamal, X'Canché, Xcajum, Yokdzonot, Hubiku (rows 11–19 added 2026-12-05: pins approximate, no photos yet; row 20 Bacalar skipped: no Bacalar area in the cenote schema yet) (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
 
 1. Cenote Kin Ha (Ruta de los Cenotes)
 2. Cenote Boca del Puma (Ruta de los Cenotes)
