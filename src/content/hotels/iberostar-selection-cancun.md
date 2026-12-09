@@ -1,6 +1,6 @@
 ---
 name: "Iberostar Selection Cancún"
-aliases: ["Iberostar Coral Level", "Coral Level"]
+aliases: []
 brand: "Iberostar"
 area: "hotel-zone"
 allInclusive: true

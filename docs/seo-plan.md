@@ -310,7 +310,7 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 179 | María del Mar Beach Hotel (Cabañas María del Mar) | isla-mujeres | ✅ skipped 2026-12-03: weak reviews (3.3) |
 | 180 | Hotel & Suites Bucaneros | isla-mujeres | ✅ added as `hotel-suites-bucaneros-isla-mujeres` (pin estimated, no photo yet) |
 | 181 | Nílu Cancún Zona Hotelera by Selina (ex Selina Cancún Laguna) | hotel-zone | skipped 2026-12-03: no official website found |
-| 182 | ⭐ Hotel Xbalamqué Boutique & Spa | downtown | to add (was skipped for poor reviews; Esteban 2026-12-06: add hotels regardless of reviews) |
+| 182 | ⭐ Hotel Xbalamqué Boutique & Spa | downtown | ✅ added as `hotel-xbalamque-boutique-and-spa` (2026-12-08; no official site found: facts from TripAdvisor + Expedia, no photo) |
 | 183 | El Dorado Casitas Royale (confirm it has its own TripAdvisor page, else alias of El Dorado Royale) | riviera-maya | ✅ added as `el-dorado-casitas-royale` (2026-12-05; own TripAdvisor page d1720341; pin estimated, no photo yet) |
 | 184 | El Dorado Seaside Suites | riviera-maya | skipped 2026-12-04: now sold together with El Dorado Seaside Palms (two TripAdvisor pages, a reviewer says the Suites side closed); confirm before adding |
 | 185 | Hidden Beach Au Naturel Resort | riviera-maya | ✅ added as `hidden-beach-au-naturel-resort` (pin estimated, no photo yet) |
@@ -320,9 +320,9 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 189 | Bahia Principe Luxury Sian Ka'an | riviera-maya | ✅ added as `bahia-principe-escape-sian-kaan` (renamed Escape Sian Ka'an; pin estimated) |
 | 190 | Bahia Principe Grand Cobá | riviera-maya | ✅ added as `bahia-principe-explore-coba` (renamed Explore Coba; pin estimated) |
 | 191 | Akumal Bay Beach & Wellness Resort | riviera-maya | skipped 2026-12-04: no official website found; retried 2026-12-05: still none |
-| 192 | Secrets Akumal neighbour: Dreams Akumal? (confirm it exists, skip if not) | riviera-maya | |
+| 192 | Secrets Akumal neighbour: Dreams Akumal? (confirm it exists, skip if not) | riviera-maya | closed 2026-12-08: no Dreams Akumal exists |
 | 193 | Kore Tulum Retreat & Spa | tulum | skipped 2026-12-04: no official website found; retried 2026-12-05: still none |
-| 194 | Dreams Riviera Maya / Sunscape Akumal (confirm current names) | riviera-maya | |
+| 194 | Dreams Riviera Maya / Sunscape Akumal (confirm current names) | riviera-maya | ✅ 2026-12-08: Sunscape Akumal is now `grand-oasis-riviera`; also added `the-sens-riviera`; no "Dreams Riviera Maya" exists |
 | 195 | Iberostar Cozumel | cozumel | |
 | 196 | Allegro Cozumel | cozumel | |
 | 197 | Presidente InterContinental Cozumel | cozumel | |
@@ -358,9 +358,9 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 227 | Catalonia Grand Costa Mujeres All Suites & Spa | costa-mujeres | ✅ added as `catalonia-grand-costa-mujeres` (2026-12-05; pin estimated) |
 | 228 | Royalton Hideaway Riviera Cancún (adults-only, relaunched Dec 2025) | puerto-morelos | ✅ added as `royalton-hideaway-riviera-cancun` (2026-12-05; inside the Royalton Riviera Cancún complex; pin estimated) |
 | 229 | Hotel Casa Turquesa (Hotel Zone) | hotel-zone | skipped 2026-12-05: no official website found |
-| 230 | ⭐ Hotel Maya Caribe Faranda (Km 6) | hotel-zone | to add (was skipped for weak reviews; Esteban 2026-12-06: add hotels regardless of reviews) |
+| 230 | ⭐ Hotel Maya Caribe Faranda (Km 6) | hotel-zone | ✅ added as `hotel-maya-caribe-faranda` |
 | 231 | Royalton Vessence Cancún (new) | hotel-zone | not open yet (opens March 2027): add after it opens |
-| 232 | Hotel Posada del Mar / Casa Coco / Lotus Beach Hotel (Isla Mujeres) | isla-mujeres | skipped 2026-12-05: no official websites found for Posada del Mar; others not checked yet |
+| 232 | Hotel Posada del Mar / Casa Coco / Lotus Beach Hotel (Isla Mujeres) | isla-mujeres | skipped 2026-12-05/08: no official websites found for any of the three |
 | 233 | BlueBay Grand Esmeralda (19,000+ reviews; now Marriott All-Inclusive) | riviera-maya | ✅ added as `bluebay-grand-esmeralda` (2026-12-05; Km 300 north of Playa; pin estimated) |
 | 234 | The Reef Playacar | playa-del-carmen | ✅ added as `the-reef-playacar` (2026-12-05; pin estimated) |
 | 235 | The Reef Coco Beach (ex Grand Coco Bay) | playa-del-carmen | ✅ added as `the-reef-coco-beach` (2026-12-05; pin estimated) |
@@ -372,11 +372,33 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 241 | Sunset Fishermen Beach Resort (Playacar) | playa-del-carmen | ✅ added as `sunset-fishermen-beach-resort` (2026-12-05; pin estimated) |
 | 242 | Blue Diamond Wellness Resort (ex Blue Diamond Luxury Boutique, adults-only) | riviera-maya | ✅ added as `blue-diamond-wellness-resort` (2026-12-05; Km 298.8; pin estimated) |
 | 243 | Holiday Inn Express & Suites Playa del Carmen | playa-del-carmen | ✅ added as `holiday-inn-express-and-suites-playa-del-carmen` (2026-12-05; pin from Expedia map) |
-| 244 | Palafitos Overwater Bungalows (El Dorado Maroma) | riviera-maya | check 2026-12-06+: confirm whether it is its own hotel or part of `el-dorado-maroma` (then add as alias) |
-| 245 | Fairmont Heritage Place Mayakoba / Hotel Shibari / Real Playa del Carmen / Casa Ticul (Playa del Carmen, smaller) | playa-del-carmen | |
+| 244 | Palafitos Overwater Bungalows (El Dorado Maroma) | riviera-maya | ✅ added as `palafitos-overwater-bungalows` (its own hotel per Lomas Hospitality) |
+| 245 | Fairmont Heritage Place Mayakoba / Hotel Shibari / Real Playa del Carmen / Casa Ticul (Playa del Carmen, smaller) | playa-del-carmen | ✅ Fairmont Heritage added as `fairmont-heritage-place-mayakoba`; Shibari is in Tulum (see row 263); Real Playa del Carmen and Casa Ticul skipped 2026-12-08: no official site |
 | 246 | Fiesta Americana Cozumel / Iberostar Waves Cozumel / Cozumel Hotel & Resort (see rows 195–201) | other | |
+| 247 | Secrets Mirabel Cancún Resort & Spa | hotel-zone | ✅ added as `secrets-mirabel-cancun-resort-and-spa` |
+| 248 | Sunset Marina Resort & Yacht Club | hotel-zone | ✅ added as `sunset-marina-resort-and-yacht-club` |
+| 249 | Iberostar Selection Coral Cancún (ex Coral Level) | hotel-zone | ✅ added as `iberostar-selection-coral-cancun` |
+| 250 | Excellence Coral Playa Mujeres | costa-mujeres | ✅ added as `excellence-coral-playa-mujeres` |
+| 251 | The Fives Oceanfront Puerto Morelos | puerto-morelos | ✅ added as `the-fives-oceanfront-puerto-morelos` |
+| 252 | Desire Pearl Riviera Maya Resort | puerto-morelos | ✅ added as `desire-pearl-riviera-maya-resort` |
+| 253 | Sensira Resort & Spa Riviera Maya | puerto-morelos | ✅ added as `sensira-resort-and-spa-riviera-maya` |
+| 254 | The Riviera Maya EDITION at Kanai | riviera-maya | ✅ added as `the-riviera-maya-edition-at-kanai` |
+| 255 | The Fives Downtown Hotel & Residences | playa-del-carmen | ✅ added as `the-fives-downtown-hotel-and-residences` |
+| 256 | Acanto Playa del Carmen | playa-del-carmen | ✅ added as `acanto-playa-del-carmen` |
+| 257 | City Express by Marriott Playa del Carmen | playa-del-carmen | ✅ added as `city-express-by-marriott-playa-del-carmen` |
+| 258 | Secrets Tulum Resort & Beach Club | tulum | ✅ added as `secrets-tulum-resort-and-beach-club` |
+| 259 | Hilton Tulum Riviera Maya All-Inclusive Resort | tulum | ✅ added as `hilton-tulum-riviera-maya-all-inclusive-resort` |
+| 260 | Conrad Tulum Riviera Maya | tulum | ✅ added as `conrad-tulum-riviera-maya` |
+| 261 | Mondrian Cancún (reopened Aug/Sep 2026 in the old Hyatt Vivid Grand Island) | hotel-zone | rename/update `hyatt-vivid-grand-island` instead of a new page |
+| 262 | Mezcal Boutique Hotel / Eco-Hotel El Rey del Caribe / Sina Suites / Kabah Boutique / Residence Inn Cancún Hotel Zone / City Express Cancún / Fairfield Inn Cancún Downtown | hotel-zone | |
+| 263 | Hotel Shibari Tulum | tulum | |
+| 264 | Family Selection at Grand Palladium Costa Mujeres / AVA Resort Cancún | costa-mujeres | |
+| 265 | Ventus at Marina El Cid / Ventus Ha' at Marina El Cid / Hacienda Morelos Beachfront | puerto-morelos | |
+| 266 | Hotel Paradise Suites / Bahía Tolok / Plaza Almendros / Casa Bonita and Villas (Isla Mujeres) | isla-mujeres | |
+| 267 | One Playa del Carmen / Illusion Hotel Boutique / Hacienda Real del Caribe / Casa Colibrí / City Express Suites Playa del Carmen | playa-del-carmen | |
+| 268 | Park Hyatt Riviera Maya (opening ~Jan 2027: add after it opens) | riviera-maya | |
 
-Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 rows 97–111 on 2026-11-29 and rows 112–130 on 2026-11-30, rows 143–174 on 2026-12-02, rows 175–202 on 2026-12-03 (list ran low; more Cancún / Isla Mujeres hotels), rows 203–222 on 2026-12-04 (from TripAdvisor's Cancún and Isla Mujeres lists), rows 223–246 on 2026-12-05 (TripAdvisor Cancún, Isla Mujeres and Playa del Carmen lists, Expedia Costa Mujeres list): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
+Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 rows 97–111 on 2026-11-29 and rows 112–130 on 2026-11-30, rows 143–174 on 2026-12-02, rows 175–202 on 2026-12-03 (list ran low; more Cancún / Isla Mujeres hotels), rows 203–222 on 2026-12-04 (from TripAdvisor's Cancún and Isla Mujeres lists), rows 223–246 on 2026-12-05, rows 247–268 on 2026-12-08 (TripAdvisor Cancún, Isla Mujeres and Playa del Carmen lists, Expedia Costa Mujeres list): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
 
 ## Nightly cenote batch (up to 10 cenotes per night, goal: every cenote visitors ask about)
 
@@ -393,7 +415,7 @@ For each cenote, in order from the list below (skip any already in the folder):
 7. Build, open /cenotes and the new pages at 390 px, then push to main. Note the cenotes added in the nightly report.
 
 ### Cenote list (in order)
-Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha, Cristal & Escondido, Nicte-Ha, Taak Bi Ha, Yal-Ku, Saamal, X'Canché, Xcajum, Yokdzonot, Hubiku (rows 11–19 added 2026-12-05: pins approximate, no photos yet; row 20 Bacalar skipped: no Bacalar area in the cenote schema yet) (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
+Done (Dec 2026): El Pit, Corazón, Sac Actun, Chaak Tun, Tamcach-Ha & Choo-Ha, Multum-Ha, Casa Tortuga, Xux Ha, Tankah Park (rows 21, 22 and 24–30 added 2026-12-08: all pins approximate, no photos because Wikimedia Commons pages could not be opened; Choo-Ha has Commons photos to add later; row 23 Homún/Cuzamá skipped: no Mérida-side area in the cenote schema yet; Labnaha left out: recent reviews say visitors are sent to Casa Tortuga instead; Xcacelito left out: reported permanently closed), Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha, Cristal & Escondido, Nicte-Ha, Taak Bi Ha, Yal-Ku, Saamal, X'Canché, Xcajum, Yokdzonot, Hubiku (rows 11–19 added 2026-12-05: pins approximate, no photos yet; row 20 Bacalar skipped: no Bacalar area in the cenote schema yet) (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
 
 1. Cenote Kin Ha (Ruta de los Cenotes)
 2. Cenote Boca del Puma (Ruta de los Cenotes)
@@ -418,11 +440,21 @@ Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran
 21. Cenote El Pit (Tulum, divers)
 22. Cenote Corazón (Tulum)
 23. Cenotes of Homún and Cuzamá (Santa Rosa, Bal-Mil, Chelentún), Mérida side
+24. Cenotes Sac Actun (Tulum, own row)
+25. Cenote Chaak Tun (Playa del Carmen)
+26. Cenotes Tamcach-Ha & Choo-Ha (Cobá)
+27. Cenote Multum-Ha (Cobá)
+28. Cenotes Casa Tortuga (Tulum)
+29. Cenote Xux Ha (Valladolid)
+30. Tankah Park cenotes (Tulum)
+31. Cenote Agua Dulce (Yalcobá, Valladolid; check it is not mixed up with the Homún one)
+32. Cenote Sac-Aua (Valladolid)
+33. Cenote Secreto Maya (Valladolid)
 
 ## Nightly seaweed map refresh
 
 1. Search the news for the latest SEMA Quintana Roo "Semáforo del Sargazo" (zona norte y sur). Use only reports that name beaches and levels.
-2. If it is newer than `REPORT.date` in `src/data/sargassum.ts`, update `REPORT` (date and counts) and each beach's `level`. Only list beaches the latest report actually names with a level. If a report names a beach that is not on the map yet (for example Costa Mujeres, Playa Mujeres, Puerto Aventuras, Xpu-Ha, Akumal, Xcacel, Tankah), add it then with its level and an approximate pin (look the spot up on OpenStreetMap). Never add a beach without a level. Never guess a level; keep the old one if a beach is not named, and do not add pins without a known location.
+2. If it is newer than `REPORT.date` in `src/data/sargassum.ts`, update `REPORT` (date and counts) and each beach's `level`. Beaches with `level: 'pending'` (Costa Mujeres, Puerto Juárez, Playa del Niño, Punta Maroma, Paamul, Puerto Aventuras, Xpu-Ha, Akumal, Xcacel, Tankah) are on the official map but we have no level yet: set their level as soon as a report names them, and keep them 'pending' otherwise. Never guess a level; keep the old one if a beach is not named, and do not add pins without a known location.
 3. Build, then commit and push it to `main` with the hotel batch (published automatically), and mention the new report date in the nightly message.
 
 ## Nightly beach cam check
