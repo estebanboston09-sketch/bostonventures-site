@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lacasadelaplaya.com/en/"
 sources: [{"url": "https://www.lacasadelaplaya.com/en/", "checked": "2026-12"}, {"url": "https://www.lacasadelaplaya.com/en/faqs/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d23651944-Reviews-La_Casa_de_La_Playa_by_Hoteles_Xcaret-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: [{"src": "https://www.lacasadelaplaya.com/img/og.jpg", "alt": "La Casa de la Playa by Xcaret: official photo", "credit": "Photo: La Casa de la Playa", "creditUrl": "https://www.lacasadelaplaya.com/en/"}]
+photos: [{"src": "/hotels/la-casa-de-la-playa/main.webp", "alt": "La Casa de la Playa by Xcaret: view of the resort", "credit": "Photo: La Casa de la Playa by Xcaret"}, {"src": "https://www.lacasadelaplaya.com/img/og.jpg", "alt": "La Casa de la Playa by Xcaret: official photo", "credit": "Photo: La Casa de la Playa", "creditUrl": "https://www.lacasadelaplaya.com/en/"}]
 ---

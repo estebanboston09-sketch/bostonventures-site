@@ -1,5 +1,5 @@
 // Live beach cams. All streams are run by Webcams de México on YouTube.
-// Each video ID was checked against the webcamsdemexico.com page on 2026-12-05 (the Isla Mujeres page could not be fetched that night; its ID is from 2026-12-04). If a stream stops,
+// Each video ID was checked against the webcamsdemexico.com page on 2026-12-05 (5 cams added 2026-12-08) (the Isla Mujeres page could not be fetched that night; its ID is from 2026-12-04). If a stream stops,
 // look up the new ID on the webcamsdemexico.com page in `page`.
 export interface BeachCam { id: string; yt: string; name: string; area: string; view: string; at: [number, number]; page: string }
 const W = 'https://webcamsdemexico.com/webcam/';
@@ -14,4 +14,9 @@ export const CAMS: BeachCam[] = [
   { id: 'live-aqua', yt: 'EQgngcJjApk', name: 'Live Aqua', area: 'Cancún', view: 'Looking south along the Hotel Zone beach', at: [21.0995, -86.7625], page: W + 'playa-cancun/' },
   { id: 'cozumel-presidente', yt: '_DmNoCNtuNI', name: 'Presidente Cozumel', area: 'Cozumel', view: 'Beach at Presidente InterContinental Cozumel', at: [20.4635, -86.9805], page: W + 'playa-cozumel/' },
   { id: 'cozumel-gpr', yt: 'CTivhpHqQ0o', name: 'Grand Park Royal Cozumel', area: 'Cozumel', view: 'Panoramic beach view', at: [20.4755, -86.9725], page: W + 'cozumel-grand-park-royal/' },
+  { id: 'park-royal-beach', yt: 'MiPd4vHwqXk', name: 'Park Royal Beach', area: 'Cancún', view: 'Caribbean side of the Hotel Zone from Park Royal Beach', at: [21.1118, -86.7608], page: W + 'cancun-park-royal/' },
+  { id: 'cozumel-underwater', yt: 'ZCgy7s4bcfM', name: 'Underwater cam', area: 'Cozumel', view: 'Live underwater view of the reef at Hotel B Cozumel', at: [20.5345, -86.9395], page: W + 'vista-subacuatica-de-cozumel/' },
+  { id: 'xcaret', yt: '41Q_rzys7lA', name: 'Parque Xcaret', area: 'Riviera Maya', view: 'Live view of Xcaret park, south of Playa del Carmen', at: [20.582, -87.1217], page: W + 'parque-xcaret/' },
+  { id: 'xel-ha', yt: 'TKY_hurPDZw', name: 'Xel-Há', area: 'Riviera Maya', view: 'Live view of the Xel-Há inlet park, north of Tulum', at: [20.3185, -87.3583], page: W + 'xel-ha/' },
+  { id: 'bacalar', yt: 'Ggyaqr5c4NI', name: 'Bacalar lagoon', area: 'Bacalar', view: 'The Bacalar lagoon from Hotel Laguna (no seaweed here: it is a freshwater lagoon)', at: [18.6571, -88.4053], page: W + 'bacalar-hotel-laguna/' },
 ];

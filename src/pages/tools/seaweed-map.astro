@@ -3,12 +3,16 @@ import Base from '../../layouts/Base.astro';
 import 'leaflet/dist/leaflet.css';
 import { BEACHES, LEVELS, REPORT, SEASON, type Level } from '../../data/sargassum';
 import { CAMS } from '../../data/beachcams';
+import { getCollection } from 'astro:content';
+const hotelPts = (await getCollection('hotels')).filter((h) => h.data.location).map((h) => ({ id: h.id, n: h.data.name, k: (h.data.aliases ?? []).join(' '), lat: h.data.location!.lat, lng: h.data.location!.lng }));
 const camAreas = [...new Set(CAMS.map((c) => c.area))];
-const order: Level[] = ['none', 'low', 'moderate', 'abundant', 'excessive'];
+const order: Level[] = ['none', 'low', 'moderate', 'abundant', 'excessive', 'pending'];
 const fmt = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 const areas = [...new Set(BEACHES.map((b) => b.area))];
 const best = BEACHES.filter((b) => b.level === 'low' || b.level === 'none');
-const worst = BEACHES.filter((b) => b.level === 'abundant' || b.level === 'excessive');
+const worst = BEACHES.filter((b) => b.level === 'abundant' || b.level === 'excessive' || b.level === 'moderate');
+const camKm = (b: { at?: [number, number] }) => b.at ? CAMS.map((c) => ({ c, d: Math.hypot((c.at[0] - b.at![0]) * 111, (c.at[1] - b.at![1]) * 104) })).sort((x, y) => x.d - y.d)[0] : undefined;
+const bestTop = best.map((b) => ({ b, cam: camKm(b) })).sort((x, y) => (x.cam && x.cam.d < 3 ? 0 : 1) - (y.cam && y.cam.d < 3 ? 0 : 1)).slice(0, 12);
 const faq = [
   ['Is there seaweed in Cancún right now?', `On the ${fmt(REPORT.date)} official map, most Cancún beaches were at a low level. Playa Coral was the exception, with abundant seaweed. Levels change daily with wind and currents.`],
   ['When is seaweed season in Cancún?', 'It usually builds from April or May, peaks in June and July, and eases in September and October. November to March are normally the clearest months. 2026 was a record year that started early and ran late.'],
@@ -24,12 +28,35 @@ const faq = [
       <h1 class="mt-2 text-3xl font-bold sm:text-4xl">🌿 Seaweed map</h1>
       <p class="mt-2 max-w-2xl text-white/75">Where the sargassum is, beach by beach, from the official Quintana Roo seaweed monitoring map, plus live beach cams so you can see it for yourself.</p>
       <a href="#live-cams" class="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-navy">📹 Watch the live beach cams ↓</a>
-      <p class="mt-3 inline-block rounded-full bg-white/10 px-3 py-1 text-sm">Official report: <b>{fmt(REPORT.date)}</b></p>
+      <div class="mt-3 flex flex-wrap items-center gap-2 text-sm">
+        <span class="rounded-full bg-white/10 px-3 py-1">🗓️ Latest official report: <b>{fmt(REPORT.date)}</b></span>
+        <span class="rounded-full bg-white/10 px-3 py-1">📹 {CAMS.length} live cams, checked nightly</span>
+        <button type="button" id="share" class="rounded-full bg-sun px-3 py-1 font-bold text-navy" data-track="seaweed_share">🔗 Share this map</button>
+      </div>
     </div>
   </section>
 
   <div class="wrap mt-6">
-    <div class="grid gap-3 sm:grid-cols-3">
+    <div class="grid gap-5 lg:grid-cols-[3fr_2fr]">
+      <section class="card p-5" id="clear-today">
+        <h2 class="text-xl font-bold text-navy">✅ Where it's clear right now</h2>
+        <p class="mt-1 text-sm text-ink/60">Low or no seaweed on the {fmt(REPORT.date)} report. 📹 = there's a live cam right there, so you can check with your own eyes.</p>
+        <ul class="mt-3 grid grid-cols-1 gap-x-4 gap-y-1.5 text-sm sm:grid-cols-2">
+          {bestTop.map(({ b, cam }) => <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 shrink-0 rounded-full" style={`background:${LEVELS[b.level].color}`}></span><span><b>{b.name}</b> <span class="text-ink/50">· {b.area}</span></span>{cam && cam.d < 3 && <a href={`#cam-${cam.c.id}`} data-cam-jump={cam.c.id} class="ml-auto shrink-0 rounded-full bg-sand px-2 py-0.5 text-xs font-bold text-navy" aria-label={`Watch the live cam near ${b.name}`}>📹 Live</a>}</li>)}
+        </ul>
+        {worst.length > 0 && <p class="mt-4 rounded-xl bg-[#fff4e5] px-3 py-2 text-sm"><b class="text-[#a75a00]">⚠️ Skip for now:</b> {worst.map((b, i) => <>{i > 0 && ', '}{b.name} ({b.area}, {LEVELS[b.level].label.toLowerCase()})</>)}</p>}
+      </section>
+      <section class="card p-5" id="hotel-beach">
+        <h2 class="text-xl font-bold text-navy">🏨 Check your hotel's beach</h2>
+        <p class="mt-1 text-sm text-ink/60">Type your hotel. You'll see the closest beach on the report, its seaweed level and the nearest live cam.</p>
+        <label for="hb-input" class="sr-only">Your hotel</label>
+        <input id="hb-input" list="hb-list" autocomplete="off" placeholder="e.g. Riu Palace, Hyatt Ziva…" class="field mt-3 w-full" />
+        <datalist id="hb-list">{hotelPts.map((h) => <option value={h.n} />)}</datalist>
+        <div id="hb-out" class="mt-3 text-sm" aria-live="polite"></div>
+      </section>
+    </div>
+
+    <div class="mt-6 grid gap-3 sm:grid-cols-3">
       <div class="card p-4"><p class="text-sm text-ink/60">Cancún to Tulum (100 points)</p><p class="mt-1 font-serif text-2xl font-bold text-navy">{REPORT.north.low + REPORT.north.none}% low or clear</p></div>
       <div class="card p-4"><p class="text-sm text-ink/60">Abundant or excessive (north)</p><p class="mt-1 font-serif text-2xl font-bold text-navy">{REPORT.north.abundant + REPORT.north.excessive} beaches</p></div>
       <div class="card p-4"><p class="text-sm text-ink/60">South coast (Mahahual, Costa Maya)</p><p class="mt-1 font-serif text-2xl font-bold text-navy">{REPORT.south.abundant + REPORT.south.excessive} of {REPORT.south.total} heavy</p></div>
@@ -72,18 +99,15 @@ const faq = [
       <p class="mt-3 text-xs text-ink/50">Streams by <a href="https://webcamsdemexico.com/" target="_blank" rel="noopener" class="underline">Webcams de México</a>. A camera can go offline or show night-time darkness; if one doesn't load, tap "Not loading? Watch it here" to open the camera's own page, which always has the current stream.</p>
     </section>
 
-    <div class="mt-8 grid gap-5 lg:grid-cols-2">
-      <section class="card p-6">
-        <h2 class="text-xl font-bold text-navy">✅ Good beaches right now</h2>
-        <p class="mt-1 text-sm text-ink/60">Low or no seaweed on the latest map.</p>
-        <ul class="mt-3 grid grid-cols-1 gap-1 text-sm sm:grid-cols-2">{best.slice(0, 18).map((b) => <li><span class="font-semibold">{b.name}</span> <span class="text-ink/50">· {b.area}</span></li>)}</ul>
-      </section>
-      <section class="card p-6">
-        <h2 class="text-xl font-bold text-navy">⚠️ Skip for now</h2>
-        <p class="mt-1 text-sm text-ink/60">Abundant or excessive seaweed.</p>
-        <ul class="mt-3 space-y-1 text-sm">{worst.map((b) => <li><span class="font-semibold">{b.name}</span> <span class="text-ink/50">· {b.area}</span> <span class="ml-1 rounded-full px-2 py-0.5 text-xs font-bold text-white" style={`background:${LEVELS[b.level].color}`}>{LEVELS[b.level].label}</span></li>)}</ul>
-      </section>
-    </div>
+    <section class="mt-10" id="conditions">
+      <h2 class="text-2xl font-bold text-navy">🌊 Beach conditions: wind, waves & water</h2>
+      <p class="mt-1 max-w-3xl text-sm text-ink/60">The next 5 days. Wind matters most for seaweed: steady wind from the east or southeast blows floating sargassum toward the Caribbean-facing beaches (Cancún's long Hotel Zone beach, Playa del Carmen, Tulum, Cozumel's east side). Calm or north winds usually mean a cleaner shore.</p>
+      <div class="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Choose a place">
+        {[['cancun', 'Cancún'], ['isla', 'Isla Mujeres'], ['playa', 'Playa del Carmen'], ['tulum', 'Tulum'], ['cozumel', 'Cozumel']].map(([k, l], i) => <button type="button" class="chip-btn !px-3 !py-1 text-sm" data-cond={k} aria-pressed={String(i === 0)}>{l}</button>)}
+      </div>
+      <div id="cond-out" class="mt-4 overflow-x-auto"><p class="text-sm text-ink/50">Loading the forecast…</p></div>
+      <p class="mt-2 text-xs text-ink/50">Forecast from <a href="https://open-meteo.com/" target="_blank" rel="noopener" class="underline">Open-Meteo</a> (wind, UV and rain) and its marine model (waves and water temperature). Forecasts are estimates.</p>
+    </section>
 
     <section class="mt-8">
       <h2 class="text-2xl font-bold text-navy">Every beach on the report</h2>
@@ -105,7 +129,7 @@ const faq = [
       <div class="mt-4 grid grid-cols-6 gap-2 sm:grid-cols-12">
         {SEASON.map((s) => <div class="text-center"><div class="h-14 rounded-lg" style={`background:${LEVELS[s.risk].color}`} title={LEVELS[s.risk].label}></div><p class="mt-1 text-xs font-semibold">{s.m}</p></div>)}
       </div>
-      <p class="mt-4 text-sm">Want the full picture with weather, hurricanes and prices? <a href="/tools/best-time" class="font-bold text-navy underline">See the best time to visit →</a></p>
+      <p class="mt-4 text-sm">Planning months ahead? Read <a href="/guides/cancun-sargassum-season" class="font-bold text-navy underline">the seaweed season guide</a> or see <a href="/tools/best-time" class="font-bold text-navy underline">the best time to visit</a> with weather, hurricanes and prices.</p>
     </section>
 
     <section class="mt-8 grid gap-4 sm:grid-cols-2">
@@ -124,17 +148,18 @@ const faq = [
 
     <p class="mt-6 text-sm text-ink/60">Source: {REPORT.source}. For today's map, check the <a href={REPORT.officialUrl} target="_blank" rel="noopener" class="font-semibold underline">official Red de Monitoreo del Sargazo page</a>. A "low" beach is not guaranteed seaweed-free.</p>
   </div>
-  <script id="beaches" type="application/json" set:html={JSON.stringify({ beaches: BEACHES.filter((b) => b.at), levels: LEVELS, cams: CAMS })} />
+  <script id="beaches" type="application/json" set:html={JSON.stringify({ beaches: BEACHES.filter((b) => b.at), levels: LEVELS, cams: CAMS, hotels: hotelPts, report: fmt(REPORT.date) })} />
 </Base>
 <style is:global>
   .sw-pin { width: 18px; height: 18px; border-radius: 9999px; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
   .cam-pin { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9999px; background: #fff; font-size: 15px; box-shadow: 0 2px 6px rgba(0,0,0,.35); border: 2px solid #0A6E94; }
   .leaflet-popup-content { margin: 12px 14px; font-family: var(--font-sans); }
+  #map .leaflet-control-zoom a { width: 40px; height: 40px; line-height: 40px; font-size: 22px; }
 </style>
 <script>
   import L from 'leaflet';
-  const { beaches, levels, cams } = JSON.parse(document.getElementById('beaches')!.textContent!);
-  const map = L.map('map', { scrollWheelZoom: false }).setView([20.9, -87.0], 8);
+  const { beaches, levels, cams, hotels, report } = JSON.parse(document.getElementById('beaches')!.textContent!);
+  const map = L.map('map', { scrollWheelZoom: false, zoomSnap: 0.5, tapTolerance: 20 } as any).setView([20.9, -87.0], 8);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19 }).addTo(map);
   const pts: [number, number][] = [];
   beaches.forEach((b: any) => {
@@ -175,4 +200,77 @@ const faq = [
     document.querySelectorAll('[data-cam-filter]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
   }));
   map.on('click', () => map.scrollWheelZoom.enable());
+
+  // ---- Share
+  document.getElementById('share')!.addEventListener('click', async () => {
+    const data = { title: 'Cancún seaweed map + live beach cams', text: 'Which Cancún & Riviera Maya beaches have seaweed today, plus live beach cams', url: location.origin + location.pathname };
+    try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); (document.getElementById('share') as HTMLElement).textContent = '✓ Link copied'; } } catch {}
+  });
+
+  // ---- Hotel -> beach
+  const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  const kmTo = (a: [number, number], b: [number, number]) => { const r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r; return 12742 * Math.asin(Math.sqrt(Math.sin(dLa / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) ** 2)); };
+  const norm = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const hbIn = document.getElementById('hb-input') as HTMLInputElement, hbOut = document.getElementById('hb-out')!;
+  let hbT: number | undefined;
+  const showHotel = () => {
+    const q = norm(hbIn.value); if (q.length < 3) { hbOut.innerHTML = ''; return; }
+    const h = hotels.find((x: any) => norm(x.n) === q) ?? hotels.find((x: any) => norm(x.n + ' ' + x.k).includes(q));
+    if (!h) { hbOut.innerHTML = '<p class="text-ink/60">No hotel found with that name yet. Try a shorter name.</p>'; return; }
+    const at: [number, number] = [h.lat, h.lng];
+    const known = beaches.filter((b: any) => b.level !== 'pending').map((b: any) => ({ b, d: kmTo(at, b.at) })).sort((x: any, y: any) => x.d - y.d);
+    const nb = known[0]; const here = beaches.map((b: any) => ({ b, d: kmTo(at, b.at) })).sort((x: any, y: any) => x.d - y.d)[0]; const cam = cams.map((c: any) => ({ c, d: kmTo(at, c.at) })).sort((x: any, y: any) => x.d - y.d)[0];
+    const lv = levels[nb.b.level];
+    const far = nb.d > 8;
+    hbOut.innerHTML = `<div class="rounded-xl bg-sand p-3">
+      <p class="font-bold text-navy">${esc(h.n)}</p>
+      ${here.b.level === 'pending' && here.d < 5 ? `<p class="mt-1">The beach by this hotel, <b>${esc(here.b.name)}</b>, was not named in the latest official report we could read. Check the live cams or ask the hotel.</p>` : ''}
+      ${far ? `<p class="mt-1">The closest beach with a level on the report is <b>${esc(nb.b.name)}</b> (${esc(nb.b.area)}), about ${Math.round(nb.d)} km away: <b style="color:${lv.color}">● ${lv.label}</b>.</p>`
+            : `<p class="mt-1">Closest beach on the report: <b>${esc(nb.b.name)}</b>, ${nb.d < 1 ? 'less than 1 km' : 'about ' + Math.round(nb.d) + ' km'} away.</p><p class="mt-1"><b style="color:${lv.color}">● ${lv.label}</b> on ${report}. ${esc(lv.advice)}</p>`}
+      ${cam.d < 12 ? `<p class="mt-2"><a href="#cam-${cam.c.id}" data-cam-jump="${cam.c.id}" class="font-bold text-navy underline">📹 Watch the nearest live cam: ${esc(cam.c.name)} (${cam.d < 1 ? '<1' : Math.round(cam.d)} km) ↓</a></p>` : ''}
+      <p class="mt-2"><a href="${['', 'hotels', h.id].join('/')}" class="font-semibold text-navy underline" data-track="seaweed_to_hotel">See the hotel's page →</a></p></div>`;
+    clearTimeout(hbT); hbT = window.setTimeout(() => (window as any).posthog?.capture('seaweed_hotel_check', { hotel: h.id, beach: nb.b.name, level: nb.b.level }), 800);
+  };
+  hbIn.addEventListener('input', showHotel); hbIn.addEventListener('change', showHotel);
+
+  // ---- Conditions (Open-Meteo)
+  const PLACES: Record<string, [number, number, boolean]> = { cancun: [21.1, -86.755, true], isla: [21.255, -86.75, false], playa: [20.63, -87.06, true], tulum: [20.2, -87.43, true], cozumel: [20.47, -86.98, false] };
+  const DIRS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+  const dirName = (deg: number) => DIRS[Math.round(deg / 45) % 8];
+  const cache: Record<string, string> = {};
+  const condOut = document.getElementById('cond-out')!;
+  const loadCond = async (k: string) => {
+    if (cache[k]) { condOut.innerHTML = cache[k]; return; }
+    condOut.innerHTML = '<p class="text-sm text-ink/50">Loading the forecast…</p>';
+    const [lat, lng, caribbean] = PLACES[k];
+    try {
+      const [w, m] = await Promise.all([
+        fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=wind_speed_10m_max,wind_direction_10m_dominant,uv_index_max,temperature_2m_max,precipitation_probability_max&timezone=America%2FCancun&forecast_days=5`).then((r) => r.json()),
+        fetch(`https://marine-api.open-meteo.com/v1/marine?latitude=${lat}&longitude=${lng}&daily=wave_height_max&hourly=sea_surface_temperature&timezone=America%2FCancun&forecast_days=5`).then((r) => r.json()).catch(() => null),
+      ]);
+      const days: string[] = w.daily.time;
+      const sst = (i: number) => { const h = m?.hourly?.sea_surface_temperature; if (!h) return null; const v = h.slice(i * 24, i * 24 + 24).filter((x: any) => x != null); return v.length ? v.reduce((a: number, b: number) => a + b, 0) / v.length : null; };
+      const rows = days.map((d, i) => {
+        const deg = w.daily.wind_direction_10m_dominant[i], spd = w.daily.wind_speed_10m_max[i], wave = m?.daily?.wave_height_max?.[i], t = sst(i);
+        const onshore = caribbean && deg >= 45 && deg <= 170 && spd >= 15;
+        const label = new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+        return `<tr class="border-t border-navy/10"><td class="py-2 pr-3 font-semibold">${i === 0 ? 'Today' : label}</td>
+          <td class="pr-3"><span style="display:inline-block;transform:rotate(${deg + 180}deg)">↑</span> ${Math.round(spd)} km/h from ${dirName(deg)}${onshore ? ' <span class="ml-1 rounded-full bg-[#fff4e5] px-1.5 text-xs font-bold text-[#a75a00]">onshore</span>' : ''}</td>
+          <td class="pr-3">${wave != null ? wave.toFixed(1) + ' m' : '–'}</td>
+          <td class="pr-3">${t != null ? Math.round(t) + '°C / ' + Math.round(t * 9 / 5 + 32) + '°F' : '–'}</td>
+          <td class="pr-3">${Math.round(w.daily.temperature_2m_max[i])}°C</td>
+          <td class="pr-3">${Math.round(w.daily.uv_index_max[i])}</td>
+          <td>${w.daily.precipitation_probability_max[i] ?? '–'}%</td></tr>`;
+      }).join('');
+      cache[k] = `<table class="w-full min-w-[560px] text-left text-sm"><thead class="text-xs uppercase text-ink/50"><tr><th class="pb-1 pr-3">Day</th><th class="pr-3">Wind</th><th class="pr-3">Waves</th><th class="pr-3">Water</th><th class="pr-3">Air max</th><th class="pr-3">UV</th><th>Rain</th></tr></thead><tbody>${rows}</tbody></table>
+        ${caribbean ? '<p class="mt-2 text-xs text-ink/60"><b>Onshore</b> = steady wind from the east or southeast, which can push seaweed onto this coast.</p>' : '<p class="mt-2 text-xs text-ink/60">This spot is on a sheltered side, so east winds affect it less.</p>'}`;
+      condOut.innerHTML = cache[k];
+    } catch { condOut.innerHTML = '<p class="text-sm text-ink/60">The forecast could not load right now. Try again in a minute.</p>'; }
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-cond]').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-cond]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    loadCond(b.dataset.cond!); (window as any).posthog?.capture('seaweed_conditions', { place: b.dataset.cond });
+  }));
+  const condSec = document.getElementById('conditions')!;
+  new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { loadCond('cancun'); o.disconnect(); } }, { rootMargin: '300px' }).observe(condSec);
 </script>

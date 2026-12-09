@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-dorado-casitas-in-riviera-maya/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-dorado-casitas-in-riviera-maya/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g28660677-d1720341-Reviews-El_Dorado_Casitas_Royale-Dorado_Royale_Solidaridad_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-El-Dorado-Casitas-Royale.h1797391.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/el-dorado-casitas-royale/main.webp", "alt": "El Dorado Casitas Royale: view of the resort", "credit": "Photo: El Dorado Casitas Royale"}]
 ---

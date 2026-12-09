@@ -21,7 +21,7 @@ const tourExtras = Object.fromEntries(TOURS.map((t) => {
   return [t.slug, { bring, privateCount }];
 }));
 const cenoteList = (await getCollection('cenotes')).map((c) => ({ id: c.id, name: c.data.name, loc: c.data.location, tours: c.data.relatedTours }));
-const beaches = BEACHES.filter((b) => b.at).map((b) => ({ name: b.name, at: b.at, level: b.level, label: LEVELS[b.level].label }));
+const beaches = BEACHES.filter((b) => b.at && b.level !== 'pending').map((b) => ({ name: b.name, at: b.at, level: b.level, label: LEVELS[b.level].label }));
 ---
 <Base title="Free Cancún Trip Planner: Day-by-Day Itinerary" description="Tell me your hotel, dates and what you like: get a local guide's day-by-day Cancún and Riviera Maya plan with pickup times, beaches near you, evenings out and tour links.">
   <section class="no-print bg-navy py-10 text-white">

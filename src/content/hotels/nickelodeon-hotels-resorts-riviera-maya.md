@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.karismahotels.com/nickelodeon-hotels-resorts/riviera-maya"
 sources: [{"url": "https://www.karismahotels.com/nickelodeon-hotels-resorts/riviera-maya", "checked": "2026-12"}, {"url": "https://www.karismahotels.com/nickelodeon-hotels-resorts/riviera-maya/dine-drink", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d23184727-Reviews-Nickelodeon_Hotels_Resorts_Riviera_Maya-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/nickelodeon-hotels-resorts-riviera-maya/main.webp", "alt": "Nickelodeon Hotels & Resorts Riviera Maya: view of the resort", "credit": "Photo: Nickelodeon Hotels & Resorts Riviera Maya"}]
 ---

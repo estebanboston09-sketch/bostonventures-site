@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.thereefresorts.com/reef28"
 sources: [{"url": "https://www.thereefresorts.com/reef28", "checked": "2026-12"}, {"url": "https://www.thereefresorts.com/reef28/dining", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d12700386-Reviews-The_Reef_28-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-The-Reef-28-Hotel-Spa-Luxury-Adults-Only-All-Suites.h18722766.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/the-reef-28/main.webp", "alt": "The Reef 28 Hotel & Spa: view of the resort", "credit": "Photo: The Reef 28 Hotel & Spa"}]
 ---

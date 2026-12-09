@@ -57,7 +57,7 @@ export function beachType(area: string, loc?: LatLng): { label: string; note: st
 /** Nearest beach on the official seaweed report, if one is close enough. */
 export function seaweedNear(loc?: LatLng) {
   if (!loc) return null;
-  const near = BEACHES.filter((b) => b.at)
+  const near = BEACHES.filter((b) => b.at && b.level !== 'pending')
     .map((b) => ({ b, d: km(loc, { lat: b.at![0], lng: b.at![1] }) }))
     .sort((a, b) => a.d - b.d)[0];
   if (!near || near.d > 8) return null;
