@@ -37,13 +37,6 @@ export const BEACHES: Beach[] = [
   { area: 'Cancún', name: 'Playa Delfines', level: 'low', at: [21.06, -86.78] },
   { area: 'Cancún', name: 'Playa Coral', level: 'moderate', at: [21.044, -86.7845] },
   { area: 'Cancún', name: 'Punta Nizuc', level: 'low', at: [21.034, -86.779] },
-  { area: 'Cancún', name: 'Puerto Juárez', level: 'pending', at: [21.181, -86.805] },
-  { area: 'Cancún', name: 'Playa del Niño', level: 'pending', at: [21.207, -86.809] },
-  // Costa Mujeres (mainland north of Cancún)
-  { area: 'Costa Mujeres', name: 'Punta Sam', level: 'pending', at: [21.2246, -86.8039] },
-  { area: 'Costa Mujeres', name: 'Playa Mujeres', level: 'pending', at: [21.2523, -86.806] },
-  { area: 'Costa Mujeres', name: 'Costa Mujeres', level: 'pending', at: [21.2818, -86.801] },
-  { area: 'Costa Mujeres', name: 'Isla Blanca', level: 'pending', at: [21.3744, -86.7929] },
   // Isla Mujeres
   { area: 'Isla Mujeres', name: 'Playa Norte', level: 'low', at: [21.262, -86.751] },
   { area: 'Isla Mujeres', name: 'Playa Centro', level: 'low', at: [21.256, -86.746] },
@@ -62,14 +55,6 @@ export const BEACHES: Beach[] = [
   { area: 'Playa del Carmen', name: 'Playa Mamitas', level: 'low', at: [20.634, -87.065] },
   { area: 'Playa del Carmen', name: 'Playacar Fase 1', level: 'low', at: [20.616, -87.076] },
   { area: 'Playa del Carmen', name: 'Playacar Fase 2', level: 'low', at: [20.602, -87.086] },
-  { area: 'Playa del Carmen', name: 'Punta Maroma', level: 'pending', at: [20.7375, -86.9672] },
-  // Riviera Maya (between Playa and Tulum)
-  { area: 'Riviera Maya', name: 'Paamul', level: 'pending', at: [20.5229, -87.1923] },
-  { area: 'Riviera Maya', name: 'Puerto Aventuras', level: 'pending', at: [20.497, -87.226] },
-  { area: 'Riviera Maya', name: 'Xpu-Ha', level: 'pending', at: [20.4754, -87.2556] },
-  { area: 'Riviera Maya', name: 'Akumal', level: 'pending', at: [20.3955, -87.314] },
-  { area: 'Riviera Maya', name: 'Xcacel', level: 'pending', at: [20.3376, -87.3484] },
-  { area: 'Riviera Maya', name: 'Tankah', level: 'pending', at: [20.2665, -87.389] },
   // Cozumel
   { area: 'Cozumel', name: 'Punta Molas', level: 'low', at: [20.591, -86.734] },
   { area: 'Cozumel', name: 'Playa Xhanan', level: 'low' },

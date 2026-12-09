@@ -422,7 +422,7 @@ Done (Dec 2026): Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran
 ## Nightly seaweed map refresh
 
 1. Search the news for the latest SEMA Quintana Roo "Semáforo del Sargazo" (zona norte y sur). Use only reports that name beaches and levels.
-2. If it is newer than `REPORT.date` in `src/data/sargassum.ts`, update `REPORT` (date and counts) and each beach's `level`. Beaches with `level: 'pending'` (Costa Mujeres, Puerto Juárez, Playa del Niño, Punta Maroma, Paamul, Puerto Aventuras, Xpu-Ha, Akumal, Xcacel, Tankah) are on the official map but we have no level yet: set their level as soon as a report names them, and keep them 'pending' otherwise. Never guess a level; keep the old one if a beach is not named, and do not add pins without a known location.
+2. If it is newer than `REPORT.date` in `src/data/sargassum.ts`, update `REPORT` (date and counts) and each beach's `level`. Only list beaches the latest report actually names with a level. If a report names a beach that is not on the map yet (for example Costa Mujeres, Playa Mujeres, Puerto Aventuras, Xpu-Ha, Akumal, Xcacel, Tankah), add it then with its level and an approximate pin (look the spot up on OpenStreetMap). Never add a beach without a level. Never guess a level; keep the old one if a beach is not named, and do not add pins without a known location.
 3. Build, then commit and push it to `main` with the hotel batch (published automatically), and mention the new report date in the nightly message.
 
 ## Nightly beach cam check
