@@ -414,6 +414,10 @@ For each cenote, in order from the list below (skip any already in the folder):
 6. Set `area`, `type`, `goodFor`, `facilities`, `combine` (nearby cenotes already on the site) and `relatedTours` (existing tour slugs only).
 7. Build, open /cenotes and the new pages at 390 px, then push to main. Note the cenotes added in the nightly report.
 
+### Cenote enrichment (5 existing cenotes per night, after any new ones)
+Done Dec 2026: Ik Kil, Dos Ojos, Selvatica, Chaak Tun, Kantun Chi, Yal-Ku. Then go by review count (most reviewed first).
+For each: find its official website (`officialUrl`) and fill `facts` (size, depth, water, ages, rules, where; each with its source), `activities` (from the official site or listings) and `packages` (ticket options; a price only with its source and month). Use the official site first, then well-known guides (México Desconocido, AAA, Showcaves) and ticket listings (Expedia, Civitatis), always named in `source`. Never guess a number. Add each page used to `sources`.
+
 ### Cenote list (in order)
 Done (Dec 2026): El Pit, Corazón, Sac Actun, Chaak Tun, Tamcach-Ha & Choo-Ha, Multum-Ha, Casa Tortuga, Xux Ha, Tankah Park (rows 21, 22 and 24–30 added 2026-12-08: all pins approximate, no photos because Wikimedia Commons pages could not be opened; Choo-Ha has Commons photos to add later; row 23 Homún/Cuzamá skipped: no Mérida-side area in the cenote schema yet; Labnaha left out: recent reviews say visitors are sent to Casa Tortuga instead; Xcacelito left out: reported permanently closed), Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha, Cristal & Escondido, Nicte-Ha, Taak Bi Ha, Yal-Ku, Saamal, X'Canché, Xcajum, Yokdzonot, Hubiku (rows 11–19 added 2026-12-05: pins approximate, no photos yet; row 20 Bacalar skipped: no Bacalar area in the cenote schema yet) (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
 
