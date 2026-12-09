@@ -57,11 +57,12 @@ The nightly scheduled task writes **one guide per night**. Each guide goes to it
 | 12 | best-time-to-visit-cancun | best time to visit cancun | seasons |
 | 13 | cancun-hurricane-season | cancun hurricane season | seasons |
 | 14 | chichen-itza-from-cancun | chichen itza from cancun | day-trips |
+| 14a | mexico-hotels-birth-certificate-kids | do i need a birth certificate for my child in mexico hotels | planning |
+| 14b | cancun-tourist-tax-visitax | cancun tourist tax visitax | arrival |
 | 15 | isla-mujeres-from-cancun | isla mujeres day trip from cancun | day-trips |
 | 16 | xcaret-vs-xel-ha-vs-xplor | xcaret vs xel ha vs xplor | day-trips |
 | 17 | cenotes-near-cancun | best cenotes near cancun | day-trips |
 | 18 | whale-shark-season-cancun | whale shark season cancun | seasons |
-| 19 | cancun-tourist-tax-visitax | cancun tourist tax visitax | arrival |
 | 20 | uber-and-taxis-in-cancun | is there uber in cancun | arrival |
 | 21 | can-you-drink-the-water-in-cancun | can you drink the water in cancun | safety |
 | 22 | cancun-airport-timeshare-scam | cancun airport timeshare scam | safety |
@@ -73,6 +74,19 @@ The nightly scheduled task writes **one guide per night**. Each guide goes to it
 | 28 | holbox-from-cancun | holbox from cancun | day-trips |
 | 29 | cozumel-from-cancun | cozumel day trip from cancun | day-trips |
 | 30 | cancun-weather-by-month | cancun weather by month | seasons |
+
+### Next 2 guides (Esteban asked Dec 9, 2026): do 14a and 14b tonight, one after the other, both on their own guia/ branch for his OK
+
+**14a: New Mexico rule: hotels can ask for your child's birth certificate.** Many travelers in Facebook groups say they haven't heard of it, so lead with "check this before you fly".
+- Facts to verify again and cite: the decree published in the Diario Oficial on Nov 13, 2026 amended Article 58 of the Ley General de Turismo (new sections X Bis and X Ter); in force Nov 14, 2026; applies to all tourism providers in Mexico (hotels, rentals, tours); providers must ask for documents proving the relationship, parental authority, guardianship or custody, and can refuse service if missing. The Government of Canada added it to its Mexico travel advice on Nov 18, 2026.
+- Real hotel examples (cite each): Hard Rock Hotel Cancún (PAM Hotels) policy page; Hotel NYX Cancún and Hotel Xcaret México (a parents' letter alone is not enough) as reported by Travel Noire.
+- A checklist by situation: both parents; one parent (child's birth certificate + consent letter from the other parent + copy of their ID); grandparents or other relatives; different surnames; Mexican kids (acta de nacimiento + CURP). Tell readers to email their hotel before the trip and ask what they accept.
+- Sources to start from: travelmarketreport.com (Nov 16, 2026), travelnoire.com/mexico-hotel-check-in-law-grandparents, visasnews.com, hotel.hardrock.com/cancun/the-code-ecpat.aspx, travelerstoday.com (Nov 20, 2026). Link /cancun-with-kids style pages and /tools/hotel-match.
+
+**14b: Visitax, the Quintana Roo tourist fee.** Esteban's angle: it's unpopular, has caused bad reviews and overcharging, and the governor has talked about changes. Write it honestly:
+- Facts to verify again and cite: a state fee under the Quintana Roo Ley de Derechos (Art. 51-Octies) since 2021; the official portal (visitax.gob.mx) calls it mandatory for foreign visitors; amount about 293 MXN in late 2026 (check the portal the night you write it); in Nov 2026 Gov. Mara Lezama said in-person collection at Cancún airport should be removed and moved online ("lo que genera una mala experiencia, hay que quitarlo"), but that is a change in HOW it's collected, not the end of the fee; in Dec 2025 the plan to make hotels collect it was dropped; copycat sites and airport intermediaries have charged more than the official rate.
+- DO NOT write that visitors don't have to pay it, that it's a scam, or that nobody can make you pay: the law says it is mandatory and we can't promise readers there's no consequence. DO say clearly: only pay on the official site, never at a random booth or link, keep the QR/receipt, it is not part of your flight or hotel price, and the state itself says it's changing how it's collected. Add an "Update" line to change when the governor's announcement becomes official.
+- Sources to start from: paxnews.com (Visitax collection moving online), grupoanimal.mx (Nov 13, 2026), travelmarketreport.com (calls for elimination), deeparrival.com (overcharges), rivieramayanews.mx (hotel collection dropped).
 
 When the list runs out, pick the next question tourists search that no guide answers yet. Check Google's "People also ask" and autocomplete for "cancun …", and add the row here in the same commit.
 
@@ -173,6 +187,8 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 44h | ⭐⭐ Magic Blue (searched 3 times; find the exact hotel, likely Playa del Carmen, and confirm it exists before adding) | playa-del-carmen |  ✅ added as `magic-blue-spa-boutique-hotel` |
 | 44i | ⭐⭐ "Riu Ventura" (searched twice; confirm the real hotel name before adding, skip if no such hotel) | ? |  ✅ added as `riu-ventura` (real hotel, opened Dec 2025, Km 17; pin estimated) |
 | 44j | ⭐⭐ "Ocean Allure" (searched once; confirm the real hotel name, maybe an Ocean by H10 hotel, skip if unsure) | ? |  ✅ added as `ocean-allure-costa-mujeres` (ex Ocean Azure, H10; pin estimated: check it) |
+| 44k | ⭐⭐ Akuazul (Isla Mujeres area hotel, searched Dec 2026; confirm name and location) | isla-mujeres |  |
+| 44l | ⭐⭐ Playacar Palace (Playa del Carmen, searched Dec 2026) | playa-del-carmen |  |
 | 45 | ⭐ Grand Hyatt Playa del Carmen | playa-del-carmen | ✅ added as `devossion-by-live-aqua-playa-del-carmen` (renamed Devossion by Live Aqua, Oct 2025) |
 | 46 | ⭐ Paradisus Playa del Carmen | playa-del-carmen | ✅ added as `paradisus-playa-del-carmen` |
 | 47 | ⭐ Thompson Playa del Carmen | playa-del-carmen | ✅ added as `hyatt-centric-playa-del-carmen` (renamed Hyatt Centric, 2024) |

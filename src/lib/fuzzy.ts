@@ -34,12 +34,19 @@ export function wordMatches(word: string, text: string): boolean {
   return text.split(' ').some((t) => ok(word, t) || (t.length > word.length && ok(word, t.slice(0, word.length))));
 }
 
-/** Every typed word matches somewhere in the text. */
+/** Every typed word matches somewhere in the text. If that fails, generic words people add
+ * ("complex", "resort", "playa", "all inclusive"…) are ignored, so "Iberostar playa Pariso complex"
+ * still finds the Iberostar Paraíso hotels. At least one meaningful word must remain. */
 export function fuzzyMatch(query: string, text: string): boolean {
   const words = norm(query).split(' ').filter(Boolean);
   const t = norm(text);
-  return words.every((w) => wordMatches(w, t));
+  if (words.every((w) => wordMatches(w, t))) return true;
+  const core = words.filter((w) => !FILLER.has(w) && !SOFT.has(w));
+  return core.length > 0 && core.length < words.length && core.every((w) => wordMatches(w, t));
 }
+
+// Extra generic words that only count when the strict match fails.
+const SOFT = new Set(['complex', 'complejo', 'hotels', 'suites', 'suite', 'resorts', 'villas', 'club', 'grand', 'royal', 'ai']);
 
 // Words that don't help tell hotels apart.
 const FILLER = new Set(['hotel', 'hotels', 'resort', 'resorts', 'and', 'spa', 'the', 'by', 'all', 'inclusive', 'adults', 'only', 'cancun', 'beach', 'riviera', 'maya', 'playa', 'del', 'carmen', 'de', 'la', 'el', 'en', 'in', 'at', 'a', 'is', 'it', 'good', 'how', 'what', 'about', 'review', 'reviews', 'tell', 'me', 'any', 'worth']);
