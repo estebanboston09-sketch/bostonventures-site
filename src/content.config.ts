@@ -141,6 +141,11 @@ const cenotes = defineCollection({
     combine: z.array(z.string()).default([]), // other cenote slugs commonly paired
     relatedTours: z.array(z.string()).default([]),
     photo: z.object({ src: z.string(), alt: z.string(), credit: z.string(), creditUrl: z.string().url().optional() }).optional(),
+    officialUrl: z.string().url().optional(),   // the cenote's own website or official page
+    facts: z.array(z.object({ label: z.string(), value: z.string(), source: z.string() })).default([]), // depth, water temp, size… only when a source says it
+    activities: z.array(z.string()).default([]),  // what you can do there, from the official site
+    packages: z.array(z.object({ name: z.string(), text: z.string(), price: z.string().optional(), source: z.string() })).default([]),
+    gallery: z.array(z.object({ src: z.string(), alt: z.string(), credit: z.string() })).default([]),
     basedOn: z.string(),
     sources: z.array(z.object({ title: z.string(), url: z.string().url() })).min(1),
     updated: z.string(),

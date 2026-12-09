@@ -4,7 +4,8 @@ import 'leaflet/dist/leaflet.css';
 import { allCenotes, nearby, CENOTE_RULES } from '../../lib/cenotes';
 import { CENOTE_AREAS, FACILITY_LABEL, GOOD_FOR_LABEL, TYPE_LABEL } from '../../data/cenoteAreas';
 import { TOURS } from '../../data/tours';
-import { tourPhoto } from '../../data/privateTours';
+import { tourPhoto, PRIVATE_TOURS } from '../../data/privateTours';
+import { AFFILIATE } from '../../lib/site';
 
 export async function getStaticPaths() {
   const all = await allCenotes();
@@ -19,6 +20,9 @@ const tours = d.relatedTours.map((s) => TOURS.find((t) => t.slug === s)).filter(
 const combine = d.combine.map((s) => all.find((x) => x.id === s)).filter(Boolean) as typeof all;
 const dir = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.name + ' cenote Mexico')}`;
 const year = new Date().getFullYear();
+const photos = [...(d.photo ? [d.photo] : []), ...d.gallery];
+const PRIVATE_FOR: Record<string, string> = { 'ik-kil': 'private-chichen-itza-cenote-ik-kil', xcanche: 'private-ek-balam-ruins', 'sac-actun': 'private-rio-secreto' };
+const privateTour = PRIVATE_FOR[c.id] ? PRIVATE_TOURS.find((t) => t.slug === PRIVATE_FOR[c.id]) : undefined;
 const faq = [
   d.fee && { q: `How much does ${d.name} cost?`, a: `${d.fee.text}. ${d.fee.source}. Prices change often, so bring a little extra in pesos.` },
   d.hours && { q: `What time does ${d.name} open?`, a: `${d.hours.text} (${d.hours.source}).` },
@@ -51,6 +55,16 @@ const desc = `${d.short} Price visitors paid, hours, what people love and compla
 
   <div class="wrap mt-8 grid gap-10 lg:grid-cols-[1fr_340px]">
     <div class="min-w-0">
+      {photos.length > 0 && (
+        <div class="mb-8">
+          <button type="button" class="group relative block w-full overflow-hidden rounded-2xl bg-navy" data-zoom="0" aria-label={`See the photo of ${d.name} full size`}>
+            <img src={photos[0].src} alt={photos[0].alt} class="max-h-[70vh] w-full object-cover transition duration-500 group-hover:scale-[1.02]" />
+            <span class="absolute bottom-3 right-3 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-navy shadow">🔍 Tap to enlarge{photos.length > 1 ? ` · ${photos.length} photos` : ''}</span>
+          </button>
+          {photos.length > 1 && <div class="mt-2 flex gap-2 overflow-x-auto">{photos.slice(1).map((ph, i) => <button type="button" data-zoom={i + 1} class="shrink-0 overflow-hidden rounded-lg"><img src={ph.src} alt={ph.alt} loading="lazy" class="h-20 w-28 object-cover" /></button>)}</div>}
+          <p class="mt-1 text-xs text-ink/50">{photos[0].creditUrl ? <a href={photos[0].creditUrl} target="_blank" rel="noopener" class="underline">{photos[0].credit}</a> : photos[0].credit}</p>
+        </div>
+      )}
       <div class="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <div class="rounded-xl bg-sand p-3"><p class="text-xs font-semibold uppercase text-ink/55">Type</p><p class="font-bold text-navy">{TYPE_LABEL[d.type].label}</p></div>
         <div class="rounded-xl bg-sand p-3"><p class="text-xs font-semibold uppercase text-ink/55">Entry</p><p class="font-bold text-navy">{d.fee ? d.fee.text.split(';')[0].split(',')[0].split('(')[0] : 'Not confirmed'}</p></div>
@@ -64,6 +78,14 @@ const desc = `${d.short} Price visitors paid, hours, what people love and compla
       {d.jump && <p class="mt-3 text-sm"><b class="text-navy">Jumping:</b> {d.jump}</p>}
       {d.fee && <p class="mt-3 rounded-xl border border-navy/10 p-4 text-sm"><b class="text-navy">💵 Price:</b> {d.fee.text}. <span class="text-ink/60">{d.fee.source}.</span></p>}
       {d.hours && <p class="mt-2 text-sm text-ink/70"><b class="text-navy">🕘 Hours:</b> {d.hours.text} <span class="text-ink/50">({d.hours.source})</span></p>}
+
+      {(d.facts.length > 0 || d.activities.length > 0 || d.packages.length > 0) && <>
+        <h2 class="mt-10 text-2xl font-bold text-navy">Know before you go</h2>
+        {d.facts.length > 0 && <dl class="mt-3 grid gap-2 sm:grid-cols-2">{d.facts.map((f) => <div class="rounded-xl bg-sand p-3"><dt class="text-xs font-semibold uppercase text-ink/55">{f.label}</dt><dd class="font-semibold text-navy">{f.value}</dd><dd class="text-xs text-ink/50">{f.source}</dd></div>)}</dl>}
+        {d.activities.length > 0 && <><h3 class="mt-5 font-bold text-navy">What you can do there</h3><ul class="mt-2 grid gap-1.5 sm:grid-cols-2">{d.activities.map((a) => <li class="flex gap-2"><span class="text-[#00aa6c]">✓</span>{a}</li>)}</ul></>}
+        {d.packages.length > 0 && <><h3 class="mt-5 font-bold text-navy">Tickets and packages</h3><div class="mt-2 space-y-2">{d.packages.map((k) => <div class="rounded-xl border border-navy/10 p-3"><p class="font-semibold text-navy">{k.name}{k.price && <span class="ml-2 text-sm font-bold text-[#00794d]">{k.price}</span>}</p><p class="text-sm text-ink/75">{k.text}</p><p class="text-xs text-ink/50">{k.source}</p></div>)}</div></>}
+        {d.officialUrl && <p class="mt-4 text-sm"><a href={d.officialUrl} target="_blank" rel="noopener" class="font-semibold text-navy underline">Official website ↗</a></p>}
+      </>}
 
       {(d.love.length > 0 || d.complaints.length > 0) && <>
         <h2 class="mt-10 text-2xl font-bold text-navy">What visitors say</h2>
@@ -86,6 +108,14 @@ const desc = `${d.short} Price visitors paid, hours, what people love and compla
       <div id="c-map" class="mt-4 h-72 overflow-hidden rounded-2xl ring-1 ring-navy/10" data-lat={d.location.lat} data-lng={d.location.lng} data-name={d.name}></div>
       <p class="mt-2 text-xs text-ink/50">{d.location.approx ? 'Approximate location. ' : ''}<a href={dir} target="_blank" rel="noopener" class="font-semibold text-navy underline" data-track="cenote_directions">Open in Google Maps for directions</a>. Map data © OpenStreetMap contributors.</p>
       <a href={`/tools/fair-prices`} class="mt-3 inline-block text-sm font-semibold text-navy underline">Is your taxi or transfer quote fair? Check airport and transport prices →</a>
+      <div class="mt-5 rounded-2xl bg-navy p-5 text-white">
+        <p class="text-lg font-bold">🚐 Need a ride to {d.name.replace(/ \(.*\)$/, '')}?</p>
+        <p class="mt-1 text-sm text-white/80">Private transportation with your own driver from your hotel. It waits while you swim, so you don't depend on taxis or colectivos on the way back. This is the company I use for transfers and tours.</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <a href={AFFILIATE.transfers.url} target="_blank" rel="noopener sponsored" class="btn-sun" data-track="cenote_transfer_click" data-cenote={c.id}>Book private transportation →</a>
+          {privateTour && <a href={privateTour.url} target="_blank" rel="noopener sponsored" class="btn-ghost !border-white/40 !text-white" data-track="cenote_private_tour_click" data-cenote={c.id}>{privateTour.name} →</a>}
+        </div>
+      </div>
 
       <h2 class="mt-10 text-2xl font-bold text-navy">Cenote rules</h2>
       <ul class="mt-3 space-y-1.5 text-sm">{CENOTE_RULES.map((x) => <li class="flex gap-2"><span class="text-[#00aa6c]">✓</span>{x}</li>)}</ul>
@@ -97,6 +127,7 @@ const desc = `${d.short} Price visitors paid, hours, what people love and compla
     </div>
 
     <aside class="space-y-6">
+      <a href={AFFILIATE.transfers.url} target="_blank" rel="noopener sponsored" class="flex items-center gap-3 rounded-2xl bg-sun p-4 font-bold text-navy shadow-sm" data-track="cenote_transfer_click" data-cenote={c.id}><span class="text-2xl" aria-hidden="true">🚐</span><span>Want a ride there?<br /><span class="text-sm font-semibold">Book private transportation →</span></span></a>
       {combine.length > 0 && <div class="card p-5">
         <p class="font-bold text-navy">Pair it with</p>
         <ul class="mt-2 space-y-2 text-sm">{combine.map((x) => <li><a href={`/cenotes/${x.id}`} class="font-semibold text-navy underline">{x.data.name}</a><br /><span class="text-ink/60">{x.data.short}</span></li>)}</ul>
@@ -114,8 +145,27 @@ const desc = `${d.short} Price visitors paid, hours, what people love and compla
       <a href="/tools/cenote-finder" class="block rounded-2xl bg-navy p-5 text-white" data-track="cenote_to_finder"><p class="font-bold text-sun">Not sure this is the one?</p><p class="mt-1 text-sm text-white/80">Answer 5 quick questions and get the cenotes that fit you →</p></a>
     </aside>
   </div>
+  <dialog id="lb" class="m-auto max-h-[95vh] max-w-[95vw] bg-transparent p-0 backdrop:bg-black/85">
+    <div class="relative">
+      <img id="lb-img" src="" alt="" class="max-h-[88vh] max-w-[95vw] rounded-lg object-contain" />
+      <button type="button" id="lb-close" class="absolute right-2 top-2 grid h-10 w-10 place-items-center rounded-full bg-white text-xl font-bold text-navy" aria-label="Close">×</button>
+      {photos.length > 1 && <><button type="button" id="lb-prev" class="absolute left-2 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-white/90 text-xl text-navy" aria-label="Previous photo">‹</button><button type="button" id="lb-next" class="absolute right-2 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full bg-white/90 text-xl text-navy" aria-label="Next photo">›</button></>}
+      <p id="lb-cap" class="mt-2 text-center text-sm text-white/80"></p>
+    </div>
+  </dialog>
+  <script id="lb-data" type="application/json" set:html={JSON.stringify(photos.map((p) => ({ src: p.src, alt: p.alt, credit: p.credit })))} />
 </Base>
 <script>
+  const lbPhotos: { src: string; alt: string; credit: string }[] = JSON.parse(document.getElementById('lb-data')?.textContent || '[]');
+  const lb = document.getElementById('lb') as HTMLDialogElement;
+  let lbI = 0;
+  const lbShow = (i: number) => { lbI = (i + lbPhotos.length) % lbPhotos.length; const p = lbPhotos[lbI]; (document.getElementById('lb-img') as HTMLImageElement).src = p.src; (document.getElementById('lb-img') as HTMLImageElement).alt = p.alt; document.getElementById('lb-cap')!.textContent = `${p.alt} · ${p.credit}`; };
+  document.querySelectorAll<HTMLElement>('[data-zoom]').forEach((b) => b.addEventListener('click', () => { lbShow(Number(b.dataset.zoom)); lb.showModal(); (window as any).posthog?.capture('cenote_photo_zoom', { cenote: location.pathname }); }));
+  document.getElementById('lb-close')?.addEventListener('click', () => lb.close());
+  document.getElementById('lb-prev')?.addEventListener('click', () => lbShow(lbI - 1));
+  document.getElementById('lb-next')?.addEventListener('click', () => lbShow(lbI + 1));
+  lb?.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+  document.addEventListener('keydown', (e) => { if (!lb?.open) return; if (e.key === 'ArrowRight') lbShow(lbI + 1); if (e.key === 'ArrowLeft') lbShow(lbI - 1); });
   import L from 'leaflet';
   const el = document.getElementById('c-map')!;
   const lat = Number(el.dataset.lat), lng = Number(el.dataset.lng);
