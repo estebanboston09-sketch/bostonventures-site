@@ -1,0 +1,28 @@
+---
+name: "City Express by Marriott Cancun"
+aliases: ["City Express Cancún", "City Express Cancun Nichupté", "Hotel City Express Cancún Centro"]
+brand: "Marriott (City Express)"
+area: "downtown"
+address: "Av. Nichupté, Supermanzana 8, Mz 1, Lt 4, Col. Centro, 77500 Cancún, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+rooms: 128
+airportMinutes: 24
+priceLevel: 1
+bestFor: ["budget"]
+highlights: ["Budget Marriott next to Plaza Las Américas mall", "Free hot breakfast", "Outdoor pool and gym", "Free parking"]
+goodToKnow: ["Downtown, not on the beach: buses to the Hotel Zone run nearby", "Reviews are mixed: rooms are dated and some guests mention a musty smell", "Marriott's page lists a free local shuttle but also says there's no shuttle, and reviewers say it's unreliable: don't count on it", "City tax about MXN 85 per room per night, paid at the hotel (Expedia)"]
+location: {"lat": 21.144, "lng": -86.8245}
+about: "A no-frills business and budget hotel on Avenida Nichupté in downtown Cancún, right beside the Plaza Las Américas shopping mall. It has 128 simple rooms, a small outdoor pool, a gym and a free hot breakfast. It's handy for a cheap night near shops, restaurants and the buses to the Hotel Zone, but it's an older property and reviews are mixed."
+amenities: ["Free hot breakfast", "Outdoor pool", "Gym", "Free parking", "Free Wi-Fi", "Business center"]
+dining: [{"name": "Breakfast restaurant", "type": "Free full American breakfast, weekdays 6–10:30 am, weekends 7–11 am (Marriott)", "note": "Cooked to order and buffet items"}]
+practical: [{"label": "Check-in / out", "value": "3 pm / 1 pm (Marriott)"}, {"label": "Minimum check-in age", "value": "18"}, {"label": "Parking", "value": "Free on-site parking (limited spaces, Expedia)"}, {"label": "Pets", "value": "Not allowed; service animals welcome"}, {"label": "City tax", "value": "About MXN 85.40 per room per night, paid at the hotel (Expedia)"}, {"label": "Payment", "value": "Expedia says cash is not accepted"}, {"label": "Pool hours", "value": "8 am–8 pm; children under 12 need an adult (Expedia)"}, {"label": "Wi-Fi", "value": "Free"}]
+travelers: {"summary": "Guests like the friendly reception staff, the cooked-to-order breakfast, the location next to Plaza Las Américas and the low price. The complaints are about dated rooms that need maintenance, musty or humid smells, uneven cleaning, a crowded breakfast room, noise on the lower floors and a shuttle that often doesn't show up.", "praise": ["Friendly reception staff", "Free breakfast, with dishes made to order", "Next to Plaza Las Américas, shops, restaurants and buses", "Good value for the price"], "complaints": ["Dated rooms and maintenance problems", "Musty or humid smell in some rooms", "Crowded breakfast area with waits", "Unreliable or refused shuttle"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d559588-Reviews-City_Express_by_Marriott_Cancun-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.co.uk/Cancun-Hotels-City-Express-Cancun.h1199347.Hotel-Information"}]}
+extras: {"rooms": ["128 rooms (TripAdvisor, Expedia)", "Room with 2 double beds (sleeps 4), room with 1 queen bed, and a suite with queen bed and sofa bed (Expedia)", "Only the suite has a mini fridge, guests say; standard rooms have no fridge or microwave"], "accessibility": ["Elevators, accessible parking and pool entrance, mobility-accessible rooms with grab rails (Marriott)"], "warnings": ["Older property; reviewers mention maintenance and smells", "Shuttle information is contradictory and guests report it unreliable", "Cash not accepted, per Expedia"], "pools": ["One small outdoor pool with loungers and umbrellas, 8 am–8 pm (Expedia)"], "activities": ["Gym, 6 am–10 pm (Marriott)"], "wifi": "Free Wi-Fi and wired internet in rooms; guests don't report problems.", "beachReality": ["No beach: the Hotel Zone beaches are a bus or taxi ride away"], "walkable": ["Plaza Las Américas mall, about a minute's walk", "Restaurants such as Bandoneón, Toks and Starbucks within about 5 minutes", "Malecón Tajamar and Nichupté Lagoon, about 11 minutes on foot (Expedia)", "Royal Yak and Dubai Palace casinos"], "avoidRooms": ["Lower floors, which guests say are noisier"], "built": "Built 2005 (Expedia)"}
+ratings: [{"site": "TripAdvisor", "score": 3.3, "outOf": 5, "count": 577, "rank": "#139 of 252 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d559588-Reviews-City_Express_by_Marriott_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 7.6, "outOf": 10, "count": 1001, "url": "https://www.expedia.co.uk/Cancun-Hotels-City-Express-Cancun.h1199347.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+officialUrl: "https://www.marriott.com/en-us/hotels/cunxc-city-express-cancun/overview"
+sources: [{"url": "https://www.marriott.com/en-us/hotels/cunxc-city-express-cancun/overview", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d559588-Reviews-City_Express_by_Marriott_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Cancun-Hotels-City-Express-Cancun.h1199347.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "https://cache.marriott.com/is/image/marriotts7prod/xe-cunxc-swimming-pool-42701-49517:Wide-Hor?wid=1318&fit=constrain", "alt": "City Express by Marriott Cancun: official photo", "credit": "Photo: City Express by Marriott Cancun", "creditUrl": "https://www.marriott.com/en-us/hotels/cunxc-city-express-cancun/overview"}]
+---

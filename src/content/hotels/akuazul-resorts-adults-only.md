@@ -1,0 +1,26 @@
+---
+name: "Akuazul Resorts Adults Only"
+aliases: ["Akuazul", "Akuazul Cancún", "Akuazul Resorts", "Akuazul Resorts Adults Only Clothing Optional"]
+area: "hotel-zone"
+address: "Blvd. Kukulcán Km 23.5, Zona Hotelera, 77500 Cancún, Quintana Roo"
+allInclusive: false
+adultsOnly: true
+rooms: 43
+priceLevel: 2
+airportMinutes: 11
+restaurants: 1
+bestFor: ["adults-only", "couples", "quiet"]
+highlights: ["Small adults-only hotel (18+) of 43 rooms, opened in 2022", "Two outdoor pools, with swim-up access from some rooms", "Close to the airport: about 11 minutes by car (Expedia)", "Room-only rates: you pay for meals separately"]
+goodToKnow: ["Not all-inclusive: breakfast and meals cost extra", "Not directly on a swimming beach: guests say the beach is a 15–20 minute walk and some found it hard to reach", "No official hotel website found; facts here come from Expedia and Hotels.com listings", "No children, cribs or extra beds; no pets or service animals (Hotels.com)", "Some visitors search for it as an Isla Mujeres hotel, but it is in Cancún's southern Hotel Zone, at Km 23.5"]
+location: {"lat": 21.031, "lng": -86.79}
+about: "A small, modern adults-only hotel at Km 23.5 of Kukulcán Boulevard, at the quiet southern end of Cancún's Hotel Zone, close to the airport. It opened in 2022 with 43 rooms in a six-floor building, two pools, poolside bars and one restaurant. It sells room-only rates, so it suits couples who want a calm, affordable base rather than an all-inclusive beach resort."
+amenities: ["Adults only (18+)", "2 outdoor pools", "Swim-up rooms", "2 poolside bars", "Restaurant and snack bar", "Free Wi-Fi", "Elevator"]
+dining: [{"name": "Yum Kaax", "type": "On-site restaurant; cooked-to-order breakfast 9 am–12 pm", "note": "Extra cost"}, {"name": "Snack bar / deli", "type": "Light meals by the pool"}, {"name": "Poolside bars (2)", "type": "Drinks by the pools"}]
+practical: [{"label": "Check-in / out", "value": "3 pm (until midnight) / 12 pm"}, {"label": "Minimum age", "value": "18 for all guests"}, {"label": "Breakfast", "value": "Not included; roughly MXN 180–500 per person (Hotels.com)"}, {"label": "Deposit", "value": "Card or cash deposit for incidentals and photo ID at check-in"}, {"label": "Parking", "value": "On site, limited"}, {"label": "Pets", "value": "Not allowed, including service animals"}, {"label": "Wi-Fi", "value": "Free in rooms and some common areas"}]
+travelers: {"summary": "Guests like the calm adults-only feel, the friendly staff, clean and comfortable rooms and the pool area, and many see it as good value for a short stay near the airport. The main complaints are that meals cost extra, the beach is not right outside, and parts of the property look worn or under repair.", "praise": ["Quiet, relaxed adults-only atmosphere", "Friendly, attentive staff", "Clean, comfortable rooms with modern decor", "Pleasant pools, including swim-up rooms", "Good value for a short stay"], "complaints": ["Breakfast and meals cost extra, and breakfast is small", "Beach is a walk away and some found it dirty or hard to reach", "Wear, maintenance issues and ongoing works in some areas", "Late-night pool noise and limited parking"], "basedOn": "Hotels.com and Expedia reviews, read Dec 2026", "links": [{"name": "Hotels.com", "url": "https://ca.hotels.com/ho3262544000/akuazul-resorts-adults-only-cancun-mexico/"}, {"name": "Expedia", "url": "https://www.expedia.com/es/Cancun-Hoteles-Akuazul-Resorts-Adults-Only.h101923250.Informacion-Hotel"}]}
+extras: {"rooms": ["43 rooms over 6 floors in one building (Hotels.com)", "Luxury rooms of about 344 sq ft with a king, queen or two twin beds (Expedia)", "Room choices: pool access (swim-up), partial ocean view or sea view", "Balcony or patio, 50-inch smart TV, coffee maker and safe"], "kids": ["Adults only: no guests under 18, no cribs or extra beds"], "extraCosts": ["Breakfast and other meals", "Extra-person charge may apply"], "warnings": ["No official website found: book through a big booking site and check what your rate includes", "Not all-inclusive", "Beach access is not direct"], "pools": ["2 outdoor pools; some rooms open straight onto the pool (Hotels.com)"], "wifi": "Free in rooms (listed at 50+ Mbps) and some common areas.", "beachReality": ["Not a beachfront hotel: guests say the nearest beach is about a 15–20 minute walk", "Some reviewers found the nearby beach dirty or hard to access"], "walkable": ["Edge of the national marine park around Punta Nizuc, about 0.4 mi (Expedia)", "Playa Coral area, about 16 minutes on foot (Expedia)"], "bestRooms": ["Rooms with pool access get the best guest scores on Expedia"], "built": "Opened 2022 (Expedia)"}
+ratings: [{"site": "Hotels.com", "score": 8.0, "outOf": 10, "count": 1504, "url": "https://ca.hotels.com/ho3262544000/akuazul-resorts-adults-only-cancun-mexico/", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://ca.hotels.com/ho3262544000/akuazul-resorts-adults-only-cancun-mexico/", "checked": "2026-12"}, {"url": "https://www.expedia.com/es/Cancun-Hoteles-Akuazul-Resorts-Adults-Only.h101923250.Informacion-Hotel", "checked": "2026-12"}, {"url": "https://honeymoons.com/?p=96713", "checked": "2026-12"}]
+---
