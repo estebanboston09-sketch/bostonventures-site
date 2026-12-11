@@ -1,6 +1,6 @@
 ---
 name: "SLS Playa Mujeres"
-aliases: ["SLS Playa Mujeres – ALL Inclusive Collection", "SLS Cancún"]
+aliases: ["SLS Playa Mujeres – ALL Inclusive Collection"]
 brand: "SLS"
 area: "costa-mujeres"
 address: "Paseo Mujeres, Manzana 1, Supermanzana 3, Playa Mujeres, 77400 Cancún, Quintana Roo"

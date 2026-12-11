@@ -14,10 +14,10 @@ export const LEVELS: Record<Level, { label: string; es: string; color: string; a
 };
 
 export const REPORT = {
-  date: '2026-12-03',
+  date: '2026-12-07',
   source: 'Semáforo del Sargazo, SEMA Quintana Roo (Red de Monitoreo del Sargazo)',
   officialUrl: 'https://www.facebook.com/search/top?q=Red%20de%20Monitoreo%20del%20Sargazo%20de%20Quintana%20Roo',
-  north: { total: 100, excessive: 0, abundant: 0, moderate: 1, low: 96, none: 3 },
+  north: { total: 100, excessive: 0, abundant: 1, moderate: 10, low: 86, none: 3 },
   south: { total: 40, excessive: 2, abundant: 1, moderate: 1, low: 34, none: 2 },
 };
 

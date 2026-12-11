@@ -1,0 +1,28 @@
+---
+name: "City Express Plus by Marriott Cancún Aeropuerto Riviera"
+aliases: ["City Express Plus Cancun Aeropuerto Riviera", "City Express Plus By Marriott Cancun Apto Riviera", "City Plus Cancún Aeropuerto Riviera", "City Express Plus Cancún Airport"]
+brand: "Marriott (City Express Plus)"
+area: "south-cancun"
+address: "Carr. Federal Cancún–Puerto Morelos, SM 47, Mz 01, Lote 1-22, 77506 Cancún, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 1
+rooms: 120
+restaurants: 1
+bestFor: ["budget"]
+highlights: ["Airport-area hotel on the Cancún–Puerto Morelos highway, 6.4 km from Cancún airport", "Free airport shuttle, booked ahead by WhatsApp", "Rooms with kitchenettes, an outdoor pool, gym and a Sky Bar", "Grand Outlet Riviera Maya mall about 5 minutes on foot"]
+goodToKnow: ["Book the shuttle in advance: reviewers say seats run out and same-day pickups are limited", "Breakfast: Marriott lists a free continental breakfast, while Expedia lists cooked breakfast at extra cost; check your rate", "No beach and little nearby except the outlet mall", "Several reviews mention worn rooms and patchy cleaning"]
+location: {"lat": 20.98751, "lng": -86.86202}
+about: "A larger City Express on the highway south of Cancún airport, across from the Grand Outlet Riviera Maya mall. Its 120 rooms have kitchenettes, and the hotel adds a pool, gym, café and rooftop-style Sky Bar, with a free shuttle to the terminals. It is meant for one-night stops around a flight, especially if you are heading south to Puerto Morelos or Playa del Carmen."
+amenities: ["Free airport shuttle", "Kitchenettes", "Outdoor pool", "Fitness centre", "Sky Bar", "Free parking", "Free Wi-Fi"]
+dining: [{"name": "Café Plus", "type": "Breakfast and meals"}, {"name": "Sky Bar", "type": "Bar"}]
+practical: [{"label": "Check-in / out", "value": "3 pm / 1 pm"}, {"label": "Minimum check-in age", "value": "18"}, {"label": "Airport shuttle", "value": "Free; request ahead by WhatsApp (+52 998 127 5469 or +52 998 109 7131)"}, {"label": "Breakfast", "value": "Weekdays 6–9 am, weekends 7–10 am"}, {"label": "Gym hours", "value": "6 am to 10 pm"}, {"label": "Parking", "value": "Free on site"}, {"label": "Pets", "value": "Not allowed; service animals welcome"}, {"label": "Wi-Fi", "value": "Free (100+ Mbps listed by Expedia)"}]
+travelers: {"summary": "Useful mainly for its location near the airport and the free shuttle. Guests like the friendly staff, comfortable beds and the outlet mall across the road. Many reviews, though, complain about cleanliness, worn rooms and pool furniture, and shuttles that were full or did not show up.", "praise": ["Close to the airport for early or late flights", "Free airport shuttle", "Friendly staff", "Outlet mall with food options across the road"], "complaints": ["Cleanliness problems in some rooms and bathrooms", "Worn rooms, hallways and pool loungers", "Shuttle seats limited and must be booked ahead", "Slow check-in and so-so breakfast"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g14977043-d15129485-Reviews-City_Express_Plus_by_Marriott_Cancun_Aeropuerto_Riviera-Benito_Juarez_Municipality_.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cancun-Hotels-City-Express-Plus-Cancun-Aeropuerto-Riviera.h29380440.Hotel-Information"}]}
+extras: {"rooms": ["Apartment-style rooms with kitchenettes", "Mobility-accessible rooms with roll-in showers"], "extraCosts": ["À la carte breakfast and dinner", "City tax paid at the hotel"], "accessibility": ["Elevators", "Accessible entrances to the pool, gym, meeting rooms and restaurant", "Roll-in showers in accessible rooms"], "warnings": ["Shuttle must be booked ahead; reviewers report full vans and a no-show"], "pools": ["One outdoor pool"], "activities": ["Fitness centre (6 am–10 pm)"], "wifi": "Free in rooms; Expedia lists 100+ Mbps.", "beachReality": ["No beach: it is on the highway near the airport"], "walkable": ["Grand Outlet Riviera Maya mall with food court (about 5 minutes on foot)"], "avoidRooms": ["Ask to move if your room smells damp: reviewers who did were given better rooms"]}
+ratings: [{"site": "TripAdvisor", "score": 3.1, "outOf": 5, "count": 142, "rank": "#2 of 3 hotels in Benito Juárez Municipality", "url": "https://www.tripadvisor.com/Hotel_Review-g14977043-d15129485-Reviews-City_Express_Plus_by_Marriott_Cancun_Aeropuerto_Riviera-Benito_Juarez_Municipality_.html", "checked": "Sep 2026"}, {"site": "Expedia", "score": 7.8, "outOf": 10, "count": 1010, "url": "https://www.expedia.com/Cancun-Hotels-City-Express-Plus-Cancun-Aeropuerto-Riviera.h29380440.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+officialUrl: "https://www.marriott.com/hotels/travel/cunpo/"
+sources: [{"url": "https://www.marriott.com/hotels/travel/cunpo/", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-City-Express-Plus-Cancun-Aeropuerto-Riviera.h29380440.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g14977043-d15129485-Reviews-City_Express_Plus_by_Marriott_Cancun_Aeropuerto_Riviera-Benito_Juarez_Municipality_.html", "checked": "2026-12"}]
+photos: [{"src": "https://marriott.scene7.com/is/image/marriotts7prod/xe-cunpo-cunpo-swimming-pool2-11720:Wide-Hor?wid=1318&fit=constrain", "alt": "City Express Plus by Marriott Cancún Aeropuerto Riviera: official photo", "credit": "Photo: City Express Plus by Marriott Cancún Aeropuerto Riviera", "creditUrl": "https://www.marriott.com/hotels/travel/cunpo/"}]
+---
