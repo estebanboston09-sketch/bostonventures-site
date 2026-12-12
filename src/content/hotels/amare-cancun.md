@@ -1,5 +1,6 @@
 ---
 name: "Amàre Cancún (formerly Breathless Cancún Soul)"
+aliases: ["Breathless Cancún Soul", "Breathless Cancun Soul"]
 brand: "Amàre / Curio Collection by Hilton"
 area: "hotel-zone"
 allInclusive: true

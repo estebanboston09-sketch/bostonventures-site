@@ -1,5 +1,6 @@
 ---
 name: "Hyatt Centric Playa del Carmen"
+aliases: ["Thompson Playa del Carmen"]
 brand: "Hyatt"
 area: "playa-del-carmen"
 allInclusive: false

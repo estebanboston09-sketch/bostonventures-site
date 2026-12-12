@@ -1,5 +1,6 @@
 ---
 name: "Devossion by Live Aqua Playa del Carmen"
+aliases: ["Grand Hyatt Playa del Carmen"]
 brand: "Live Aqua (Grupo Posadas)"
 area: "playa-del-carmen"
 address: "1a Avenida esq. Calle 26, Centro, Playa del Carmen"

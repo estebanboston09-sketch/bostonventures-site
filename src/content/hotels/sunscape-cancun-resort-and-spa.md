@@ -1,5 +1,6 @@
 ---
 name: "Sunscape Cancún Resort & Spa"
+aliases: ["Panama Jack Resorts Cancún", "Wyndham Alltra Cancún"]
 brand: "Sunscape (Hyatt)"
 area: "hotel-zone"
 address: "Blvd. Kukulcán Km 11.5, Zona Hotelera, Cancún"

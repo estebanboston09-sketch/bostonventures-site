@@ -443,9 +443,21 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 292 | Sunscape Sabor Cozumel | other | skipped 2026-12-10: temporarily closed by Hyatt |
 | 293 | The Yucatan Playa del Carmen, Tapestry Collection | playa-del-carmen | skipped 2026-12-10: Expedia says closed for renovation until Apr 2028; can't confirm open |
 | 294 | El Taj Oceanfront / Senses Riviera Maya / Hotel LunaSol / Playa Maya by MIJ / Playa Palms | playa-del-carmen | skipped 2026-12-10: no official websites found |
-| 295 | Fiesta Inn Playa del Carmen | playa-del-carmen | skipped 2026-12-10: official site could not be opened from the cloud; retry |
-| 296 | Next candidates: City Express Suites Cancún Aeropuerto Riviera; downtown Hacienda de Castilla, Suites Gaby, Grand City, Hotel Alux, Parador, Nader; Tulum Papaya Playa Project, Nomade, Casa Malca, La Valise; Hotel B Cozumel, Casa Mexicana Cozumel |  | not researched yet |
-| 297 | **Extend the list again next night** (start with the 'Next candidates' row above) | | |
+| 295 | Fiesta Inn Playa del Carmen | playa-del-carmen | skipped 2026-12-10 and 2026-12-11: official page (fiestamericanatravelty.com) could not be opened from the cloud; Travelocity shows it open (129 rooms): retry |
+| 296 | Downtown Cancún: Hacienda de Castilla, Suites Gaby, Grand City, Hotel Alux, Hotel & Suites Nader, Bonampak, Kin Mayab (maybe now Selina Cancún Downtown), Antillano; Plaza Caribe retried | downtown | skipped 2026-12-11: no official websites found |
+| 298 | Hotel Parador Cancún | downtown | ✅ added as `hotel-parador-cancun` (2026-12-11; officialUrl = Hoteles Kavia's own booking page; pin estimated, no photo) |
+| 299 | City Express Suites by Marriott Cancún Aeropuerto Riviera | south-cancun | skipped 2026-12-11: Marriott/Expedia listings redirect (looks delisted or merged into the City Express Plus) |
+| 300 | Breathless Cancún Soul / Wyndham Alltra Cancún / Andaz Mayakoba / Grand Hyatt PDC / Thompson PDC / Hilton Playa del Carmen | | already on the site under new names (amare-cancun, sunscape-cancun-resort-and-spa, alila-mayakoba, devossion-by-live-aqua-playa-del-carmen, hyatt-centric-playa-del-carmen, hyatt-vivid-playa-del-carmen); aliases added 2026-12-11 |
+| 301 | The Grand Mayan at Vidanta Riviera Maya | riviera-maya | ✅ added as `the-grand-mayan-vidanta-riviera-maya` (2026-12-11; pin estimated) |
+| 302 | Papaya Playa Project | tulum | ✅ added as `papaya-playa-project` (2026-12-11; pin estimated) |
+| 303 | Nômade Tulum | tulum | ✅ added as `nomade-tulum` (2026-12-11; pin estimated, no photo) |
+| 304 | Casa Malca | tulum | ✅ added as `casa-malca` (2026-12-11; pin estimated) |
+| 305 | La Valise Tulum | tulum | ✅ added as `la-valise-tulum` (2026-12-11; officialUrl = SLH page, pin estimated) |
+| 306 | Hotel B Cozumel | other | ✅ added as `hotel-b-cozumel` (2026-12-11; no photo) |
+| 307 | Casa Mexicana Cozumel | other | skipped 2026-12-11: official website not confirmed (two different domains in listings) |
+| 308 | Quinta Avenida boutiques: Hotel Lunata, Quinto Sol Boutique, Senses Quinta Avenida | playa-del-carmen | skipped 2026-12-11: no official websites found |
+| 309 | Next candidates (big resorts not yet checked): Grand Luxxe / Grand Bliss at Vidanta, Mar del Cielo?, Selina Tulum, Mi Amor Tulum, Coco Tulum; then TripAdvisor Cozumel and Puerto Aventuras lists | | not researched yet |
+| 310 | **Extend the list again next night** (start with row 309) | | |
 
 Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 rows 97–111 on 2026-11-29 and rows 112–130 on 2026-11-30, rows 143–174 on 2026-12-02, rows 175–202 on 2026-12-03 (list ran low; more Cancún / Isla Mujeres hotels), rows 203–222 on 2026-12-04 (from TripAdvisor's Cancún and Isla Mujeres lists), rows 223–246 on 2026-12-05, rows 247–268 on 2026-12-08 (TripAdvisor Cancún, Isla Mujeres and Playa del Carmen lists, Expedia Costa Mujeres list): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
 
@@ -464,13 +476,13 @@ For each cenote, in order from the list below (skip any already in the folder):
 7. Build, open /cenotes and the new pages at 390 px, then push to main. Note the cenotes added in the nightly report.
 
 ### Cenote enrichment (5 existing cenotes per night, after any new ones)
-Done Dec 2026: Ik Kil, Dos Ojos, Selvatica, Chaak Tun, Kantun Chi, Yal-Ku, Gran Cenote, Casa Cenote, Zací, Chikin Ha, Azul, Sac Actun, Boca del Puma, Casa Tortuga, Hubiku, Tamcach-Ha & Choo-Ha (last 5 on 2026-12-10; no official sites found). Next by review count: Cristalino, Zapote, Dzitnup, Jardín del Edén, Suytun. Fix: tankach-ha.md duplicates the Cobá Tamcach-Ha (same Tripadvisor URL); rewrite it as the real Tankach-Ha near Xel-Há (riviera-maya) or delete it.
+Done Dec 2026: Ik Kil, Dos Ojos, Selvatica, Chaak Tun, Kantun Chi, Yal-Ku, Gran Cenote, Casa Cenote, Zací, Chikin Ha, Azul, Sac Actun, Boca del Puma, Casa Tortuga, Hubiku, Tamcach-Ha & Choo-Ha (2026-12-10), Cristalino, Zapote, Dzitnup, Jardín del Edén, Suytun (2026-12-11; no official sites found, facts from México Desconocido, Programa Destinos México, Mexico Travel and Leisure, Viajando por el mundo mundial, Expedia and AAA listings). Next by review count: Kin Ha, Siete Bocas, Verde Lucero, La Noria, Las Mojarras (check counts). Fixed 2026-12-11: tankach-ha.md deleted. Tankach-Ha is only another spelling of the Cobá Tamcach-Ha (en-yucatan.com and Wanderlog place it next to Choo-Ha); no cenote of that name near Xel-Há was found. The spelling is now an alias on tamcach-ha-choo-ha.md. public/cenotes/tankach-ha/main.webp is no longer used and can be deleted.
 For each: find its official website (`officialUrl`) and fill `facts` (size, depth, water, ages, rules, where; each with its source), `activities` (from the official site or listings) and `packages` (ticket options; a price only with its source and month). Use the official site first, then well-known guides (México Desconocido, AAA, Showcaves) and ticket listings (Expedia, Civitatis), always named in `source`. Never guess a number. Add each page used to `sources`.
 
 ### Cenote list (in order)
-Done (Dec 2026): Agua Dulce, Sac-Aua, Secreto Maya (rows 31–33 added 2026-12-09, no photos), El Pit, Corazón, Sac Actun, Chaak Tun, Tamcach-Ha & Choo-Ha, Multum-Ha, Casa Tortuga, Xux Ha, Tankah Park (rows 21, 22 and 24–30 added 2026-12-08: all pins approximate, no photos because Wikimedia Commons pages could not be opened; Choo-Ha has Commons photos to add later; row 23 Homún/Cuzamá skipped: no Mérida-side area in the cenote schema yet; Labnaha left out: recent reviews say visitors are sent to Casa Tortuga instead; Xcacelito left out: reported permanently closed), Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha, Cristal & Escondido, Nicte-Ha, Taak Bi Ha, Yal-Ku, Saamal, X'Canché, Xcajum, Yokdzonot, Hubiku (rows 11–19 added 2026-12-05: pins approximate, no photos yet; row 20 Bacalar skipped: no Bacalar area in the cenote schema yet) (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
+Done (Dec 2026): Sacred Cenote, Tsukán, Lol-Ha, Tajma Ha, Chac Mool (rows 34–38 added 2026-12-11), Agua Dulce, Sac-Aua, Secreto Maya (rows 31–33 added 2026-12-09, no photos), El Pit, Corazón, Sac Actun, Chaak Tun, Tamcach-Ha & Choo-Ha, Multum-Ha, Casa Tortuga, Xux Ha, Tankah Park (rows 21, 22 and 24–30 added 2026-12-08: all pins approximate, no photos because Wikimedia Commons pages could not be opened; Choo-Ha has Commons photos to add later; row 23 Homún/Cuzamá skipped: no Mérida-side area in the cenote schema yet; Labnaha left out: recent reviews say visitors are sent to Casa Tortuga instead; Xcacelito left out: reported permanently closed), Ik Kil, Suytun, Zací, Oxman, Dzitnup (X'Kekén & Samula), Gran Cenote, Dos Ojos, Calavera, Car Wash, Casa Cenote, Azul, Cristalino, Jardín del Edén, Siete Bocas, Verde Lucero, Las Mojarras, Kin Ha, Boca del Puma, La Noria, Zapote, Selvática, Chikin Ha, Kantun Chi, Tankach-Ha, Angelita, Zacil-Ha, Cristal & Escondido, Nicte-Ha, Taak Bi Ha, Yal-Ku, Saamal, X'Canché, Xcajum, Yokdzonot, Hubiku (rows 11–19 added 2026-12-05: pins approximate, no photos yet; row 20 Bacalar skipped: no Bacalar area in the cenote schema yet) (rows 1–10 added 2026-12-03: all pins approximate, no photos yet; Sac Actun is a separate place, add it as its own row).
 
-(2026-12-10: rows 1–33 all done; extend the list with new cenotes visitors ask about.)
+(2026-12-10: rows 1–33 all done; extend the list with new cenotes visitors ask about.) (2026-12-11: rows 34–38 added and done: sagrado, tsukan, lol-ha, tajma-ha, chacmool. All pins approximate (Nominatim blocked), no photos (Commons pages could not be opened; Sacred Cenote has Commons files to add later). Left out: Cenote Palomitas/Aerolito (Cozumel, no Cozumel area in the schema yet), Dos Palmas, Encantado and Jaguar (no Tripadvisor attraction page found).)
 
 1. Cenote Kin Ha (Ruta de los Cenotes)
 2. Cenote Boca del Puma (Ruta de los Cenotes)
@@ -505,6 +517,11 @@ Done (Dec 2026): Agua Dulce, Sac-Aua, Secreto Maya (rows 31–33 added 2026-12-0
 31. Cenote Agua Dulce (Yalcobá, Valladolid; check it is not mixed up with the Homún one)
 32. Cenote Sac-Aua (Valladolid)
 33. Cenote Secreto Maya (Valladolid)
+34. Cenote Sagrado / Sacred Cenote (inside Chichén Itzá, viewing only)
+35. Cenote Tsukán (near Chichén Itzá)
+36. Cenote Lol-Ha (Yaxunah, south of Chichén Itzá)
+37. Cenote Tajma Ha / Taj Mahal (Riviera Maya, divers)
+38. Cenote Chac Mool (Puerto Aventuras, divers)
 
 ## Nightly seaweed map refresh
 
