@@ -1,5 +1,6 @@
 ---
 name: "Wyndham Garden Cancún Downtown"
+aliases: ["La Quinta by Wyndham Cancún", "La Quinta Cancún"]
 brand: "Wyndham"
 area: "downtown"
 address: "Av. Tulum 220, SM 4, Mz 14, Lote 2, 77500 Cancún, Q.R."
