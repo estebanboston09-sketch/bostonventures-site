@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.choicehotels.com/quintana-roo/cancun/comfort-inn-hotels/mx067"
 sources: [{"url": "https://www.choicehotels.com/quintana-roo/cancun/comfort-inn-hotels/mx067", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d2038727-Reviews-Comfort_Inn_Cancun_Aeropuerto-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Comfort-Inn-Cancun-Aeropuerto.h4235327.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/comfort-inn-cancun-aeropuerto/main.webp", "alt": "Comfort Inn Cancún Aeropuerto: view of the resort", "credit": "Photo: Comfort Inn Cancún Aeropuerto"}]
 ---

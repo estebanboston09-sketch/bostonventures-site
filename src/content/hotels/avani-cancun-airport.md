@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.minorhotels.com/en/destinations/mexico/cancun/avani-cancun-airport"
 sources: [{"url": "https://www.minorhotels.com/en/destinations/mexico/cancun/avani-cancun-airport", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-NH-Cancun-Airport.h40256394.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d18980521-Reviews-Hotel_Avani_Cancun_Airport-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/avani-cancun-airport/main.webp", "alt": "Avani Cancún Airport: view of the resort", "credit": "Photo: Avani Cancún Airport"}]
 ---

@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.hyatt.com/mr-and-mrs-smith/en-US/m1490-hotel-bardo-tulum"
 sources: [{"url": "https://www.hyatt.com/mr-and-mrs-smith/en-US/m1490-hotel-bardo-tulum", "checked": "2026-12"}, {"url": "https://guide.michelin.com/qa/en/hotels-stays/tulum/hotel-bardo-11827", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Hotel-Bardo.h42519314.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d19450220-Reviews-Hotel_Bardo-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/hotel-bardo-tulum/main.webp", "alt": "Hotel Bardo: view of the resort", "credit": "Photo: Hotel Bardo"}]
 ---

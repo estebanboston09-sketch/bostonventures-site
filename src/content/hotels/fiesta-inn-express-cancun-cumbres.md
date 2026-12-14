@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.fiestainn.com/"
 sources: [{"url": "https://directorio.posadas.com/fshoteles/finn/FXCUM.pdf", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d12296160-Reviews-Fiesta_Inn_Express_Cancun_Cumbres-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hampton-Inn-By-Hilton-Cancun-Cumbres.h18023570.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/fiesta-inn-express-cancun-cumbres/main.webp", "alt": "Fiesta Inn Express Cancún Cumbres: view of the resort", "credit": "Photo: Fiesta Inn Express Cancún Cumbres"}]
 ---

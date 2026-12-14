@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.eurostarshotels.co.uk/eurostars-hacienda-vista-real.html"
 sources: [{"url": "https://www.eurostarshotels.co.uk/eurostars-hacienda-vista-real.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Playa-Del-Carmen-Hotels-Eurostars-Hacienda-Vista-Real-Hotel.h977352.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/eurostars-hacienda-vista-real/main.webp", "alt": "Eurostars Hacienda Vista Real: view of the resort", "credit": "Photo: Eurostars Hacienda Vista Real"}]
 ---

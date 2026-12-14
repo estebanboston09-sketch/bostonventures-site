@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://book.omnibees.com/chain/8402/hotel/16588?lang=en-US"
 sources: [{"url": "https://book.omnibees.com/chain/8402/hotel/16588?lang=en-US", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154431-Reviews-Hotel_Caribe_Internacional-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Caribe-Internacional.h8026260.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Caribe-Internacional.h8026260.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-caribe-internacional-cancun/main.webp", "alt": "Hotel Caribe Internacional Cancún by Kavia: view of the resort", "credit": "Photo: Hotel Caribe Internacional Cancún by Kavia"}]
 ---

@@ -24,5 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.excellenceresorts.com/en/cancun/excellence-coral-playa-mujeres"
 sources: [{"url": "https://www.excellenceresorts.com/en/cancun/excellence-coral-playa-mujeres", "checked": "2026-12"}, {"url": "https://www.excellenceresorts.com/cancun/excellence-coral-playa-mujeres/frequently-asked-questions", "checked": "2026-12"}, {"url": "https://www.excellenceresorts.com/cancun/excellence-coral-playa-mujeres/flavors-and-spirits", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g1229340-d27530888-Reviews-Excellence_Coral_Playa_Mujeres-Playa_Mujeres_Costa_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Punta-Sam-Hotels-Excellence-Coral-Playa-Mujeres-Adults-Only-All-Inclusive.h102284314.Hotel-Information", "checked": "2026-10"}]
-photos: []
+photos: [{"src": "/hotels/excellence-coral-playa-mujeres/main.webp", "alt": "Excellence Coral Playa Mujeres: view of the resort", "credit": "Photo: Excellence Coral Playa Mujeres"}]
 ---

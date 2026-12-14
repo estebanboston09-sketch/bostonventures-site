@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.desireresorts.com/en/hotels/mexico/cancun/desire-riviera-maya-pearl-resort"
 sources: [{"url": "https://www.desireresorts.com/en/hotels/mexico/cancun/desire-riviera-maya-pearl-resort", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d2641451", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Desire-Riviera-Maya-Pearl-Resort-All-Inclusive-Couples-Only.h5051672.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/desire-pearl-riviera-maya-resort/main.webp", "alt": "Desire Pearl Riviera Maya Resort: view of the resort", "credit": "Photo: Desire Pearl Riviera Maya Resort"}]
 ---

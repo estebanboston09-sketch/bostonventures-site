@@ -24,5 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.barcelo.com/en-us/allegro-cozumel/"
 sources: [{"url": "https://www.barcelo.com/en-us/allegro-cozumel/", "checked": "2026-12"}, {"url": "https://www.barcelo.com/en-us/allegro-hotels/hotels/mexico/cozumel/allegro-cozumel/offers", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d1191402-Reviews-Allegro_Cozumel-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Allegro-Cozumel-All-Inclusive.h460408.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/allegro-cozumel/main.webp", "alt": "Allegro Cozumel: view of the resort", "credit": "Photo: Allegro Cozumel"}]
 ---

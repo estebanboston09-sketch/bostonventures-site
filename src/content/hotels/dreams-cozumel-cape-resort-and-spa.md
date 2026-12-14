@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://hyattinclusivecollection.com/en/resorts-hotels/dreams/mexico/cozumel-cape-resort-spa"
 sources: [{"url": "https://hyattinclusivecollection.com/en/resorts-hotels/dreams/mexico/cozumel-cape-resort-spa", "checked": "2026-12"}, {"url": "https://www.hyatt.com/dreams/en-US/drczm-cozumel-cape-resort-spa/faqs", "checked": "2026-12"}, {"url": "https://www.hyatt.com/en-US/hotel/mexico/cozumel-cape-resort-spa/drczm", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d24118495-Reviews-Dreams_Cozumel_Cape_Resort_Spa-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Dreams-Cozumel-Cape-Resort-Spa-All-Inclusive.h72624010.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/dreams-cozumel-cape-resort-and-spa/main.webp", "alt": "Dreams Cozumel Cape Resort & Spa: view of the resort", "credit": "Photo: Dreams Cozumel Cape Resort & Spa"}]
 ---

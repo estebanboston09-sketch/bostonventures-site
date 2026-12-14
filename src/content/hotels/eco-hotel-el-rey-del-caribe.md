@@ -22,4 +22,5 @@ officialUrl: "https://elreydelcaribe.com/"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://elreydelcaribe.com/", "checked": "2026-12"}, {"url": "https://elreydelcaribe.com/en/rooms", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Eco-Hotel-El-Rey-Del-Caribe.h8827114.Hotel-Information", "checked": "2026-12"}, {"url": "https://oyster.com/cancun/hotels/hotel-el-rey-del-caribe", "checked": "2026-12"}, {"url": "https://wanderlog.com/place/details/1002153/eco-hotel-el-rey-del-caribe", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d226438-Reviews-Eco_Hotel_El_Rey_Del_Caribe-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/eco-hotel-el-rey-del-caribe/main.webp", "alt": "Eco-Hotel El Rey del Caribe: view of the resort", "credit": "Photo: Eco-Hotel El Rey del Caribe"}]
 ---

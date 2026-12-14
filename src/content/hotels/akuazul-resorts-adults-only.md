@@ -23,4 +23,5 @@ ratings: [{"site": "Hotels.com", "score": 8.0, "outOf": 10, "count": 1504, "url"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://ca.hotels.com/ho3262544000/akuazul-resorts-adults-only-cancun-mexico/", "checked": "2026-12"}, {"url": "https://www.expedia.com/es/Cancun-Hoteles-Akuazul-Resorts-Adults-Only.h101923250.Informacion-Hotel", "checked": "2026-12"}, {"url": "https://honeymoons.com/?p=96713", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d27461718-Reviews-Akuazul_Resorts_Adults_Only-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/akuazul-resorts-adults-only/main.webp", "alt": "Akuazul Resorts Adults Only: view of the resort", "credit": "Photo: Akuazul Resorts Adults Only"}]
 ---

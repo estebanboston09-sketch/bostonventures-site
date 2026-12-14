@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.hotelbcozumel.com/"
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d154884-Reviews-Hotel_B_Cozumel-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cozumel-Hotels-Hotel-B-Cozumel.h889505.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.thehotelguru.com/en-gb/hotel/hotel-b-cozumel", "checked": "2026-12"}, {"url": "https://wanderlog.com/place/details/1867901/hotel-b-cozumel", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-b-cozumel/main.webp", "alt": "Hotel B Cozumel: view of the resort", "credit": "Photo: Hotel B Cozumel"}]
 ---

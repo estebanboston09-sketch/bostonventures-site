@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.anayjose.com/en/"
 sources: [{"url": "https://www.anayjose.com/en/", "checked": "2026-12"}, {"url": "https://www.anayjose.com/en/rooms/", "checked": "2026-12"}, {"url": "https://www.anayjose.com/en/gastronomy/", "checked": "2026-12"}, {"url": "https://www.anayjose.com/en/location-and-contact/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g23240074-d525240-Reviews-Ana_Y_Jose_Hotel_Beach_Club-Tulum_Beach_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Ana-Y-Jose-Hotel-Spa-Tulum.h1207436.Hotel-Information", "checked": "2026-12"}]
-photos: [{"src": "https://www.anayjose.com/media/uploads/cms_apps/imagenes/inner-playa-contacto.jpg", "alt": "Ana y José Hotel & Beach Club: official photo", "credit": "Photo: Ana y José Hotel & Beach Club", "creditUrl": "https://www.anayjose.com/en/"}]
+photos: [{"src": "/hotels/ana-y-jose-hotel-and-beach-club/main.webp", "alt": "Ana y José Hotel & Beach Club: view of the resort", "credit": "Photo: Ana y José Hotel & Beach Club"}, {"src": "https://www.anayjose.com/media/uploads/cms_apps/imagenes/inner-playa-contacto.jpg", "alt": "Ana y José Hotel & Beach Club: official photo", "credit": "Photo: Ana y José Hotel & Beach Club", "creditUrl": "https://www.anayjose.com/en/"}]
 ---

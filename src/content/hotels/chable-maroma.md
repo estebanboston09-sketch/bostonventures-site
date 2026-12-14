@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lhw.com/chablemaroma"
 sources: [{"url": "https://www.lhw.com/chablemaroma", "checked": "2026-12"}, {"url": "https://guide.michelin.com/en/hotels-stays/punta-maroma/chable-maroma-8970", "checked": "2026-12"}, {"url": "https://www.mrandmrssmith.com/luxury-hotels/chable-maroma?s%5Badults%5D=1", "checked": "2026-12"}, {"url": "https://www.expedia.co.kr/en/Playa-Del-Carmen-Hotels-Chable-Maroma.h28068015.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g12900715-d15109954-Reviews-Chable_Maroma-Solidaridad_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/chable-maroma/main.webp", "alt": "Chablé Maroma: view of the resort", "credit": "Photo: Chablé Maroma"}]
 ---

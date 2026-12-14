@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://dunehoteltulum.com"
 sources: [{"url": "https://hotels.cloudbeds.com/en/reservation/Wri3pP", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Tulum-Hotels-Dune-Boutique-Hotel-Tulum-Adults-Only.h12742396.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g23240074-d8736251-Reviews-Dune_Boutique_Hotel_Tulum-Tulum_Beach_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/dune-boutique-hotel-tulum/main.webp", "alt": "Dune Boutique Hotel Tulum: view of the resort", "credit": "Photo: Dune Boutique Hotel Tulum"}]
 ---

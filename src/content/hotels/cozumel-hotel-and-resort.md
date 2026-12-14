@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.wyndhamhotels.com/trademark/cozumel-mexico/cozumel-hotel-and-resort/overview"
 sources: [{"url": "https://www.wyndhamhotels.com/trademark/cozumel-mexico/cozumel-hotel-and-resort/overview", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d153308", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Hotel-Cozumel-Resort.h522778.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.orbitz.com/Cozumel-Hotels-Cozumel-Hotel-Resort-Trademark-Collection-By-Wyndham-All-Inclusive.h9438146.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/cozumel-hotel-and-resort/main.webp", "alt": "Cozumel Hotel & Resort, Trademark Collection by Wyndham: view of the resort", "credit": "Photo: Cozumel Hotel & Resort, Trademark Collection by Wyndham"}]
 ---

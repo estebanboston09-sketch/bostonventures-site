@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.diamantek.com/"
 sources: [{"url": "https://www.diamantek.com/property-details", "checked": "2026-12"}, {"url": "https://www.diamantek.com/faq", "checked": "2026-12"}, {"url": "https://www.diamantek.com/rooms", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d294769-Reviews-Diamante_K-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/diamante-k/main.webp", "alt": "Diamante K: view of the resort", "credit": "Photo: Diamante K"}]
 ---

@@ -24,4 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.marriott.com/en-us/hotels/cunfd-fairfield-inn-and-suites-cancun-downtown/overview"
 sources: [{"url": "https://www.marriott.com/en-us/hotels/cunfd-fairfield-inn-and-suites-cancun-downtown/overview", "checked": "2026-12"}, {"url": "https://www.marriott.com/en-us/hotels/cunfd-fairfield-inn-and-suites-cancun-downtown/photos", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d23524943-Reviews-Fairfield_by_Marriott_Inn_Suites_Cancun_Downtown-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Fairfield-Inn-Suites-By-Marriott-Cancun-Downtown.h68684303.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/fairfield-inn-and-suites-cancun-downtown/main.webp", "alt": "Fairfield by Marriott Inn & Suites Cancun Downtown: view of the resort", "credit": "Photo: Fairfield by Marriott Inn & Suites Cancun Downtown"}]
 ---

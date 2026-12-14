@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://auberge.com/etereo/riviera-maya-mexico/"
 sources: [{"url":"https://auberge.com/etereo/riviera-maya-mexico/","checked":"2026-12"},{"url":"https://auberge.com/etereo/factsheet/","checked":"2026-12"},{"url":"https://auberge.com/etereo/faqs/","checked":"2026-12"},{"url":"https://auberge.com/etereo/resort-policies/","checked":"2026-12"},{"url":"https://guide.michelin.com/en/hotels-stays/playa-del-carmen/etereo-12585","checked":"2026-12"},{"url":"https://www.tripadvisor.com/Hotel_Review-g4053317-d23638029-Reviews-Etereo_Auberge_Collection-Playa_Maroma_Playa_del_Carmen_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.expedia.com.sg/h70882476.Hotel-Information","checked":"2026-12"},{"url":"https://www.tripadvisor.com/Hotel_Feature-g4053317-d23638029-zft1-Etereo_Auberge_Collection.html","checked":"2026-12"}]
-photos: []
+photos: [{"src": "/hotels/etereo-auberge-collection/main.webp", "alt": "Etéreo, Auberge Collection: view of the resort", "credit": "Photo: Etéreo, Auberge Collection"}]
 ---
