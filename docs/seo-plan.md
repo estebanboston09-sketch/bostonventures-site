@@ -457,7 +457,7 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 307 | Casa Mexicana Cozumel | other | skipped 2026-12-11: official website not confirmed (two different domains in listings) |
 | 308 | Quinta Avenida boutiques: Hotel Lunata, Quinto Sol Boutique, Senses Quinta Avenida | playa-del-carmen | skipped 2026-12-11: no official websites found |
 | 309 | Grand Luxxe / Grand Bliss at Vidanta, Mar del Cielo, Selina Tulum, Mi Amor Tulum, Coco Tulum | | ✅ 2026-12-12: see rows 311–330; Mar del Cielo not found; Selina Tulum skipped (official site blocked, can't confirm open); Coco Tulum skipped (no official site, mixed listings) |
-| 310 | **Extend the list again next night**: The Estates / Legacy at Vidanta; TRS Yucatán Hotel and Heaven at Hard Rock Riviera Maya (check if aliases or own pages); The Explorean Cozumel, El Cid La Ceiba, Casa del Mar Cozumel, Blue Angel Resort; Tulum: Dune, Hotel Bonita, Encantada, Mezzanine, Amansala, Hotel Bardo; Cancún: Hotel Caribe Internacional by Kavia, Suites Cancún Center by Kavia, Gamma Cancún Centro (retry) | | |
+| 310 | Extend-list row (2026-12-12) | | ✅ done 2026-12-13: see rows 332–349 |
 | 311 | Grand Luxxe at Vidanta Riviera Maya | riviera-maya | ✅ added as `grand-luxxe-at-vidanta-riviera-maya` (2026-12-12; pin shared with Grand Mayan) |
 | 312 | The Grand Bliss at Vidanta Riviera Maya | riviera-maya | ✅ added as `the-grand-bliss-at-vidanta-riviera-maya` (2026-12-12; pin shared) |
 | 313 | The Bliss at Vidanta Riviera Maya | riviera-maya | ✅ added as `the-bliss-at-vidanta-riviera-maya` (2026-12-12; pin shared, no photo) |
@@ -479,6 +479,24 @@ Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, 
 | 329 | Hotel Kavia Plus Cancún | downtown | ✅ added as `hotel-kavia-plus-cancun` (2026-12-12; no photo) |
 | 330 | Hotel Kavia Cancún | downtown | ✅ added as `hotel-kavia-cancun` (2026-12-12; no photo) |
 | 331 | Skipped 2026-12-12: Fiesta Inn Playa del Carmen (official site blocked, 3rd night), Our Habitas Tulum (looks closed), Sanará Tulum (now Lula Tulum, closed until Jul 2027: add then), PA Beach Club & Hotel, Scuba Club Cozumel, The Palm at Playa, Petit Lafitte, HM Playa del Carmen, Riviera Maya Suites, Pelicano Inn, Porto Playa, Rancho Sak-Ol, Casa El Moro, We Hotel, Jolie Jungle, Casa Om, Amar Inn, Casitas Kinsol, Casa Tortugas, Casa Barco, La Sirenita (no official sites); voco Cancún Zona Hotelera (not open yet); Real Inn Cancún, Holiday Inn Express Cancún ZH, Ramada Cancún City (can't confirm open); La Quinta Cancún = `wyndham-garden-cancun-downtown` (alias added) | | |
+| 332 | Hotel Caribe Internacional Cancún by Kavia | downtown | ✅ added as `hotel-caribe-internacional-cancun` (2026-12-13; pin estimated, no photo) |
+| 333 | Suites Cancún Center by Kavia | downtown | ✅ added as `suites-cancun-center` (2026-12-13; pin estimated, no photo) |
+| 334 | Avani Cancún Airport (ex NH Cancún Airport) | other | ✅ added as `avani-cancun-airport` (2026-12-13; no photo; no ratings yet: only an old Expedia copy opened) |
+| 335 | Moon Palace Nizuc – Cancún (own site + TripAdvisor page, separate from moon-palace-cancun) | south-cancun | ✅ added as `moon-palace-nizuc-cancun` (2026-12-13; pin estimated; no ratings yet: TripAdvisor page showed two scores) |
+| 336 | WorldMark Isla Mujeres | isla-mujeres | ✅ added as `worldmark-isla-mujeres` (2026-12-13; pin estimated) |
+| 337 | Heaven at Hard Rock Hotel Riviera Maya (own TripAdvisor page) | riviera-maya | ✅ added as `heaven-at-hard-rock-hotel-riviera-maya` (2026-12-13; pin estimated) |
+| 338 | The Explorean Cozumel | other | ✅ added as `the-explorean-cozumel` (2026-12-13; pin estimated) |
+| 339 | Mezzanine by La Zebra | tulum | ✅ added as `mezzanine-by-la-zebra` (2026-12-13; pin estimated; ratings to add) |
+| 340 | Encantada Tulum | tulum | ✅ added as `encantada-tulum` (2026-12-13; pin estimated) |
+| 341 | Dune Boutique Hotel Tulum | tulum | ✅ added as `dune-boutique-hotel-tulum` (2026-12-13; pin estimated, no photo) |
+| 342 | Amansala Tulum | tulum | ✅ added as `amansala-tulum` (2026-12-13; pin estimated) |
+| 343 | Hotel Bardo (Tulum, La Veleta) | tulum | ✅ added as `hotel-bardo-tulum` (2026-12-13; pin estimated: check it, no photo; ratings to add) |
+| 344 | Chablé Maroma | riviera-maya | ✅ added as `chable-maroma` (2026-12-13; pin estimated, no photo; ratings to add) |
+| 345 | The Estates at Vidanta Riviera Maya | riviera-maya | ✅ added as `the-estates-at-vidanta-riviera-maya` (2026-12-13; no public reviews yet) |
+| 346 | Casa Nizuc, a Tribute Portfolio Resort (Km 23.2; scheduled to open Dec 8, 2026) | hotel-zone | left out 2026-12-13: opening not confirmed yet; add once it has reviews |
+| 347 | Skipped 2026-12-13: El Cid La Ceiba (closed until Dec 31, 2026: retry Jan), Kore Tulum (closed until Nov 2028), Legacy Resort at Vidanta and Jungala Hotel (can't confirm open), Gamma Cancún Centro (now listed as Mex Hoteles, no official page), Oasis Cancún Lite (no official page), Ocean View Cancún Arenas, La Amada, Casa del Mar Cozumel, Blue Angel Resort, Hotel Bonita Tulum, Akumal Bay, Terracaribe, The Boat House, Yurinn, The Mint Isla Mujeres, Casa del Jaguar, Hotel Del Sol (no official sites / can't confirm); Grand Oasis Cancún = `grand-oasis-cancun` (alias added) | | |
+| 348 | **Extend the list next night**: Hotel Villa Palmeras Cancún, Hive Cancún, Casa Ixchel Isla Mujeres, Isla Retreats, Cabañas Puerto Morelos, Golden Shores Crown Paradise (check if part of Crown Paradise), Senses Riviera Maya by Artisan, Tukan Hotel & Beach Club, Radhoo Tulum, Una Vida Tulum, Aventura Spa Palace (check status); Oh! Cancún and Smart Cancún after Dec 15; El Cid La Ceiba after Dec 31 | | |
+| 349 | Need Booking.com/Google ratings (from a browser): all 14 hotels added 2026-12-13 and the 10 backfilled that night | | |
 
 Rows 57–86 were added on 2026-11-27, rows 87–96 on 2026-11-28 rows 97–111 on 2026-11-29 and rows 112–130 on 2026-11-30, rows 143–174 on 2026-12-02, rows 175–202 on 2026-12-03 (list ran low; more Cancún / Isla Mujeres hotels), rows 203–222 on 2026-12-04 (from TripAdvisor's Cancún and Isla Mujeres lists), rows 223–246 on 2026-12-05, rows 247–268 on 2026-12-08 (TripAdvisor Cancún, Isla Mujeres and Playa del Carmen lists, Expedia Costa Mujeres list): Cancún-area hotels first (rows 87–96 go before 75–86, since Cancún is finished first), then Playa del Carmen / Riviera Maya. Confirm each hotel's current name and that it is open before adding it.
 
@@ -505,6 +523,7 @@ Done (Dec 2026): Sacred Cenote, Tsukán, Lol-Ha, Tajma Ha, Chac Mool (rows 34–
 
 (2026-12-10: rows 1–33 all done; extend the list with new cenotes visitors ask about.) (2026-12-11: rows 34–38 added and done: sagrado, tsukan, lol-ha, tajma-ha, chacmool. All pins approximate (Nominatim blocked), no photos (Commons pages could not be opened; Sacred Cenote has Commons files to add later). Left out: Cenote Palomitas/Aerolito (Cozumel, no Cozumel area in the schema yet), Dos Palmas, Encantado and Jaguar (no Tripadvisor attraction page found).)
 (2026-12-12: no new cenotes added; Tripadvisor pages could not be opened. Beach cams not checked: webcamsdemexico.com is blocked from the cloud.)
+(2026-12-13: added xunaan-ha, aktun-chen, santa-cruz, popol-vuh, chichikan, xcanahaltun, zazil-tunich, atik-tulum: all pins approximate (Nominatim blocked), no photos. Left out: Sol y Luna (cenote type unknown), Kikil (outside our areas), Hidden Treasures and Bejil-Ha (no reviews since 2020), Kuxtal (no reviews). Beach cams again not checked: webcamsdemexico.com blocked from the cloud.)
 
 1. Cenote Kin Ha (Ruta de los Cenotes)
 2. Cenote Boca del Puma (Ruta de los Cenotes)

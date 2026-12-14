@@ -1,5 +1,6 @@
 ---
 name: "The Pyramid at Grand Oasis Cancún"
+aliases: ["Grand Oasis Cancún", "Grand Oasis Cancun", "The Grand Oasis Cancun"]
 brand: "Oasis Hotels & Resorts"
 area: "hotel-zone"
 allInclusive: true
