@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://mayanmonkey.com/mayan-monkey-cancun"
 sources: [{"url": "https://mayanmonkey.com/mayan-monkey-cancun", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Mayan-Monkey-Hotel-Hostel-Cancun.h22689015.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d13487681-Reviews-Mayan_Monkey_Cancun_Best_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/mayan-monkey-cancun/main.webp", "alt": "Mayan Monkey Cancún: view of the resort", "credit": "Photo: Mayan Monkey Cancún"}]
 ---

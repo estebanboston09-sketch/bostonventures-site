@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.jashitahotel.com/"
 sources: [{"url": "https://www.jashitahotel.com/", "checked": "2026-12"}, {"url": "https://www.jashitahotel.com/frequently-asked-questions", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g2578752-d1875860-Reviews-Jashita_Hotel_Tulum-Soliman_Bay_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Tulum-Hotels-Jashita-Hotel.h8958796.Hotel-Information", "checked": "2026-12"}]
-photos: [{"src": "https://static1.squarespace.com/static/6144d72377cea164063f1cd8/t/628e742d34cd9e4384217509/1653503030049/Swimming+Pool2.jpg?format=1500w", "alt": "Jashita Hotel: official photo", "credit": "Photo: Jashita Hotel", "creditUrl": "https://www.jashitahotel.com/"}]
+photos: [{"src": "/hotels/jashita-hotel/main.webp", "alt": "Jashita Hotel: view of the resort", "credit": "Photo: Jashita Hotel"}, {"src": "https://static1.squarespace.com/static/6144d72377cea164063f1cd8/t/628e742d34cd9e4384217509/1653503030049/Swimming+Pool2.jpg?format=1500w", "alt": "Jashita Hotel: official photo", "credit": "Photo: Jashita Hotel", "creditUrl": "https://www.jashitahotel.com/"}]
 ---

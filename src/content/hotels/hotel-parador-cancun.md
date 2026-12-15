@@ -25,5 +25,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://book.omnibees.com/chain/8402/hotel/16701?lang=en-US"
 sources: [{"url": "https://book.omnibees.com/chain/8402/hotel/16701?lang=en-US", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Parador.h9033285.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d156844-Reviews-Hotel_Parador-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/hotel-parador-cancun/main.webp", "alt": "Hotel Parador Cancún: view of the resort", "credit": "Photo: Hotel Parador Cancún"}]
 ---

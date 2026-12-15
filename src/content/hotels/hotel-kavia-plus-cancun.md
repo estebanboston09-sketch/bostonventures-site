@@ -23,4 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://book.omnibees.com/chain/8402/hotel/16617?lang=en-US"
 sources: [{"url": "https://book.omnibees.com/chain/8402/hotel/16617?lang=en-US", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Kavia-Plus.h61500633.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d23236465-Reviews-Hotel_Kavia_Plus_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-kavia-plus-cancun/main.webp", "alt": "Hotel Kavia Plus Cancún: view of the resort", "credit": "Photo: Hotel Kavia Plus Cancún"}]
 ---

@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://bahiachacchi.com/en"
 sources: [{"url": "https://bahiachacchi.com/en", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Bahia-Chac-Chi-Adults-Only.h3021729.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-bahia-chac-chi/main.webp", "alt": "Hotel Bahía Chac Chi: view of the resort", "credit": "Photo: Hotel Bahía Chac Chi"}]
 ---

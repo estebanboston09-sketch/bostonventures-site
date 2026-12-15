@@ -24,5 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.ihg.com/kimptonhotels/hotels/gb/en/aluna-tulum-mexico/tuytq/hoteldetail"
 sources: [{"url": "https://www.ihg.com/hotels/kr/ko/aluna-tulum-mexico/tuytq/hoteldetail", "checked": "2026-12"}, {"url": "https://guide.michelin.com/us/en/hotels-stays/tulum/kimpton-aluna-resort-tulum-12829", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d23035856-Reviews-Kimpton_Aluna_Resort_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Tulum-Hotels-Kimpton-Tulum.h61573622.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/kimpton-aluna-resort-tulum/main.webp", "alt": "Kimpton Aluna Resort Tulum: view of the resort", "credit": "Photo: Kimpton Aluna Resort Tulum"}]
 ---

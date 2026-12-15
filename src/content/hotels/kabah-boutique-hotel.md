@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 228, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d14136047-Reviews-Kabah_Boutique_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Kabah-Boutique-Hotel.h25167414.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Cancun-Hotels-Kabah-Boutique-Hotel.h25167414.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/kabah-boutique-hotel/main.webp", "alt": "Kabah Boutique Hotel: view of the resort", "credit": "Photo: Kabah Boutique Hotel"}]
 ---

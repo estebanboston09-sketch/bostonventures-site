@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.hilton.com/en/hotels/cunlzlx-la-zebra/"
 sources: [{"url": "https://www.hilton.com/en/hotels/cunlzlx-la-zebra/", "checked": "2026-12"}, {"url": "https://www.hilton.com/en/hotels/cunlzlx-la-zebra/hotel-info/", "checked": "2026-12"}, {"url": "https://www.hotels.com/ho476536", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g23240074-d296667-Reviews-La_Zebra_an_SLH_Hotel-Tulum_Beach_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: [{"src": "https://www.hilton.com/im/en/CUNLZLX/21317571/cunlzlx-180667715-beach-front-hotel-4934x3287.jpg", "alt": "La Zebra, an SLH Hotel: official photo", "credit": "Photo: La Zebra, an SLH Hotel", "creditUrl": "https://www.hilton.com/en/hotels/cunlzlx-la-zebra/"}]
+photos: [{"src": "/hotels/la-zebra-tulum/main.webp", "alt": "La Zebra, an SLH Hotel: view of the resort", "credit": "Photo: La Zebra, an SLH Hotel"}, {"src": "https://www.hilton.com/im/en/CUNLZLX/21317571/cunlzlx-180667715-beach-front-hotel-4934x3287.jpg", "alt": "La Zebra, an SLH Hotel: official photo", "credit": "Photo: La Zebra, an SLH Hotel", "creditUrl": "https://www.hilton.com/en/hotels/cunlzlx-la-zebra/"}]
 ---

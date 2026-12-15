@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.haciendamorelos.com/en/habitaciones"
 sources: [{"url": "https://www.haciendamorelos.com/en/habitaciones", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-Hacienda-Morelos-Beach-Front-Hotel.h17118967.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hacienda-morelos-beachfront-hotel/main.webp", "alt": "Hacienda Morelos Beachfront Hotel: view of the resort", "credit": "Photo: Hacienda Morelos Beachfront Hotel"}]
 ---

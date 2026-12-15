@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 2.9, "outOf": 5, "count": 580, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d269440-Reviews-Hotel_Spa_Xbalamque_Cancun_Centro-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Xbalamque-And-Spa.h70001.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com/es/Cancun-Hoteles-Hotel-Xbalamque-And-Spa.h70001.Informacion-Hotel", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-xbalamque-boutique-and-spa/main.webp", "alt": "Hotel Xbalamqué Boutique & Spa: view of the resort", "credit": "Photo: Hotel Xbalamqué Boutique & Spa"}]
 ---

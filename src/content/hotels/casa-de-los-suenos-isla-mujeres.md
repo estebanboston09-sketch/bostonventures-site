@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://hotelcasasuenos.com/"
 sources: [{"url": "https://hotelcasasuenos.com/", "checked": "2026-12"}, {"url": "https://www.expedia.co.in/Cancun-Hotels-Casa-De-Los-Suenos-Boutique-Hotel.h1094619.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-de-los-suenos-isla-mujeres/main.webp", "alt": "Casa de los Sueños Isla Mujeres: view of the resort", "credit": "Photo: Casa de los Sueños Isla Mujeres"}]
 ---

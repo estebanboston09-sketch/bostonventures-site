@@ -25,5 +25,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://all.accor.com/hotel/7118/index.en.shtml"
 sources: [{"url": "https://all.accor.com/hotel/7118/index.en.shtml", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Ibis-Cancun-Centro.h4297727.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d2064882-Reviews-Ibis_Cancun_Centro_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/ibis-cancun-centro/main.webp", "alt": "ibis Cancún Centro: view of the resort", "credit": "Photo: ibis Cancún Centro"}]
 ---

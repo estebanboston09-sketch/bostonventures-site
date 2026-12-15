@@ -24,4 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.adharaexpress.com.mx/en"
 sources: [{"url": "https://www.adharaexpress.com.mx/en", "checked": "2026-12"}, {"url": "https://expedia.ca/Cancun-Hotels-Adhara-Express.h73027877.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelweekly.com/Hotels/Cancun/Hotel-Adhara-Express-p60096711", "checked": "2026-12"}, {"url": "https://m.booking.com/hotel/mx/margaritas-cancun.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/adhara-express-cancun/main.webp", "alt": "Hotel Adhara Express Cancún: view of the resort", "credit": "Photo: Hotel Adhara Express Cancún"}]
 ---

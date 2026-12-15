@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://cuxoshotel.com/"
 sources: [{"url": "https://cuxoshotel.com/", "checked": "2026-12"}, {"url": "https://expedia.com.au/Cancun-Hotels-Cuxos-Hotel-Beachfront.h64985420.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/cuxos-hotel-isla-mujeres/main.webp", "alt": "Cuxos Hotel Isla Mujeres: view of the resort", "credit": "Photo: Cuxos Hotel Isla Mujeres"}]
 ---

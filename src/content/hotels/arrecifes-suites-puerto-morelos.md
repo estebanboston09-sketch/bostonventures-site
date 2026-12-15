@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.arrecifespuertomorelos.com/en"
 sources: [{"url": "https://www.arrecifespuertomorelos.com/en", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-Hotel-Arrecifes-Suites.h6302626.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/arrecifes-suites-puerto-morelos/main.webp", "alt": "Arrecifes Suites Puerto Morelos: view of the resort", "credit": "Photo: Arrecifes Suites Puerto Morelos"}]
 ---
