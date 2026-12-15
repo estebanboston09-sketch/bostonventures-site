@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.melia.com/en/hotels/mexico/cozumel/melia-cozumel"
 sources: [{"url": "https://www.melia.com/en/hotels/mexico/cozumel/melia-cozumel", "checked": "2026-12"}, {"url": "https://www.caribjournal.com/2026/06/08/melia-is-opening-a-new-all-inclusive-resort-on-a-tiny-caribbean-island/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150809-d284334-Reviews-Zel_Cozumel-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/zel-cozumel/main.webp", "alt": "Zel Cozumel: view of the resort", "credit": "Photo: Zel Cozumel"}]
 ---

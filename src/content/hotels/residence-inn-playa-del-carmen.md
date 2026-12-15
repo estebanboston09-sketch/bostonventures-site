@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.marriott.com/hotels/travel/cunrp-residence-inn-playa-del-carmen/"
 sources: [{"url": "https://www.marriott.com/hotels/travel/cunrp-residence-inn-playa-del-carmen/", "checked": "2026-12"}, {"url": "https://www.marriott.com/en-us/hotels/cunrp-residence-inn-playa-del-carmen/photos", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d23651968-Reviews-Residence_Inn_by_Marriott_Playa_del_Carmen-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.in/Playa-Del-Carmen-Hotels-Residence-Inn-By-Marriott-Playa-Del-Carmen.h70558507.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/residence-inn-playa-del-carmen/main.webp", "alt": "Residence Inn by Marriott Playa del Carmen: view of the resort", "credit": "Photo: Residence Inn by Marriott Playa del Carmen"}]
 ---

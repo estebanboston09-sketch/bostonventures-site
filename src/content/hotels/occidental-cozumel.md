@@ -24,5 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.barcelo.com/en-us/occidental-cozumel/"
 sources: [{"url": "https://barcelo.com/en-us/occidental-cozumel", "checked": "2026-12"}, {"url": "https://www.barcelo.com/en-us/occidental-cozumel/all-inclusive/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g13882869-d259238-Reviews-Occidental_Cozumel-San_Miguel_de_Cozumel_Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Occidental-Cozumel-All-Inclusive.h694758.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/occidental-cozumel/main.webp", "alt": "Occidental Cozumel: view of the resort", "credit": "Photo: Occidental Cozumel"}]
 ---

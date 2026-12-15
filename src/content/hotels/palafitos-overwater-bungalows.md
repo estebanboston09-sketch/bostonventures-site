@@ -24,5 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-palafitos-in-playa-del-carmen/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-palafitos-in-playa-del-carmen/", "checked": "2026-12"}, {"url": "https://lomashospitality.com/en/our-resorts", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d17676128-Reviews-Palafitos_Overwater_Bungalows-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://expedia.com/Playa-Del-Carmen-Hotels-Palafitos-Overwater-Bungalows-At-El-Dorado-Maroma.h22671135.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/palafitos-overwater-bungalows/main.webp", "alt": "Palafitos Overwater Bungalows: view of the resort", "credit": "Photo: Palafitos Overwater Bungalows"}]
 ---

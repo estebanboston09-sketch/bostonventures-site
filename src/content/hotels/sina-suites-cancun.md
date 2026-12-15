@@ -21,4 +21,5 @@ officialUrl: "https://www.sinasuitescancun.com/"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.sinasuitescancun.com/", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Property.h1142.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/Cancun-Hotels-Suites-Sina-Cancun.h1142.Hotel-Information", "checked": "2026-12"}, {"url": "https://oyster.com/cancun/hotels/suites-sina", "checked": "2026-12"}, {"url": "https://wanderlog.com/place/details/1052840/suites-sina", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154424-Reviews-Sina_Suites_Cancun_Solo_Adultos-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/sina-suites-cancun/main.webp", "alt": "Sina Suites Cancún: view of the resort", "credit": "Photo: Sina Suites Cancún"}]
 ---

@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://book.omnibees.com/chain/8402/hotel/17686?lang=en-US"
 sources: [{"url": "https://book.omnibees.com/chain/8402/hotel/17686?lang=en-US", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Suites-Cancun-Center.h1522212.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Cancun-Hotels-Suites-Cancun-Center.h1522212.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d531108-Reviews-Suites_Cancun_Centro-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/suites-cancun-center/main.webp", "alt": "Suites Cancún Center by Kavia: view of the resort", "credit": "Photo: Suites Cancún Center by Kavia"}]
 ---

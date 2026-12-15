@@ -24,4 +24,5 @@ officialUrl: "https://www.elcid.com/riviera-maya/ventus-at-marina-el-cid-spa-and
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.elcid.com/riviera-maya/ventus-at-marina-el-cid-spa-and-beach-resort/rooms/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-d13074109", "checked": "2026-12"}, {"url": "https://www.expedia.com/es/Cancun-Hoteles-Ventus-At-Marina-El-Cid-Spa-Beach-Resort-All-Inclusive.h20262777.Informacion-Hotel", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Ventus-At-Marina-El-Cid-Spa-Beach-Resort-All-Inclusive.h20262777.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/ventus-at-marina-el-cid-spa-and-beach-resort/main.webp", "alt": "Ventus at Marina El Cid Spa & Beach Resort: view of the resort", "credit": "Photo: Ventus at Marina El Cid Spa & Beach Resort"}]
 ---

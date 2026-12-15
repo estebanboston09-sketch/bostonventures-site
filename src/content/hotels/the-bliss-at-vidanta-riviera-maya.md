@@ -21,5 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://vidanta.com/web/riviera-maya/the-bliss-suites"
 sources: [{"url": "https://vidanta.com/web/riviera-maya/the-bliss-suites", "checked": "2026-12"}, {"url": "https://vidanta.com/web/riviera-maya/resort-hotels", "checked": "2026-12"}, {"url": "https://www.vidanta.com/en/web/riviera-maya/at-a-glance", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d4161606-Reviews-The_Bliss_at_Vidanta_Riviera_Maya-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d4161606-Reviews-The_Bliss_at_Vidanta_Riviera_Maya-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d4161606-Reviews-or10-The_Bliss_at_Vidanta_Riviera_Maya-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/the-bliss-at-vidanta-riviera-maya/main.webp", "alt": "The Bliss at Vidanta Riviera Maya: view of the resort", "credit": "Photo: The Bliss at Vidanta Riviera Maya"}]
 ---

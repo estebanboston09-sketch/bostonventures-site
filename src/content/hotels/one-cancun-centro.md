@@ -25,5 +25,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://posadas.com/en/web/one/one-cancun-centro"
 sources: [{"url": "https://posadas.com/en/web/one/one-cancun-centro", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-One-Cancun-Centro.h8128963.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d6717452-Reviews-One_Cancun_Centro-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/one-cancun-centro/main.webp", "alt": "one Cancún Centro: view of the resort", "credit": "Photo: one Cancún Centro"}]
 ---

@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.nomadetulum.com"
 sources: [{"url": "https://www.nomadetulum.com", "checked": "2026-12"}, {"url": "https://guide.michelin.com/us/en/hotels-stays/tulum/nomade-tulum-8253", "checked": "2026-12"}, {"url": "https://www.mrandmrssmith.com/luxury-hotels/nomade-tulum", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d9459838-Reviews-Nomade_Temple_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Nomade-Tulum.h13008835.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/nomade-tulum/main.webp", "alt": "Nômade Temple Tulum: view of the resort", "credit": "Photo: Nômade Temple Tulum"}]
 ---
