@@ -43,7 +43,7 @@ export const GET: APIRoute = async () => {
       title: d.name, url: `/cenotes/${c.id}`,
       text: [
         `${d.name} (${d.aliases.join(', ')}) — ${d.type} cenote, area: ${d.area}. ${d.short} ${d.about}`,
-        r ? `Rated ${r.score}/5 on ${r.site} (${r.count} reviews, checked ${r.checked}).` : '',
+        d.ratings.map((x) => `Rated ${x.score}/5 on ${x.site} (${x.count} reviews, checked ${x.checked}).`).join(' '),
         d.fee ? `Price: ${d.fee.text} (${d.fee.source}).` : 'Price: not confirmed.', d.hours ? `Hours: ${d.hours.text} (${d.hours.source}).` : '',
         `Good for: ${d.goodFor.join(', ')}. Facilities: ${d.facilities.join(', ')}.`, d.noFacilities.length ? `Missing: ${list(d.noFacilities)}.` : '',
         `Visitors love: ${list(d.love)}. Complaints: ${list(d.complaints)}. Tips: ${list(d.tips)}.`,

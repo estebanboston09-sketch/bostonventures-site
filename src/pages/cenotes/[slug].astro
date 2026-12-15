@@ -45,7 +45,7 @@ const desc = `${d.short} Price visitors paid, hours, what people love and compla
       <h1 class="mt-2 text-3xl font-bold sm:text-5xl">{d.name}</h1>
       <p class="mt-3 max-w-2xl text-lg text-white/85">{d.short}</p>
       <div class="mt-4 flex flex-wrap gap-2">
-        {r && <a href={r.url} target="_blank" rel="noopener nofollow" class="rounded-full bg-sun px-3 py-1 text-sm font-bold text-navy">★ {r.score}/5 on {r.site} ({r.count?.toLocaleString('en-US')} reviews)</a>}
+        {d.ratings.map((x) => <a href={x.url} target="_blank" rel="noopener nofollow" class="rounded-full bg-sun px-3 py-1 text-sm font-bold text-navy">★ {x.score}/5 on {x.site}{x.count ? ` (${x.count.toLocaleString('en-US')} reviews)` : ''}</a>)}
         <span class="rounded-full bg-white/15 px-3 py-1 text-sm font-semibold">{TYPE_LABEL[d.type].label} cenote</span>
         <span class="rounded-full bg-white/15 px-3 py-1 text-sm font-semibold">{area.fromCancun}</span>
       </div>
