@@ -1,0 +1,26 @@
+---
+name: "Hotel Plaza Caribe"
+aliases: ["Plaza Caribe", "Hotel Plaza Caribe Cancún", "Plaza Caribe Cancun"]
+area: "downtown"
+address: "Calle Pino SM 23 Mz 1 Lt 19, Col. Centro, 77500 Cancún, Q.R."
+allInclusive: false
+adultsOnly: false
+rooms: 134
+priceLevel: 1
+bestFor: ["budget"]
+highlights: ["Directly across the street from the ADO bus terminal (Trip.com)", "Two outdoor pools plus a kids' pool and water play area", "Free parking and luggage storage", "Short walk to Mercado 23 and Las Palapas Park"]
+goodToKnow: ["Old, worn hotel: many recent reviews describe damp, mold and tired fixtures", "Breakfast costs extra (Expedia)", "No elevator (Expedia)", "No pets or service animals (Expedia)", "Mosquitoes around the garden, guests said"]
+location: {"lat": 21.16473, "lng": -86.82672}
+about: "A large, older budget hotel in the heart of downtown Cancún, facing the ADO bus terminal. It has two buildings around a garden with pools and a kids' splash area, a restaurant and free parking. People mainly use it for a night before or after a bus, and recent reviews warn that the rooms are badly worn."
+amenities: ["Two outdoor pools", "Kids' pool", "Restaurant", "Free parking", "Luggage storage", "Free Wi-Fi"]
+dining: [{"name": "Hotel restaurant", "type": "Continental breakfast 7–11:30 am and evening meals (Expedia, TripAdvisor)", "note": "breakfast MXN 190 per person"}]
+practical: [{"label": "Check-in / out", "value": "From 3 pm / noon (Expedia)"}, {"label": "Minimum age", "value": "18 to check in (Expedia)"}, {"label": "Breakfast", "value": "Continental, 7–11:30 am, MXN 190 per person (Expedia)"}, {"label": "City tax", "value": "MXN 85.40 per room per night (Expedia)"}, {"label": "Parking", "value": "Free on-site self-parking (Expedia)"}, {"label": "Pets", "value": "Not allowed, no service animals (Expedia)"}, {"label": "Elevator", "value": "None (Expedia)"}, {"label": "Airport", "value": "About 28 minutes by car (Expedia)"}]
+travelers: {"summary": "The location is the main reason people book: the ADO bus terminal is across the street, and luggage storage helps on travel days. Many guests also like the pool garden and some find the staff kind. Recent reviews are often harsh about the rooms, describing damp, mold, rusty fittings, worn linens and poor lighting, plus slow front desk help and a weak evening restaurant.", "praise": ["Right across from the ADO bus terminal", "Pleasant pool garden with a kids' area", "Some guests found the rooms quiet", "Useful luggage storage and free parking"], "complaints": ["Damp rooms with mold on walls and ceilings, several guests said", "Worn linens, rusty fixtures and poor lighting", "Front desk can be slow or unhelpful", "Simple food and a disappointing evening restaurant"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154407-Reviews-Hotel_Plaza_Caribe-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Plaza-Caribe.h17834.Hotel-Information"}]}
+extras: {"rooms": ["134 rooms in two buildings of three floors (Expedia)", "Family rooms available (TripAdvisor)"], "kids": ["Kids' pool and water play area (TripAdvisor, Expedia)"], "diningRules": ["Breakfast is not included in most rates (Expedia)"], "extraCosts": ["Breakfast MXN 190 per person (Expedia)"], "awards": [], "accessibility": ["No elevator (Expedia)", "Entrance ramp, one accessible parking space, accessible front desk and restaurant (Expedia)"], "warnings": ["Recent reviews report mold and damp in rooms; one July 2026 guest called it a health hazard", "Mosquitoes in the garden, guests said"], "pools": ["Two outdoor pools and a children's pool (Expedia)"], "activities": [], "spa": [], "wifi": "Free Wi-Fi (TripAdvisor).", "built": "Built 1981 (Expedia, Trip.com)", "beachReality": ["Not on the beach; Hotel Zone beaches are a bus or taxi ride away"], "walkable": ["ADO bus terminal, across the street (Trip.com)", "Mercado 23, about 3 minutes on foot (Expedia)", "Las Palapas Park, about 5 minutes on foot (Expedia)", "Mercado 28 / Plaza 28, about 16 minutes on foot (Expedia)"], "bestRooms": [], "avoidRooms": ["Room 119 (broken lock, gaps in the window) and room 139 (damp smell, poor window), guests said"]}
+ratings: [{"site": "TripAdvisor", "score": 3.4, "outOf": 5, "count": 507, "rank": "#122 of 252 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154407-Reviews-Hotel_Plaza_Caribe-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 7.8, "outOf": 10, "count": 1001, "url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Plaza-Caribe.h17834.Hotel-Information", "checked": "Dec 2026"}]
+airportMinutes: 28
+factsChecked: "2026-12"
+needsReview: false
+photos: []
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154407-Reviews-Hotel_Plaza_Caribe-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Plaza-Caribe.h17834.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.trip.com/hotels/cancun-hotel-detail-756969/hotel-plaza-caribe/", "checked": "2026-12"}]
+---
