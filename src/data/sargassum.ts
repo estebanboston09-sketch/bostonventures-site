@@ -89,3 +89,6 @@ export const SEASON = [
   { m: 'May', risk: 'abundant' }, { m: 'Jun', risk: 'excessive' }, { m: 'Jul', risk: 'excessive' }, { m: 'Aug', risk: 'abundant' },
   { m: 'Sep', risk: 'moderate' }, { m: 'Oct', risk: 'moderate' }, { m: 'Nov', risk: 'low' }, { m: 'Dec', risk: 'low' },
 ] as const;
+
+// Stable id for visitor beach reports (area + name, because some names repeat, e.g. Playa Mia).
+export const beachId = (b: Beach) => `${b.area}-${b.name}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

@@ -13,6 +13,6 @@ export default defineConfig({
   site: 'https://bostonventurestravel.com',
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [sitemap({ filter: (page) => !drafts.some((d) => page.endsWith(d)) && !page.endsWith('/404') })],
+  integrations: [sitemap({ filter: (page) => !drafts.some((d) => page.endsWith(d)) && !page.endsWith('/404') && !page.includes('/admin/') })],
   vite: { plugins: [tailwindcss()] },
 });

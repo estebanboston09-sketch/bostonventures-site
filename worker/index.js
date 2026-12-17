@@ -1,3 +1,5 @@
+import { handleReports } from './reports.js';
+
 // BostonVentures AI chat. Answers ONLY from /chat-data.json (built from the site's own hotels, guides,
 // tours and tools on every deploy). Switch to Claude by setting CHAT_PROVIDER to "claude" in wrangler.jsonc.
 
@@ -61,6 +63,7 @@ async function askClaude(env, system, messages) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith('/api/beach-reports')) return handleReports(request, env, url);
     if (url.pathname !== '/api/chat') return env.ASSETS.fetch(request);
     if (request.method === 'GET') return json({ ok: true, provider: env.CHAT_PROVIDER });
     if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);

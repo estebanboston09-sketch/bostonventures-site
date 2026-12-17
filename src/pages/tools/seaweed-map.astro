@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import 'leaflet/dist/leaflet.css';
-import { BEACHES, LEVELS, REPORT, SEASON, type Level } from '../../data/sargassum';
+import { BEACHES, LEVELS, REPORT, SEASON, beachId, type Level } from '../../data/sargassum';
 import { CAMS } from '../../data/beachcams';
 import { getCollection } from 'astro:content';
 const hotelPts = (await getCollection('hotels')).filter((h) => h.data.location).map((h) => ({ id: h.id, n: h.data.name, k: (h.data.aliases ?? []).join(' '), lat: h.data.location!.lat, lng: h.data.location!.lng }));
@@ -32,6 +32,7 @@ const faq = [
         <span class="rounded-full bg-white/10 px-3 py-1">🗓️ Latest official report: <b>{fmt(REPORT.date)}</b></span>
         <span class="rounded-full bg-white/10 px-3 py-1">📹 {CAMS.length} live cams, checked nightly</span>
         <button type="button" id="share" class="rounded-full bg-sun px-3 py-1 font-bold text-navy" data-track="seaweed_share">🔗 Share this map</button>
+        <button type="button" data-report-open class="rounded-full bg-white px-3 py-1 font-bold text-navy">📣 At the beach? Report it</button>
       </div>
     </div>
   </section>
@@ -42,7 +43,7 @@ const faq = [
         <h2 class="text-xl font-bold text-navy">✅ Where it's clear right now</h2>
         <p class="mt-1 text-sm text-ink/60">Low or no seaweed on the {fmt(REPORT.date)} report. 📹 = there's a live cam right there, so you can check with your own eyes.</p>
         <ul class="mt-3 grid grid-cols-1 gap-x-4 gap-y-1.5 text-sm sm:grid-cols-2">
-          {bestTop.map(({ b, cam }) => <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 shrink-0 rounded-full" style={`background:${LEVELS[b.level].color}`}></span><span><b>{b.name}</b> <span class="text-ink/50">· {b.area}</span></span>{cam && cam.d < 3 && <a href={`#cam-${cam.c.id}`} data-cam-jump={cam.c.id} class="ml-auto shrink-0 rounded-full bg-sand px-2 py-0.5 text-xs font-bold text-navy" aria-label={`Watch the live cam near ${b.name}`}>📹 Live</a>}</li>)}
+          {bestTop.map(({ b, cam }) => <li class="flex items-center gap-2" data-vr-beach={beachId(b)}><span class="h-2.5 w-2.5 shrink-0 rounded-full" style={`background:${LEVELS[b.level].color}`}></span><span><b>{b.name}</b> <span class="text-ink/50">· {b.area}</span> <span data-vr-badge></span></span>{cam && cam.d < 3 && <a href={`#cam-${cam.c.id}`} data-cam-jump={cam.c.id} class="ml-auto shrink-0 rounded-full bg-sand px-2 py-0.5 text-xs font-bold text-navy" aria-label={`Watch the live cam near ${b.name}`}>📹 Live</a>}</li>)}
         </ul>
         {worst.length > 0 && <p class="mt-4 rounded-xl bg-[#fff4e5] px-3 py-2 text-sm"><b class="text-[#a75a00]">⚠️ Skip for now:</b> {worst.map((b, i) => <>{i > 0 && ', '}{b.name} ({b.area}, {LEVELS[b.level].label.toLowerCase()})</>)}</p>}
       </section>
@@ -55,6 +56,48 @@ const faq = [
         <div id="hb-out" class="mt-3 text-sm" aria-live="polite"></div>
       </section>
     </div>
+
+    <section class="card mt-6 p-5" id="visitor-reports">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-bold text-navy">📣 What visitors on the beach say right now</h2>
+          <p class="mt-1 text-sm text-ink/60">Reports from people standing on the beach in the last 24 hours. Each one is checked with the phone's location, so only people really at that beach can send one.</p>
+        </div>
+        <button type="button" data-report-open class="btn-sun shrink-0">📣 I'm at the beach: report it</button>
+      </div>
+      <div id="vr-list" class="mt-4 text-sm" aria-live="polite"><p class="text-ink/50">Loading visitor reports…</p></div>
+      <div id="vr-photos" class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4"></div>
+    </section>
+
+    <dialog id="vr-dialog" class="m-auto w-[min(94vw,460px)] rounded-2xl p-0 shadow-xl backdrop:bg-navy/60">
+      <form method="dialog" class="p-5" id="vr-form">
+        <div class="flex items-start justify-between gap-3">
+          <h2 class="text-xl font-bold text-navy">📣 Report the seaweed</h2>
+          <button type="button" data-report-close class="rounded-full px-2 text-2xl leading-none text-ink/50" aria-label="Close">×</button>
+        </div>
+        <p class="mt-1 text-sm text-ink/60">You need to be on the beach. We use your phone's location only to check that, and we don't keep it.</p>
+        <div id="vr-step-loc" class="mt-4">
+          <button type="button" id="vr-locate" class="btn-sun w-full justify-center">📍 Find my beach</button>
+          <p id="vr-loc-msg" class="mt-2 text-sm" aria-live="polite"></p>
+        </div>
+        <div id="vr-step-form" class="mt-4 hidden">
+          <label for="vr-beach" class="text-sm font-bold text-navy">Beach</label>
+          <select id="vr-beach" class="field mt-1 w-full"></select>
+          <p class="mt-4 text-sm font-bold text-navy">How much seaweed is there?</p>
+          <div class="mt-2 grid grid-cols-3 gap-2" role="radiogroup" aria-label="Seaweed level">
+            <button type="button" data-vr-level="clear" class="vr-lv"><span class="text-2xl">🟢</span><b>Clear</b><span class="text-xs text-ink/60">little or none</span></button>
+            <button type="button" data-vr-level="some" class="vr-lv"><span class="text-2xl">🟡</span><b>Some</b><span class="text-xs text-ink/60">patches</span></button>
+            <button type="button" data-vr-level="lots" class="vr-lv"><span class="text-2xl">🔴</span><b>A lot</b><span class="text-xs text-ink/60">piles / smell</span></button>
+          </div>
+          <label for="vr-photo" class="mt-4 block text-sm font-bold text-navy">Photo <span class="font-normal text-ink/50">(optional, shown after a quick check)</span></label>
+          <input id="vr-photo" type="file" accept="image/*" capture="environment" class="mt-1 block w-full text-sm file:mr-3 file:rounded-full file:border-0 file:bg-sand file:px-3 file:py-1.5 file:font-bold file:text-navy" />
+          <label for="vr-note" class="mt-3 block text-sm font-bold text-navy">Note <span class="font-normal text-ink/50">(optional)</span></label>
+          <input id="vr-note" maxlength="140" placeholder="e.g. clear by the pier, some on the left side" class="field mt-1 w-full" />
+          <button type="button" id="vr-send" class="btn-sun mt-4 w-full justify-center" disabled>Send report</button>
+          <p id="vr-send-msg" class="mt-2 text-sm" aria-live="polite"></p>
+        </div>
+      </form>
+    </dialog>
 
     <div class="mt-6 grid gap-3 sm:grid-cols-3">
       <div class="card p-4"><p class="text-sm text-ink/60">Cancún to Tulum (100 points)</p><p class="mt-1 font-serif text-2xl font-bold text-navy">{REPORT.north.low + REPORT.north.none}% low or clear</p></div>
@@ -153,12 +196,14 @@ const faq = [
 
     <p class="mt-6 text-sm text-ink/60">Source: {REPORT.source}. For today's map, check the <a href={REPORT.officialUrl} target="_blank" rel="noopener" class="font-semibold underline">official Red de Monitoreo del Sargazo page</a>. A "low" beach is not guaranteed seaweed-free.</p>
   </div>
-  <script id="beaches" type="application/json" set:html={JSON.stringify({ beaches: BEACHES.filter((b) => b.at), levels: LEVELS, cams: CAMS, hotels: hotelPts, report: fmt(REPORT.date) })} />
+  <script id="beaches" type="application/json" set:html={JSON.stringify({ beaches: BEACHES.filter((b) => b.at).map((b) => ({ ...b, id: beachId(b) })), levels: LEVELS, cams: CAMS, hotels: hotelPts, report: fmt(REPORT.date) })} />
 </Base>
 <style is:global>
   .sw-pin { width: 18px; height: 18px; border-radius: 9999px; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
   .cam-pin { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9999px; background: #fff; font-size: 15px; box-shadow: 0 2px 6px rgba(0,0,0,.35); border: 2px solid #0A6E94; }
   .leaflet-popup-content { margin: 12px 14px; font-family: var(--font-sans); }
+  .vr-lv { display: flex; flex-direction: column; align-items: center; gap: 2px; border-radius: 14px; padding: 10px 4px; background: #f6f1e7; border: 2px solid transparent; }
+  .vr-lv[aria-checked='true'] { border-color: #0A6E94; background: #fff; }
   #map .leaflet-control-zoom a { width: 40px; height: 40px; line-height: 40px; font-size: 22px; }
 </style>
 <script>
@@ -167,10 +212,12 @@ const faq = [
   const map = L.map('map', { scrollWheelZoom: false, zoomSnap: 0.5, tapTolerance: 20 } as any).setView([20.9, -87.0], 8);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19 }).addTo(map);
   const pts: [number, number][] = [];
+  const markers: Record<string, { m: any; html: string }> = {};
   beaches.forEach((b: any) => {
     const lv = levels[b.level];
     const icon = L.divIcon({ className: '', html: `<div class="sw-pin" style="background:${lv.color}"></div>`, iconSize: [18, 18], iconAnchor: [9, 9] });
-    L.marker(b.at, { icon, title: b.name }).bindPopup(`<p style="font-weight:700;color:#0A6E94;margin:0">${b.name}</p><p style="margin:2px 0;font-size:12px;color:#456">${b.area}</p><p style="margin:6px 0 0"><b style="color:${lv.color}">● ${lv.label}</b> (${lv.es})</p><p style="margin:4px 0 0;font-size:12px">${lv.advice}</p>`).addTo(map);
+    const html = `<p style="font-weight:700;color:#0A6E94;margin:0">${b.name}</p><p style="margin:2px 0;font-size:12px;color:#456">${b.area}</p><p style="margin:6px 0 0"><b style="color:${lv.color}">● ${lv.label}</b> (${lv.es}) <span style="font-size:11px;color:#678">official, ${report}</span></p><p style="margin:4px 0 0;font-size:12px">${lv.advice}</p>`;
+    markers[b.id] = { m: L.marker(b.at, { icon, title: b.name }).bindPopup(html).addTo(map), html };
     if (!b.area.startsWith('Mahahual')) pts.push(b.at);
   });
   const camIcon = L.divIcon({ className: '', html: '<div class="cam-pin">📹</div>', iconSize: [28, 28], iconAnchor: [14, 14] });
@@ -278,4 +325,84 @@ const faq = [
   }));
   const condSec = document.getElementById('conditions')!;
   new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { loadCond('cancun'); o.disconnect(); } }, { rootMargin: '300px' }).observe(condSec);
+  // ---- Visitor reports (stored in Cloudflare D1 via /api/beach-reports)
+  const VR: Record<string, { label: string; dot: string; color: string }> = {
+    clear: { label: 'Clear', dot: '🟢', color: '#22B07D' }, some: { label: 'Some seaweed', dot: '🟡', color: '#C99A00' }, lots: { label: 'A lot of seaweed', dot: '🔴', color: '#D7263D' },
+  };
+  const byId: Record<string, any> = Object.fromEntries(beaches.map((b: any) => [b.id, b]));
+  const ago = (t: number, now: number) => { const m = Math.max(1, Math.round((now - t) / 60000)); return m < 60 ? `${m} min ago` : `${Math.round(m / 60)} h ago`; };
+  const ph = (e: string, p: object = {}) => (window as any).posthog?.capture(e, p);
+  const loadReports = async () => {
+    const list = document.getElementById('vr-list')!, photosEl = document.getElementById('vr-photos')!;
+    try {
+      const r = await fetch('/api/beach-reports');
+      if (!r.ok) throw new Error(String(r.status));
+      const d = await r.json();
+      const rows = d.beaches.filter((x: any) => byId[x.beach]).sort((a: any, b: any) => b.at - a.at);
+      list.innerHTML = rows.length
+        ? `<ul class="grid gap-x-4 gap-y-1.5 sm:grid-cols-2">${rows.map((x: any) => { const b = byId[x.beach], v = VR[x.latest]; return `<li>${v.dot} <b>${esc(b.name)}</b> <span class="text-ink/50">· ${esc(b.area)}</span>: <b style="color:${v.color}">${v.label}</b> <span class="text-ink/50">(${ago(x.at, d.now)}${x.count > 1 ? `, ${x.count} reports` : ''})</span></li>`; }).join('')}</ul>`
+        : '<p class="text-ink/60">No visitor reports in the last 24 hours yet. At the beach? Be the first to tell everyone what it looks like.</p>';
+      photosEl.innerHTML = d.photos.filter((p: any) => byId[p.beach]).map((p: any) => { const b = byId[p.beach], v = VR[p.level]; return `<figure class="overflow-hidden rounded-xl bg-sand"><img src="/api/beach-reports/photo/${p.id}" alt="Visitor photo of ${esc(b.name)}" loading="lazy" class="aspect-[4/3] w-full object-cover" /><figcaption class="p-2 text-xs">${v.dot} <b>${esc(b.name)}</b> · ${ago(p.created, d.now)}${p.note ? `<br><span class="text-ink/70">“${esc(p.note)}”</span>` : ''}</figcaption></figure>`; }).join('');
+      for (const x of rows) {
+        const v = VR[x.latest], line = `<p style="margin:6px 0 0;font-size:12px">📣 Visitors: <b style="color:${v.color}">${v.dot} ${v.label}</b> (${ago(x.at, d.now)}${x.count > 1 ? `, ${x.count} reports` : ''})</p>`;
+        markers[x.beach]?.m.setPopupContent(markers[x.beach].html + line);
+        const badge = document.querySelector(`[data-vr-beach="${x.beach}"] [data-vr-badge]`);
+        if (badge) badge.innerHTML = `<span class="rounded-full bg-sand px-1.5 text-xs" title="Visitor report">${v.dot} ${ago(x.at, d.now)}</span>`;
+      }
+    } catch { list.innerHTML = '<p class="text-ink/60">Visitor reports could not load right now.</p>'; }
+  };
+  loadReports();
+
+  const dlg = document.getElementById('vr-dialog') as HTMLDialogElement;
+  const sel = document.getElementById('vr-beach') as HTMLSelectElement, sendBtn = document.getElementById('vr-send') as HTMLButtonElement;
+  const locMsg = document.getElementById('vr-loc-msg')!, sendMsg = document.getElementById('vr-send-msg')!;
+  let pos: GeolocationCoordinates | null = null, level = '';
+  document.querySelectorAll('[data-report-open]').forEach((b) => b.addEventListener('click', () => { dlg.showModal(); ph('beach_report_open'); }));
+  document.querySelector('[data-report-close]')!.addEventListener('click', () => dlg.close());
+  document.getElementById('vr-locate')!.addEventListener('click', () => {
+    if (!navigator.geolocation) { locMsg.textContent = "Your browser can't share your location, so you can't send a report from here."; return; }
+    locMsg.textContent = 'Finding you…';
+    navigator.geolocation.getCurrentPosition((p) => {
+      pos = p.coords;
+      const here: [number, number] = [p.coords.latitude, p.coords.longitude], slack = Math.min(p.coords.accuracy || 0, 500) / 1000;
+      const near = beaches.map((b: any) => ({ b, d: kmTo(here, b.at) })).sort((x: any, y: any) => x.d - y.d);
+      const ok = near.filter((x: any) => x.d - slack <= 1);
+      if (!ok.length) { locMsg.innerHTML = `You don't seem to be at a beach on our map. The closest is <b>${esc(near[0].b.name)}</b>, about ${near[0].d.toFixed(1)} km away. Come back when you're on the sand!`; ph('beach_report_far', { km: Math.round(near[0].d) }); return; }
+      sel.innerHTML = ok.map((x: any) => `<option value="${x.b.id}">${esc(x.b.name)} (${esc(x.b.area)})</option>`).join('');
+      locMsg.textContent = '';
+      document.getElementById('vr-step-loc')!.classList.add('hidden');
+      document.getElementById('vr-step-form')!.classList.remove('hidden');
+    }, () => { locMsg.textContent = 'We need your location to check you are at the beach. Allow location for this site and try again.'; }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-vr-level]').forEach((b) => b.addEventListener('click', () => {
+    level = b.dataset.vrLevel!;
+    document.querySelectorAll('[data-vr-level]').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+    sendBtn.disabled = false;
+  }));
+  const shrink = (file: File) => new Promise<string | null>((res) => {
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 1000 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(img.src); res(c.toDataURL('image/jpeg', 0.72));
+    };
+    img.onerror = () => res(null);
+    img.src = URL.createObjectURL(file);
+  });
+  sendBtn.addEventListener('click', async () => {
+    if (!pos || !level) return;
+    sendBtn.disabled = true; sendMsg.textContent = 'Sending…';
+    const f = (document.getElementById('vr-photo') as HTMLInputElement).files?.[0];
+    const photo = f ? await shrink(f) : null;
+    try {
+      const r = await fetch('/api/beach-reports', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ beach: sel.value, level, lat: pos.latitude, lng: pos.longitude, acc: pos.accuracy, note: (document.getElementById('vr-note') as HTMLInputElement).value, photo }) });
+      const d = await r.json();
+      if (!r.ok) { sendMsg.textContent = d.error || 'Something went wrong. Try again.'; sendBtn.disabled = false; ph('beach_report_error', { status: r.status }); return; }
+      sendMsg.innerHTML = `<b>Thank you!</b> Your report for ${esc(d.beach)} is live.${d.extraPending ? ' Your photo/note will show after a quick check.' : ''}`;
+      ph('beach_report_sent', { beach: sel.value, level, photo: !!photo });
+      loadReports();
+      setTimeout(() => dlg.close(), 2500);
+    } catch { sendMsg.textContent = 'No connection. Try again in a minute.'; sendBtn.disabled = false; }
+  });
 </script>
