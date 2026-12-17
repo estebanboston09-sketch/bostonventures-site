@@ -1,0 +1,25 @@
+---
+name: "Sotavento Hotel & Yacht Club"
+aliases: ["Hotel Sotavento & Yacht Club", "Sotavento Hotel and Yacht Club", "Hotel Sotavento Cancún", "Sotavento Cancun"]
+area: "hotel-zone"
+address: "Blvd. Kukulcán Km 4, Calle del Pescador, Lote D-8-4, Zona Hotelera, 77500 Cancún, Q.R."
+allInclusive: false
+adultsOnly: false
+priceLevel: 1
+bestFor: ["budget"]
+highlights: ["Low-rise budget hotel on the Nichupté Lagoon at Km 4, with its own small marina (Expedia)", "Outdoor pool and kids' pool with lagoon views (Expedia, TripAdvisor)", "Playa Tortugas is about 10 minutes on foot (Expedia)", "Free parking (TripAdvisor)"]
+goodToKnow: ["Not on the beach: it faces the lagoon, and you cross the busy boulevard to reach the sea", "No elevator; buildings are two floors (Expedia)", "Two reviews (Jan 2024, May 2026) report items stolen from rooms", "No pets and no service animals (Expedia)"]
+location: {"lat": 21.14332, "lng": -86.79101}
+about: "A simple, low-rise hotel spread over several two-floor buildings on the lagoon side of the Hotel Zone at Km 4. It has a shaded pool with lagoon and marina views, a small restaurant and a bar, and Playa Tortugas and the Isla Mujeres ferry area are within walking distance. Prices are low, but many reviews describe musty, dated rooms and uneven service."
+amenities: ["Outdoor pool", "Kids' pool", "Marina", "Restaurant", "Pool bar", "Free parking"]
+dining: [{"name": "La Palapa", "type": "Restaurant (Expedia)"}, {"name": "Pool bar", "type": "Poolside bar (Expedia)"}]
+practical: [{"label": "Check-in / out", "value": "From 3 pm / noon (Expedia)"}, {"label": "Minimum age", "value": "18 to check in (Expedia)"}, {"label": "City tax", "value": "About US$4.31 per room per night (Expedia)"}, {"label": "Pool hours", "value": "8 am to 8 pm (Expedia)"}, {"label": "Parking", "value": "Free but limited on site (TripAdvisor, Expedia)"}, {"label": "Elevator", "value": "None (Expedia)"}, {"label": "Pets", "value": "Not allowed, no service animals (Expedia)"}, {"label": "Airport", "value": "About 37 minutes by car (Expedia)"}]
+travelers: {"summary": "Guests who like it point to the low price, the quiet nights, the shaded pool with lagoon views and a handy spot near shops, restaurants and Playa Tortugas. Complaints are frequent, though: musty or moldy rooms, worn linens and few towels, Wi-Fi that mainly works in the lobby, uneven service, and two reports of theft from rooms. Crossing the boulevard to the beach was called dangerous by one guest.", "praise": ["Cheap for the Hotel Zone", "Quiet at night", "Shaded pool with lagoon and marina views", "Walkable to shops, restaurants and Playa Tortugas"], "complaints": ["Musty or moldy rooms and worn linens", "Wi-Fi mostly limited to the lobby", "Uneven staff service and problems with breakfast and tour bookings", "Thefts from rooms reported in Jan 2024 and May 2026"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d629119-Reviews-Sotavento_Hotel_Yacht_Club-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com.sg/h2539896.Hotel-Information"}]}
+extras: {"rooms": ["Spread over 13 low buildings of 2 floors (Expedia)", "Rooms have air conditioning, a safe and a flat-screen TV (TripAdvisor)"], "kids": ["Children's pool (Expedia)"], "diningRules": [], "extraCosts": ["Airport shuttle for a surcharge (Expedia)"], "awards": [], "accessibility": ["No elevator (Expedia)", "10 accessible parking spaces; Expedia says wheelchair access has limitations"], "warnings": ["Thefts from rooms reported by guests in Jan 2024 and May 2026 (TripAdvisor)", "Crossing Blvd. Kukulcán to the beach is risky, a guest said"], "pools": ["Outdoor pool and children's pool, open 8 am–8 pm (Expedia)"], "activities": [], "spa": [], "wifi": "Free Wi-Fi listed (Expedia); guests said it mostly works only in the lobby.", "beachReality": ["No beach of its own; the hotel is on the lagoon", "Playa Tortugas is about 10 minutes on foot and Playa Langosta about 19 (Expedia)"], "walkable": ["Playa Tortugas, about 10 minutes on foot (Expedia)", "Teatro de Cancún and the Escénica Tower, about 5 minutes on foot (Expedia)", "Starbucks and Las Hijas de la Tostada, about 10–11 minutes on foot (Expedia)"], "bestRooms": [], "avoidRooms": []}
+ratings: [{"site": "TripAdvisor", "score": 3.1, "outOf": 5, "count": 661, "rank": "#165 of 254 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d629119-Reviews-Sotavento_Hotel_Yacht_Club-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 7.2, "outOf": 10, "count": 1002, "url": "https://www.expedia.com.sg/h2539896.Hotel-Information", "checked": "Dec 2026"}]
+airportMinutes: 37
+factsChecked: "2026-12"
+needsReview: false
+photos: []
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d629119-Reviews-Sotavento_Hotel_Yacht_Club-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/h2539896.Hotel-Information", "checked": "2026-12"}]
+---
