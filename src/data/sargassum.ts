@@ -14,11 +14,13 @@ export const LEVELS: Record<Level, { label: string; es: string; color: string; a
 };
 
 export const REPORT = {
-  date: '2026-12-07',
+  date: '2026-12-16',
   source: 'Semáforo del Sargazo, SEMA Quintana Roo (Red de Monitoreo del Sargazo)',
   officialUrl: 'https://www.facebook.com/search/top?q=Red%20de%20Monitoreo%20del%20Sargazo%20de%20Quintana%20Roo',
-  north: { total: 100, excessive: 0, abundant: 1, moderate: 10, low: 86, none: 3 },
-  south: { total: 40, excessive: 2, abundant: 1, moderate: 1, low: 34, none: 2 },
+  // 2026-12-16 report: statewide 122 low, 11 moderate, 2 abundant (Punta Molas, Bacalar Chico), 5 none, 0 excessive.
+  // Those totals are identical to the 2026-12-14 report, so the north/south split below is the one published for 12-14.
+  north: { total: 100, excessive: 0, abundant: 1, moderate: 8, low: 88, none: 3 },
+  south: { total: 40, excessive: 0, abundant: 1, moderate: 3, low: 34, none: 2 },
 };
 
 export type Beach = { name: string; area: string; level: Level; at?: [number, number] };
@@ -56,7 +58,7 @@ export const BEACHES: Beach[] = [
   { area: 'Playa del Carmen', name: 'Playacar Fase 1', level: 'low', at: [20.616, -87.076] },
   { area: 'Playa del Carmen', name: 'Playacar Fase 2', level: 'low', at: [20.602, -87.086] },
   // Cozumel
-  { area: 'Cozumel', name: 'Punta Molas', level: 'low', at: [20.591, -86.734] },
+  { area: 'Cozumel', name: 'Punta Molas', level: 'abundant', at: [20.591, -86.734] },
   { area: 'Cozumel', name: 'Playa Xhanan', level: 'low' },
   { area: 'Cozumel', name: 'Playa El Castillo', level: 'low', at: [20.517, -86.788] },
   { area: 'Cozumel', name: 'Playa Mezcalitos', level: 'low', at: [20.476, -86.813] },
