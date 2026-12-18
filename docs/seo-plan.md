@@ -98,6 +98,9 @@ When the list runs out, pick the next question tourists search that no guide ans
 Merge `guia/<slug>` into `main` and push. The site deploys automatically and the sitemap updates itself. Then send him the live link, `https://bostonventurestravel.com/guides/<slug>`, and remind him to request indexing in Google Search Console (URL inspection → **Request indexing**).
 
 
+## Hotels Esteban reviewed on video (Esteban, 2026-12-17)
+When a hotel gets a new video review, write the page body from the video's own transcript, not a short summary: keep the `## Category — score` headings, and under each one cover everything he says (what's in the room, each restaurant by name, each pool, prices he mentions, tips, complaints), with bold lead-ins, in his first-person voice, so someone who only reads gets the full review. End with `## Would I recommend it?`. Never add facts he didn't say (no invented restaurant names or prices). Don't name the transfer company; it's only "the company I use for transfers". The 8 existing reviews were rewritten this way on 2026-12-17 (about 400 to 1,250 words each).
+
 ## Nightly hotel batch (20 hotels per night, goal: every hotel in Cancún and the Riviera Maya)
 
 Esteban wants every major Cancún / Riviera Maya hotel on the site. Each night, **in addition to the guide**, add the next 20 hotels (Esteban, Nov 2026: finish Cancún first, then the hotels in and around Playa del Carmen) from the list below (rows marked ⭐ first: those are hotels visitors searched for and didn't find) that are not marked ✅ (and whose file does not exist on `main`). Mark each one you add with ✅ and its slug in the same commit. **Add hotels with bad reviews too** (see "Never skip a hotel" below): the site is honest, not a list of only good hotels.
