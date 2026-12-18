@@ -20,20 +20,65 @@ extras: {"pools": ["13 pools across the resort", "Swim-up and poolside bars", "S
 ratings: [{"site": "TripAdvisor", "score": 4.6, "outOf": 5, "url": "https://www.tripadvisor.com/Hotel_Review-d186909", "checked": "Nov 2026", "count": 3901, "rank": "#32 of 252 hotels in Cancún"}, {"site": "Booking.com", "score": 8.2, "outOf": 10, "count": 665, "url": "https://www.booking.com/hotel/mx/hilton-cancun-mar.html", "checked": "Nov 2026"}, {"site": "Google", "score": 4.6, "outOf": 5, "count": 4239, "url": "https://www.google.com/maps/search/?api=1&query=Hilton%20Cancun%20Mar%20Caribe%20All-Inclusive%20Resort%20hotel", "checked": "Nov 2026"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-d186909", "checked": "2026-11"}]
 ---
+A recently renovated, 540-room all-inclusive right in the heart of the Hotel Zone, with eight restaurants, several pools, a beach, a spa and the full package. When I stayed, rates for the room and package I show were roughly 7,000 to 10,000 pesos a night (about $350 to $500), depending on the season, and it's about an 18-minute drive from the airport. Here's everything I saw, so you can read it without watching the video.
 
 ## Room — 9.5
-Recently remodeled, very clean, with a comfortable bed, a soaking tub, a big separate shower, a mini-fridge with drinks, a decent TV and a balcony with two loungers. I had a partial ocean and pool view. It's not huge, but plenty for two.
+**Size and feel:** I had a regular king room. It's a bit smaller than I expected, but the finishes are really nice, with wooden touches, and everything was clean and tidy. Lots of light comes in, so it feels bright.
 
-One catch: rooms facing the restaurant entrances hear the sliding doors all day, so ask for a room away from them.
+**Bathroom:** a good-size soaking tub with a little bench, two sinks, a separate toilet, and a shower that easily fits two people (one can even sit). Clean everywhere, with nice details.
+
+**Minibar and extras:** the fridge had beers (Dos Equis and others), chips, Sprite, water and juices. The juices make me think it's set up for families. There's a coffee machine, a safe, lots of closet space, extra blankets and an iron.
+
+**Bed:** king size and really comfy, with good pillows. Two adults fit with no problem, and I slept well.
+
+**TV and balcony:** a pretty big TV and a small seating area. The balcony has two hammocks and gets a nice breeze. My view was the pool on the left with a building in the middle and a little bit of ocean; if you want a full ocean view it costs more.
+
+**The one catch:** our room was right in front of the restaurant doors, and we could hear them sliding open and closed. When you book or check in, ask for a room away from the restaurant entrances.
 
 ## Food & Drinks — 9
-There are 8 restaurants and 12 dining venues in total. The Vela buffet is fine; the grill station is the best part. The must-do is **La Luce**, the Italian restaurant with glass walls facing the lagoon at sunset — reserve ahead. Azulinda café is open 24/7 for ice cream, crepes and sandwiches. Drinks are mid-tier (Hornitos, Bacardi), fair for the price, and waiters come to you at the pools and on the beach.
+**Overall:** this is where a lot of all-inclusives let you down, and the Hilton actually delivers. There are eight restaurants and 12 places to eat and drink in total: buffets, specialty restaurants, bars and a café.
+
+**The buffet (Vela):** a solid all-day option with a lot of food, but it's hit or miss. My tip, here and at every hotel: skip the regular buffet line and go straight to the grill station. It's freshly grilled and has way more flavor.
+
+**La Luce, the Italian restaurant, is the one to book.** The food was great (the pizza especially), but the reason is the view. It faces the Nichupté Lagoon and it's all glass, so when the sun sets the whole room turns orange, like sitting inside a golden room. Make a reservation: ask the concierge when you check in. They told us 6 p.m. is the best time for the sunset.
+
+**Drinks:** mid-tier brands like Hornitos tequila and Bacardí. Not top shelf, but not mystery liquor from plastic bottles either. For the price, it's fair.
+
+**Snacks all day:**
+- The **pool bar** has burgers, hot dogs and fruit
+- A **beach bar** at sand level, plus waiters who come to you
+- **Azulinda**, a 24/7 café with ice cream, sandwiches and crepes, for late nights after the casino or the shows
+
+**Room service** is 24/7 and included. We had so much food we never needed it. We didn't try the steakhouse, but we heard good things about it.
 
 ## Beach & Pool — 9
-Two large main pools, a kids' pool with a water-park playground and tipping bucket, and small adults-only hot tubs on the edge with ocean views. The pool bar does burgers, hot dogs and fruit. The beach is down a set of stairs, with plenty of palapas and good swimming. There was little sargassum during my visit.
+**Pools:** two big main pools, plus a separate kids' pool with its own water-park setup: slides and the classic bucket that tips water on the kids, who go crazy for it. On the edge of the hotel there are small adults-only hot tubs looking straight at the ocean. The pools are clean and well kept, and the vibe is relaxed, with a few daytime activities but nothing crazy, since it's a family hotel.
+
+**Getting to the beach:** you walk down some stairs from the pool level. It's quick and easy.
+
+**The beach:** a proper beach. When we went there was barely any sargassum, which in Cancún is always a gamble. There are plenty of palapas for shade even when the hotel is full. The water had a few waves, which made it fun, and the sand goes out a long way, so you can walk quite far before it gets deep. There's a long stretch of sand to walk along, and beach volleyball.
+
+**Service at the beach:** there's a beach bar, and waiters walk around, so you never have to get up for a drink. On a hot day that makes a real difference.
 
 ## Activities — 10 for families, 8 for party seekers
-Supervised kids club, a teen room (ping pong, PS5, Nintendo Switch, big TV), pool activities, beach volleyball and a casino night with fake money. The full schedule is in the Hilton app. This is a family hotel, not a party hotel — hence the two scores.
+**The app:** the Hilton app has the full activities calendar with times. They usually email you the link after you book.
+
+**Kids:** besides the water-park pool, there's a supervised kids' club where you can drop your kids off while you enjoy the beach. For parents that's a massive deal.
+
+**Teens:** their own room with ping pong, a PlayStation 5, a Nintendo Switch and a big TV. Teenagers are usually the hardest to please at an all-inclusive, and this one has it figured out.
+
+**Adults:** pool activities, beach volleyball and water sports in the day. At night there's a nightclub-style night and a casino night. We went to the casino night: you play with fake money at blackjack, roulette and poker, and it was a lot of fun, with a good crowd.
+
+**Who it's not for:** this is a family hotel, not a party hotel. If you want nightclub, spring-break energy, book somewhere like Temptation or an Oasis hotel closer to the nightlife strip. For families, or couples who want activities without the chaos, it's a 10; for the party crowd, an 8.
 
 ## Service — 9
-The main check-in was full, so they moved us to VIP check-in. The concierge booked La Luce for us. Staff everywhere were friendly and helpful; no complaints.
+**Check-in:** the main check-in was full, so they took us to the VIP desk: separate, faster, no line. It set the tone for the whole stay.
+
+**Concierge:** the check-in staff sent us straight to the concierge, who booked La Luce for us and gave recommendations based on what we like, like the 6 p.m. sunset table.
+
+**Everyone else:** waiters at the pool, staff on the beach, people in the hallways: all attentive, friendly and smiling. Keeping that up in a hotel this big isn't easy, and they pulled it off.
+
+**Why a 9 and not a 10:** I asked to change rooms because of the noisy restaurant doors, and they said no, with no compensation. That was the only letdown.
+
+## Would I recommend it?
+**Yes,** for families and couples who want a polished, well-run hotel in a great location without spending $700 to $1,000 a night. The Hilton brand delivers here. Just ask for a room away from the restaurant doors.

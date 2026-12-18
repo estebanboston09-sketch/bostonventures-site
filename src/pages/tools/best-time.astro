@@ -34,8 +34,9 @@ const faq = [
       <div id="top" class="mt-5 grid gap-3 sm:grid-cols-3"></div>
     </section>
 
-    <div class="mt-6 overflow-x-auto rounded-2xl ring-1 ring-navy/10">
-      <table class="w-full min-w-[640px] bg-white text-sm">
+    <!-- The table scrolls inside its own box so the header row and the month column always stay visible. -->
+    <div class="mt-6 max-h-[75vh] overflow-auto rounded-2xl ring-1 ring-navy/10">
+      <table class="sticky-table w-full min-w-[640px] bg-white text-sm">
         <thead class="bg-sand text-left"><tr>
           <th class="p-3">Month</th><th class="p-3">High</th><th class="p-3">Sea</th><th class="p-3">Rain days</th><th class="p-3">Hurricanes</th><th class="p-3">Seaweed</th><th class="p-3">Crowds</th><th class="p-3">Prices</th>
         </tr></thead>

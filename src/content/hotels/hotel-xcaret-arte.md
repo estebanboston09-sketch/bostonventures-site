@@ -18,18 +18,79 @@ extras: {"pools": ["Rooftop pools with panoramic views", "Main pool with a swim-
 ratings: [{"site": "TripAdvisor", "score": 4.7, "outOf": 5, "url": "https://www.tripadvisor.com/Hotel_Review-d23353929", "checked": "Nov 2026", "count": 7062, "rank": "#17 of 314 hotels in Playa del Carmen"}, {"site": "Booking.com", "score": 9.1, "outOf": 10, "count": 364, "url": "https://www.booking.com/hotel/mx/xcaret-arte-all-parks-amp-tours-47-all-inclusive.html", "checked": "Nov 2026"}, {"site": "Google", "score": 4.5, "outOf": 5, "count": 6494, "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Xcaret%20Arte%20hotel", "checked": "Nov 2026"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-d23353929", "checked": "2026-11"}]
 ---
+Hotel Xcaret Arte sits inside the Xcaret complex in Playa del Carmen, about 45 minutes south of Cancún airport. It's an all-inclusive built around nature: jungle everywhere, a man-made river running through it, and entry to most Xcaret parks included in your stay. I stayed in a Casa de los Artistas ocean-view suite, which was about $1,300 a night, so every score below holds it to that standard. Here's everything I saw, so you can read it without watching the video.
 
 ## Room — 8.5
-Ocean view, very clean, with an Apple TV and 24/7 room service. A nice room — but not as luxurious as $1,300 a night should feel.
+**Closet and entry:** plenty of wardrobe space, a safe, extra pillows, three robes, laundry bags and slippers that are clearly better quality than at most hotels.
+
+**Shower:** fits two people comfortably, with shampoo and conditioner. If you're tall you might reach the ceiling. It's a nice bathroom, but I expected it to be bigger and fancier for the price.
+
+**Two fun details:** the toilet room has glass that switches from frosted to clear, so you can have the view (I'm not sure why you'd want to). And there's a phone inside the toilet area in case you need help, something I'd never seen before.
+
+**Sink area and tub:** a vanity with lotion and mouthwash, and a tub that fits one person comfortably (maybe two). It comes with bath salts and bubbles, which most hotels with tubs don't include. That's where you feel the luxury.
+
+**Beds:** our room had two beds. They're not huge, but two fairly big people still fit, and they're comfy.
+
+**TV:** it has Apple TV, which you don't see often.
+
+**Minibar:** Corona and Corona Light, sodas, juices, different sizes of water, and a little stash of Mexican candy and gummies. They also left new Xcaret-branded thermoses you can keep and carry around for refills.
+
+**The view:** this is the best part. A sofa, a hammock and a lounge spot, all looking at the ocean, with the man-made river below (people were kayaking) and swim-out pools underneath. Because the room is so open, you get the view from everywhere.
+
+**Why only 8.5:** it's a great room with a stunning view, but it doesn't look like $1,300 a night.
 
 ## Food & Drinks — 8.5
-Casa de los Artistas is the only room type with access to every restaurant across the whole resort; the other houses are limited to their own restaurants, about 4 each. The Mercado buffet is big and good, and the grill station is the best part. Specialty restaurants have premium items like octopus. The pre-made desserts look great but are average; the ice cream and crepes are excellent. Kibi Kibi, the house's specialty restaurant, wasn't our favorite. The misses were about taste, not ingredient quality.
+**How restaurant access works (important):** the resort is split into "houses" (Xcaret Arte, Xcaret México and others), and each has its own restaurants. Normally you can only eat at your own house's restaurants, about four of them. Casa de los Artistas lets you eat at every restaurant across the whole resort, and that changes everything.
+
+**The Market (main buffet):** really good, with impressive variety and quality. My usual tip applies: go straight to the grill station for freshly cooked food with way more flavor.
+
+**Specialty restaurants:** this is where you feel what you're paying for. When the all-inclusive menu has octopus, you know it's not a budget resort. The quality of ingredients and the range of options are genuinely impressive.
+
+**Desserts:** the pre-made desserts look incredible, Instagram-worthy, but taste like a 6 or 7. A bit better than other all-inclusives, but they don't match how they look. The exceptions were the ice cream and the crepes, which were amazing. Skip the pastry towers and go to the crepe station or the ice cream. (The "vegan option" at the ice cream was a bowl of ice cubes, which made me laugh.)
+
+**Kibi Kibi**, our house's specialty restaurant, wasn't our favorite. That was personal taste, not quality.
+
+**My honest warning:** if you don't get Casa de los Artistas and you're paying around $1,000 a night limited to four restaurants, I've stayed at hotels at half the price with way more choice. Without full access I'd rate the food a 7.5 to 8.
 
 ## Beach & Pool — 9
-Around 50 pools, from ones right outside the rooms to big ones by the beach, plus a man-made saltwater river for paddling, with sandy patches. The beach itself is small and rocky, with no volleyball.
+**The pools:** I've never seen anything like it. There must be around 50 pools: outside the rooms, in the middle of the resort, by the river, by the beach, in the jungle, big ones, small ones, ones with bars. Whatever kind of pool you want, it exists here several times over.
+
+**The man-made river:** it runs through the whole resort with real ocean water, and you can paddleboard or kayak on it (you have to reserve beforehand). Along the river there are small private sandy areas that feel like a real beach: beautiful, calm and unique.
+
+**The actual beach:** honestly, one of the weakest I've seen at a resort this level. It's really small and a bit rocky, there's no room even for beach volleyball, and there aren't many hammocks or places to sit. It doesn't match the rest of the resort, but the river beaches and the pools make up for it, so it doesn't ruin the stay. If the biggest, nicest beach is what you care about, this isn't the place.
 
 ## Activities — 10
-Most Xcaret parks are included; ATVs are extra (about $70 USD per person). There's paddling on the river, padel and tennis courts, a water park with slides at Xcaret México, an arcade, a kids club, a teen area, and a speakeasy and cantina at night. Fun, but not a party scene. The best activities of any hotel in the region.
+**Inside the resort:**
+- Paddleboarding and kayaking on the river
+- Padel and tennis courts
+- A full water park with slides in the new Xcaret México section. I'm 28 and had a blast on the highest slide, so it's not just for kids.
+- An arcade room
+- A full kids' club where you drop them off and they handle everything
+- A teen area with ping pong, air hockey and more
+- At night, a speakeasy and a cantina. It's a fun evening atmosphere, but not a party or nightclub hotel.
+
+**The Xcaret parks:** most are included, like Xcaret, Xel-Há and Xenses. I didn't go this trip because I've been before and came to review the hotel (I have a separate Xel-Há review on my channel). The parks are world-class and that access adds serious value.
+
+**What annoyed me:** the ATVs weren't included. They're about $70 per person extra, on top of $1,300 a night.
+
+**Verdict:** nothing in Cancún or the Riviera Maya matches the amount of things to do here, inside and outside the hotel.
 
 ## Service — 8
-The staff are excellent: they walk you to your lobby, and one employee walked us 20 minutes to the padel courts. The butlers that come with Casa de los Artistas were a letdown across the 2–3 we had. They suggested only one activity, listed only the house's 4 restaurants, and never mentioned the resort-wide access.
+**The staff:** excellent. At check-in they walked us all the way to our lobby instead of pointing. When I asked a restaurant worker where the padel courts were, she walked with us for 20 minutes to get there. Waiters, restaurant teams and activity staff were all happy and helpful.
+
+**The butlers were a real disappointment.** Casa de los Artistas includes a butler who's supposed to help plan your days, book restaurants and match activities to what you like.
+- When we asked what we could do, he sent one suggestion: a night light show. We found the paddleboards and kayaks on our own.
+- When we asked about restaurants, he listed only the four in our house. We only found out we could eat anywhere when a waiter at another restaurant explained it.
+
+At this price, that's not a small miss; it's the butler not doing the job.
+
+## Is it worth it?
+**It depends.** It's beautiful, the activities are world-class, the restaurants are unique, and it feels different from any other all-inclusive. But are the food and room twice as good as a $600 hotel? No, not even close.
+
+**Book it if:**
+- You'll really use the Xcaret parks, several of them over several days. Then the math starts to make sense.
+- You're a family that wants every activity covered without planning anything.
+
+**Think twice if:**
+- You're booking mainly to save on parks. Unless you're doing two parks a day, a great $700 hotel plus paying for the parks you want probably comes out cheaper.
+- You won't have Casa de los Artistas. The full restaurant access changes the food experience completely.

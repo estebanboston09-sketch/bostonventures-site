@@ -54,7 +54,8 @@ const hotels = (await getCollection('hotels'))
       <p id="hint" class="mt-3 text-xs text-ink/50">★ = I've stayed there and scored it.</p>
     </div>
     <p id="empty" class="mt-10 text-center text-ink/60">Pick at least 2 hotels to compare them.</p>
-    <div id="out" class="mt-8 hidden overflow-x-auto pb-4"></div>
+    <div id="cmp-head" class="sticky top-16 z-30 hidden overflow-hidden rounded-b-xl shadow-md" aria-hidden="true"></div>
+    <div id="out" class="mt-8 hidden overflow-x-auto rounded-2xl pb-4"></div>
     <NextSteps from="compare" title="Still deciding?" class="next-after" steps={[
       ['/tools/hotel-match', '🎯', 'Find my match', '6 questions, your 10 best hotels'],
       ['/tools/trip-planner', '🗓️', 'Plan my days', 'A day-by-day plan from your hotel'],
@@ -69,6 +70,9 @@ const hotels = (await getCollection('hotels'))
   .cmp > div { padding: .8rem 1rem; border-bottom: 1px solid rgb(10 110 148 / .08); background: #fff; }
   .cmp .lab { background: var(--color-sand); font-weight: 600; color: var(--color-navy); font-size: .85rem; }
   .cmp .win { background: rgb(255 213 74 / .22); }
+  /* Row labels stay on screen when you scroll sideways; hotel names stay on top when you scroll down (#cmp-head). */
+  .cmp .lab { position: sticky; left: 0; z-index: 2; box-shadow: 1px 0 0 rgb(10 110 148 / .08); }
+  #cmp-head .cmp > div { padding: .5rem 1rem; border-bottom: 0; }
 </style>
 <script>
   // Built at runtime so search engines don't read a half-made link in the page code.
@@ -78,6 +82,7 @@ const hotels = (await getCollection('hotels'))
     guest: number | null; guestCount: number; guestParts: string[]; built: string; pools: string[]; beach: string[]; kids: string[]; spa: string[]; walk: string[]; wifi: string; bestRoom: string[]; avoidRoom: string[]; restaurants: number; love: string[]; watch: string[]; guestSummary: string; book: { booking: string; expedia: string } };
   const ALL: H[] = JSON.parse(document.getElementById('hotel-data')!.textContent!);
   const picked: string[] = [];
+  const head = document.getElementById('cmp-head')!;
   const out = document.getElementById('out')!, chosen = document.getElementById('chosen')!, results = document.getElementById('results')!;
   const search = document.getElementById('search') as HTMLInputElement;
   const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
@@ -116,7 +121,7 @@ const hotels = (await getCollection('hotels'))
     const best = (vals: (number | null)[]) => { const m = Math.max(...vals.filter((v): v is number => v != null)); return vals.map((v) => v != null && v === m && vals.filter((x) => x === m).length < vals.length); };
     const row = (label: string, cells: string[], wins: boolean[] = []) => `<div class="lab">${label}</div>${cells.map((c, i) => `<div class="${wins[i] ? 'win' : ''}">${c}</div>`).join('')}`;
     const overall = hs.map((h) => h.overall);
-    let html = `<div class="cmp card overflow-hidden" style="${cols}">`;
+    let html = `<div class="cmp card" style="${cols}">`;
     html += `<div class="lab"></div>${hs.map((h) => `<div class="!bg-navy text-white">${h.img ? `<img src="${h.img}" alt="" class="mb-2 aspect-video w-full rounded-lg object-cover">` : ''}<a class="font-bold hover:underline" href="${hotelUrl(h.id)}">${h.name}</a><p class="text-xs text-teal">${h.area}</p></div>`).join('')}`;
     const anyReviewed = hs.some((h) => h.reviewed);
     const g = hs.map((h) => h.guest);
@@ -150,8 +155,20 @@ const hotels = (await getCollection('hotels'))
     html += row('Best for', hs.map((h) => h.bestFor.map((t) => `<span class="chip mr-1 mb-1 capitalize">${t.replace('-', ' ')}</span>`).join('')));
     html += row(anyReviewed ? 'Verdict' : 'In short', hs.map((h) => (h.verdict ? `<p class="text-sm"><b>My verdict:</b> "${esc(h.verdict)}"</p>` : h.guestSummary ? `<p class="text-sm"><b>Guests say:</b> ${esc(h.guestSummary)}</p>` : '<span class="text-sm text-ink/50">—</span>')));
     html += row('', hs.map((h) => `<a href="${hotelUrl(h.id)}" class="btn-sun w-full text-sm">See hotel →</a>`));
+    head.innerHTML = `<div class="cmp" style="${cols}"><div class="lab text-xs">Comparing</div>${hs.map((h) => `<div class="!bg-navy text-white"><span class="block truncate text-sm font-bold">${esc(h.name)}</span><span class="block truncate text-xs text-teal">${esc(h.area)}</span></div>`).join('')}</div>`;
     out.innerHTML = html + '</div><p class="mt-3 text-xs text-ink/50">Highlighted = the best score in that row. Guest score averages the public ratings I have read (TripAdvisor, Booking.com, Google, Expedia), each turned into a score out of 10. Pools, beach, rooms and \"guests love\" are summed up in my own words from hotel sites and public reviews.</p>';
   }
+  // Small sticky bar with the hotel names, shown once the big photo row has scrolled off the top.
+  const syncHead = () => {
+    const first = out.querySelector<HTMLElement>('.cmp > div:nth-child(2)');
+    const r = out.getBoundingClientRect();
+    const show = !out.classList.contains('hidden') && !!first && first.getBoundingClientRect().bottom < 64 && r.bottom > 160;
+    head.classList.toggle('hidden', !show);
+    head.scrollLeft = out.scrollLeft;
+  };
+  addEventListener('scroll', syncHead, { passive: true });
+  out.addEventListener('scroll', syncHead, { passive: true });
+  addEventListener('resize', syncHead);
   results.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-id]'); if (!b) return;
     if (picked.length >= 3) picked.shift();

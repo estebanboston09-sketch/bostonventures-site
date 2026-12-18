@@ -111,3 +111,8 @@ header.scrolled .bar-inner { height: 3.5rem; }
 
 /* Keep every Leaflet map in its own layer so it never covers the menu or dropdowns */
 .leaflet-container { isolation: isolate; z-index: 0; }
+
+/* Tables that scroll inside a box (max-h + overflow-auto): the header row and first column stay visible. */
+.sticky-table thead th { position: sticky; top: 0; z-index: 2; background: var(--color-sand); box-shadow: 0 1px 0 rgb(10 110 148 / .12); }
+.sticky-table tbody td:first-child, .sticky-table thead th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; box-shadow: 1px 0 0 rgb(10 110 148 / .08); }
+.sticky-table thead th:first-child { z-index: 3; background: var(--color-sand); }

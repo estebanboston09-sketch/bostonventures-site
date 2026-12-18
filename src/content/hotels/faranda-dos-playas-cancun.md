@@ -16,17 +16,46 @@ extras: {"rooms": ["Standard rooms with one king bed (up to 2 guests) or two bed
 ratings: [{"site": "Expedia", "score": 7.6, "outOf": 10, "url": "https://www.expedia.com/Cancun-Hotels-Dos-Playas-By-Faranda-All-Inclusive.h23972556.Hotel-Information", "checked": "Nov 2026", "count": 671}, {"site": "Booking.com", "score": 7.5, "outOf": 10, "count": 446, "url": "https://www.booking.com/hotel/mx/celuisma-dos-playas.html", "checked": "Nov 2026"}, {"site": "Google", "score": 4.1, "outOf": 5, "count": 8677, "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Dos%20Playas%20Canc%C3%BAn%20hotel", "checked": "Nov 2026"}, {"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 8694, "rank": "#26 of 251 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1219889-Reviews-Hotel_Dos_Playas_Faranda_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "Nov 2026"}]
 factsChecked: "2026-11"
 ---
-
-The cheapest all-inclusive I could find in Cancún, consistently around $200 a night for two. I wanted to see if saving money ruins your vacation.
+The cheapest all-inclusive I could find in Cancún. It was consistently around 4,000 pesos ($200) a night for two, across every option I checked. Some resorts cost up to $1,000 a night, so I wanted to see if saving money ruins your vacation or surprises you. Here's everything I saw, so you can read it without watching the video.
 
 ## Service — 6
-Check-in was a bit chaotic: a group was blasting music in the lobby and nobody said anything. We carried our own bags. Staff everywhere were friendly and smiling, just nothing beyond the basics.
+**Check-in:** at most resorts you get big smiles and a welcome drink, and you instantly feel on vacation. Here, a group in the lobby was blasting music from a speaker like a party, and nobody from the hotel said anything. It's not really the hotel's fault, but they should have stepped in, and it made a bad first impression.
+
+**Bags:** after check-in they told us we could wait for someone to take our bags or carry them up ourselves, so we carried them.
+
+**No elevators:** you walk up narrow stairs, so big suitcases are tough.
+
+**The staff:** waiters and cleaning staff were friendly and smiling, never rude. It just wasn't anything special.
 
 ## Room — 5.5
-Clean bathroom, working A/C, a TV and a balcony with a lagoon view. But the pillows had yellow stains, the mattress felt cotton-filled, and the fridge was old and rusty. The bed is the most important thing in the room, so that dragged the score down.
+**At first glance:** it looks clean, not dirty. But look closer:
+- **The pillows had yellow stains,** and there were stains and hairs on the bed. The bed is the most important part of the room, and this is the main reason for the low score.
+- **The mattress** felt like it was filled with cotton. Not uncomfortable, but not comfy either.
+- **The fridge** was old and rusty on top, with two bottles of water inside. Everything felt old more than dirty.
+
+**What was fine:**
+- **The A/C** worked well and the room was already cold.
+- A **decent-size TV** (I didn't try it) and a safe.
+- A small **balcony**: ours looked at the lagoon; other rooms have different views.
+- **The bathroom was clean,** with clean towels, two shampoos, and a shower big enough for two.
 
 ## Beach & Pool — 7
-The water is crystal-clear blue and there are nice hammocks. But the beach is tiny and rocky, and right next to a public entrance and the ferry, so it's busy with locals. The main pool is round and decent; the small one looked yellowish.
+**The pools:** a big round main pool with volleyball, and a small pool at the back with the snack area in front. They look decent, nothing spectacular, but the small pool's water looked a bit yellowish and not very clean.
+
+**The beach:** the water is crystal-clear blue and there are nice hammocks, which is what a lot of people want to see. That's why it gets a 7 instead of a 5. But the beach is tiny and rocky; stairs lead down to another small stretch.
+
+**Not private:** right next to the hotel there's a public beach entrance by a parking lot, plus the ferry. All beaches in Mexico are public, but here a lot of people come in, including locals sitting and drinking beers. They weren't doing anything wrong, but if you want a private beach, you won't get it here.
+
+**Activities and spa:** there's a whiteboard by the pool and another by the outside bar listing a few small activities. The spa is small, with only two massage beds. There aren't many activities; the hotel pushes you to go out at night and sells tickets to clubs like Coco Bongo.
 
 ## Food — 5
-There's variety — buffet, sushi, pizza, pasta, hot dogs and ice cream — and the ice cream was surprisingly good. But most of the buffet was poor, and some things I couldn't eat. I couldn't even find the alcohol brands online.
+**Variety:** a buffet, a sushi place, pizza, pasta, and a spot at the back with hot dogs, pizza and ice cream.
+
+**Quality:** this is where you see why it's $200 a night. The pizza was all right, and the ice cream was surprisingly good, but most of the buffet was poor, and some things were not edible. Even the hot dogs were off. If you'd eat pasta and pizza every day, it's not terrible. It only gets 5 instead of 2 or 3 because of the variety.
+
+**Drinks:** I tried searching the alcohol brands online and couldn't even find them. That tells you something.
+
+## Would I recommend it?
+**No.** You are in the Hotel Zone on the beach for $200, but:
+- If your plan is to spend most of your time at the resort, pay about $100 a day more for an all-inclusive around $300 to $350 a night. It's so much more worth it.
+- If you'll be out exploring, book a cheaper room-only hotel ($150 to $200) and eat out downtown. For two people it costs maybe $50 to $100 more a day, and it's worth it.

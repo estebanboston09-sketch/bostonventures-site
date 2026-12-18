@@ -8,7 +8,7 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '
 <section id="explore" class="explorer reveal scroll-mt-24">
   <h2 class="text-2xl font-bold text-navy">Explore my review</h2>
   <p class="mt-1 text-sm text-ink/60">Pick a category. Every one can jump straight to that part of the video.</p>
-  <div class="mt-4 flex gap-2 overflow-x-auto pb-2 [scrollbar-width:none]" role="tablist">
+  <div class="sticky top-16 z-20 -mx-2 mt-4 flex gap-2 overflow-x-auto bg-sand/95 px-2 py-2 backdrop-blur [scrollbar-width:none] sm:flex-wrap sm:overflow-visible" role="tablist">
     {sections.map((s, i) => (
       <button type="button" role="tab" class="tab-btn" aria-selected={i === 0 ? 'true' : 'false'} data-tab={i} data-label={s.title}>
         <span aria-hidden="true">{icon(s.title)}</span> {s.title}{s.score != null && <span class="tab-score">{s.score}</span>}
@@ -39,7 +39,14 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '
       ex.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String((b as HTMLElement).dataset.tab === i)));
       ex.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== i; if (!p.hidden) { p.classList.remove('fade-in'); void p.offsetWidth; p.classList.add('fade-in'); } });
     };
-    ex.addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-tab]'); if (b) show(b.dataset.tab!); });
+    const list = ex.querySelector<HTMLElement>('[role=tablist]')!;
+    ex.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-tab]'); if (!b) return;
+      show(b.dataset.tab!);
+      // If you switch while scrolled down a long panel, jump back to the top of the new one.
+      const card = list.nextElementSibling as HTMLElement;
+      if (card.getBoundingClientRect().top < 64 + list.offsetHeight) scrollTo({ top: card.getBoundingClientRect().top + scrollY - 64 - list.offsetHeight - 8, behavior: 'smooth' });
+    });
     // Score bars in the verdict card open the matching tab.
     document.addEventListener('click', (e) => {
       const g = (e.target as HTMLElement).closest<HTMLElement>('[data-goto]'); if (!g) return;

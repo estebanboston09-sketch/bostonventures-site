@@ -20,17 +20,54 @@ location: {"lat": 21.075, "lng": -86.776}
 extras: {"rooms": ["Pyramid Standard rooms are 40 m², Ocean Front 57 m², Junior Suites 67 m² and Master Suites 100 m²", "Master Suites have a jacuzzi or plunge pool (subject to availability) and 24-hour room service"], "kids": ["Kids club: KiddO Zone", "Babysitting service available", "Separate areas for families and for adults only", "Kids club", "Babysitting"], "diningRules": ["Dinner at the specialty restaurants needs a reservation; book at least 24 hours ahead"], "extraCosts": ["Upgrading to the next room category starts at 500 pesos a night", "Airport transfer is included only when you book direct with Oasis (website or call center)"], "accessibility": ["Elevators throughout and ramps in outdoor areas", "Wheelchairs on loan, subject to availability"], "pools": ["Large pools with a swim-up bar"], "activities": ["Live concerts and shows", "Nightclub with DJs", "Game room and fitness classes"], "spa": ["Massages and facials"], "beachReality": ["Seaweed on the shore at times", "Pool loungers are hard to find"], "walkable": ["Somewhat walkable; about 20 restaurants within 500 m"], "avoidRooms": ["Guests report plumbing problems and worn bathrooms", "Many find the furniture dated; some had air conditioning issues"], "wifi": "Wi-Fi available; some guests had to pay for it.", "bestRooms": ["Ocean-front rooms, for the views", "Junior suites: roomy, with sea views", "Pyramid Master Suites, which include 24-hour room service"]}
 ratings: [{"site": "TripAdvisor", "score": 3.4, "outOf": 5, "url": "https://www.tripadvisor.com/Hotel_Review-d154444", "checked": "Nov 2026", "count": 17832, "rank": "#168 of 252 hotels in Cancún"}, {"site": "Google", "score": 3.9, "outOf": 5, "count": 7678, "url": "https://www.google.com/maps/search/?api=1&query=The%20Pyramid%20Cancun%20hotel", "checked": "Nov 2026"}, {"site": "Expedia", "score": 7.4, "outOf": 10, "count": 1923, "url": "https://www.expedia.com/Cancun-Hotels-The-Pyramid-At-Grand-Oasis-All-Inclusive.h10924097.Hotel-Information", "checked": "Nov 2026"}]
 ---
+I stayed at The Pyramid, the upgraded part of the Grand Oasis Cancún, in July, for about $300 a night for two. It's one of the most popular hotels in Cancún and has very mixed reviews, so I went to find out the truth. Here's everything I saw, so you can read it without watching the video.
 
-I stayed at The Pyramid, the upgraded part of the Grand Oasis Cancún. The facilities are shared, but Pyramid guests get a better room and access to newer, better restaurants.
+**Pyramid vs regular Grand Oasis:** the facilities are basically shared and in the same area, but the Pyramid gives you a better room and access to better restaurants. The Pyramid restaurants we tried were newer, nicer and had better food.
+
+**Most important tip:** book your restaurants as early as you can. They fill up fast (more on that below).
 
 ## Room — 6.5
-A standard room with a lagoon view and a bit of ocean to the left. Clean beds, comfy pillows, a tub big enough for two, and a mini bar refilled daily (snacks, water, soda, beer). It's not dirty, just a hotel that's been around a while. The decorative pillows smelled really bad, though.
+**The view:** a standard room facing the lagoon, with a bit of ocean on the left. The balcony is small, just enough for two chairs and a drink.
+
+**Inside:** a desk, a TV, and a connecting door to the next room (useful for groups; otherwise it stays locked). Our room had two beds pushed together into one big bed.
+
+**Minibar:** with VIP status it's included and refilled daily: Snickers, water, Coke, beers and potato chips. Nothing fancy, but it does the job.
+
+**Beds:** clean, comfy and not too hard, with good pillows. But the decorative pillows (the ones you don't sleep on) smelled really bad, sweaty and nasty. That's a big part of why it's a 6.5.
+
+**Closet and bathroom:** a safe, bathrobes and slippers. The bathroom is clean, with a big tub that fits two (a bit cramped) and a separate toilet. Nothing dirty; it doesn't look old, just like it's been there a while. Honestly, from the reviews I expected worse.
 
 ## Food — 7
-The main buffet was about a 5: missing options, some food cold or room temperature. Bites, the restaurant only Pyramid guests can use, was much better — get the sandwiches, skip the ribs. The big problem: at dinner time almost every restaurant was full with an hour wait, so we ended up at the buffet.
+**The main buffet (about a 5):** I tried the biggest one, and a lot of things were missing, with few meat options.
+- The **pork** had okay flavor but was a bit chewy and cold.
+- The **beef** was salty and only room temperature.
+- The **chicken nuggets** were hot and good, so kids will be fine.
+- The **grilled pineapple** should be sweet but tasted weird.
+
+I'd give it 6.5 to 7 on taste. Of the four of us who tried it, scores went from 5 to 8, so it's good for the price, but nothing special.
+
+**Bites (Pyramid guests only):** much better. The atmosphere is nicer and there are fewer people. They serve small plates, so order several: carrot soup, chili dog, garlic roasted potatoes, pork, chicken, a Philly cheesesteak and a fried chicken sandwich. Get the sandwiches; skip the ribs (chewy).
+
+**The big letdown:** when we wanted dinner, every restaurant except the buffet was full with an hour's wait.
 
 ## Beach, pool & entertainment — 8.5
-The beach is big with very blue water and little seaweed when we went in July. But there aren't enough free chairs, and the nicer cabanas cost about 1,900 pesos. The pool is huge and full of palm trees, with peacocks walking around — but in the afternoon it's packed, so go early. The entertainment was the best part: a fire show in the Pyramid lobby, the only casino inside a Hotel Zone hotel, and a surprisingly good dance show at the hotel's nightclub.
+**The beach (7 on its own):** pretty big (though not as huge as Barceló Maya's), and in July there was very little seaweed. The water is blue, blue, blue.
+- **Not enough free chairs:** with this many guests, the free loungers were almost all taken.
+- **Paid cabanas** cost about 1,900 pesos (about $110), almost half the room price.
+- **Activities:** there's no volleyball or beach activities for this hotel, and water activities cost extra. Neighbouring hotels have volleyball.
+
+**The pool (8 on its own):** big, full of palm trees, with peacocks walking around and lots of bars and restaurants nearby for a quick drink. The crowd was about half people drinking and half families with kids. My one complaint is how many people there are from noon to 5 p.m. I didn't even want to get in. At 8 or 9 a.m. it's almost empty.
+
+**Entertainment (9.5 on its own):**
+- **Fire show** in the Pyramid lobby at about 7:30 p.m., 30 to 45 minutes. I thought it'd be just okay, but it was really cool, with a good crowd. Go.
+- **The casino:** as far as I know it's the only hotel casino in the Hotel Zone. It's much smaller than Las Vegas, but has lots of slot machines, plus craps, roulette and blackjack tables. On a Monday there weren't many dealers; there may be more on weekends. Enough to have fun.
+- **The "Kinky" nightclub show** at about 10 p.m., 45 minutes to an hour. Despite the name, the show wasn't kinky at all. The dancing was really impressive, perfectly in sync and non-stop. I had a good time. (I didn't go during spring break.)
 
 ## Service
-People were friendly but not well trained. We were told we could book restaurants later, then later told we couldn't. Security didn't know where restaurants were, and one morning a staff member walked into our room without knocking.
+**Friendly but not trained.**
+- At check-in we asked to book the restaurants that need reservations and were told we could do it later, any time. At 6:30 p.m. they said no more reservations for the day, and wouldn't even check.
+- We asked several security guards where a restaurant was, and none of them knew.
+- At 8 a.m. on our first morning, a staff member opened our door and walked straight in, with no knock and no doorbell.
+
+## Would I recommend it?
+**Only if you want the cheapest all-inclusive on the beach in the Hotel Zone.** If you don't mind cheap alcohol and so-so food, you get a nice beach, and you won't find many cheaper options. But if you can spend $50 to $100 more a night, you'll get a significantly better hotel, also on the beach, and I'd do that.
