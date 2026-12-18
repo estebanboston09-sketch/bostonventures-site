@@ -1,0 +1,23 @@
+---
+// "Landing soon?" box for arrival and money guides: most readers are days away from landing,
+// so point them to the next things they'll need instead of letting them leave.
+import { AFFILIATE } from '../lib/site';
+interface Props { current: string; }
+const { current } = Astro.props;
+const items = [
+  { href: '/guides/cancun-airport-to-hotel-zone', emoji: '🚐', text: 'Airport to your hotel: shuttle, taxi or private transfer' },
+  { href: '/guides/pesos-or-dollars-in-cancun', emoji: '💵', text: 'Pesos or dollars? What to bring' },
+  { href: '/guides/tipping-in-cancun', emoji: '💸', text: 'How much to tip in Cancún' },
+  { href: '/guides/uber-and-taxis-in-cancun', emoji: '🚕', text: 'Uber and taxis: what works here' },
+  { href: '/guides/can-you-drink-the-water-in-cancun', emoji: '🚰', text: 'Can you drink the water?' },
+  { href: '/guides/best-esim-for-mexico', emoji: '📶', text: 'Phone data: best eSIM for Mexico' },
+  { href: '/tools/seaweed-map', emoji: '🌊', text: 'Seaweed on the beaches today' },
+].filter((i) => !i.href.endsWith(`/${current}`)).slice(0, 6);
+---
+<div class="reveal card bg-sand/60 p-5">
+  <p class="text-lg font-bold text-navy">✈️ Landing soon? You'll want these too</p>
+  <ul class="mt-3 grid gap-2 sm:grid-cols-2">
+    {items.map((i) => <li><a href={i.href} class="flex items-center gap-2 rounded-xl bg-white px-3 py-2 text-sm font-semibold text-navy hover:underline" data-track="landing_soon_click"><span aria-hidden="true">{i.emoji}</span>{i.text}</a></li>)}
+  </ul>
+  <a href={AFFILIATE.transfers.url} target="_blank" rel="sponsored nofollow noopener" class="btn-sun mt-4 text-sm">🚐 Get an airport transfer price →</a>
+</div>

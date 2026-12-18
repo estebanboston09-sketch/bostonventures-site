@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import TravelEssentials from '../../components/TravelEssentials.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import HotelCard from '../../components/HotelCard.astro';
+import LandingSoon from '../../components/LandingSoon.astro';
 import { getCollection, render } from 'astro:content';
 import { TOURS } from '../../data/tours';
 
@@ -41,6 +42,7 @@ if (d.faqs.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
         <p class="eyebrow">Short answer</p>
         <p class="mt-2 text-lg leading-relaxed">{d.shortAnswer}</p>
       </div>
+      {['arrival', 'money'].includes(d.category) && <LandingSoon current={guide.id} />}
       <div class="prose-bv reveal"><Content /></div>
       {d.affiliates.length > 0 && <div class="reveal"><TravelEssentials /></div>}
       {tours.length > 0 && (
@@ -59,6 +61,13 @@ if (d.faqs.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQ
         <section class="reveal">
           <h2 class="text-2xl font-bold text-navy">Questions people ask</h2>
           <div class="mt-4 space-y-2">{d.faqs.map((f) => <details class="card group p-4"><summary class="cursor-pointer list-none font-semibold text-navy"><span class="mr-2 inline-block transition group-open:rotate-90">▸</span>{f.q}</summary><p class="mt-2 text-sm text-ink/75">{f.a}</p></details>)}</div>
+        </section>
+      )}
+      {more.length > 0 && (
+        <section class="reveal">
+          <h2 class="text-2xl font-bold text-navy">Read next</h2>
+          <div class="mt-4 grid gap-3 sm:grid-cols-3">{more.map((g) => <a href={`/guides/${g.id}`} class="card lift p-4" data-track="read_next_click"><span class="text-2xl" aria-hidden="true">{g.data.emoji}</span><p class="mt-2 font-bold leading-snug text-navy">{g.data.title}</p></a>)}</div>
+          <a href="/guides" class="mt-3 inline-block text-sm font-semibold text-navy underline">🔎 Search all guides</a>
         </section>
       )}
       <p class="text-xs text-ink/50">Sources: {d.sources.map((s, i) => <><a href={s.url} class="underline" target="_blank" rel="nofollow noopener">{s.title}</a>{i < d.sources.length - 1 && ' · '}</>)}. Rules and prices change — always confirm before you travel.</p>

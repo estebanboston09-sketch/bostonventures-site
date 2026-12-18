@@ -61,7 +61,7 @@ const faq = [
       <div class="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h2 class="text-xl font-bold text-navy">📣 What visitors on the beach say right now</h2>
-          <p class="mt-1 text-sm text-ink/60">Reports from people standing on the beach in the last 24 hours. Each one is checked with the phone's location, so only people really at that beach can send one.</p>
+          <p class="mt-1 text-sm text-ink/60">Reports from people standing on the beach in the last 24 hours. Each one is checked with the phone's location, so only people near that beach (within 10 km) can send one.</p>
         </div>
         <button type="button" data-report-open class="btn-sun shrink-0">📣 I'm at the beach: report it</button>
       </div>
@@ -75,7 +75,7 @@ const faq = [
           <h2 class="text-xl font-bold text-navy">📣 Report the seaweed</h2>
           <button type="button" data-report-close class="rounded-full px-2 text-2xl leading-none text-ink/50" aria-label="Close">×</button>
         </div>
-        <p class="mt-1 text-sm text-ink/60">You need to be on the beach. We use your phone's location only to check that, and we don't keep it.</p>
+        <p class="mt-1 text-sm text-ink/60">You need to be at the beach or nearby (within 10 km), so a photo you took earlier today still works. We use your phone's location only to check that, and we don't keep it.</p>
         <div id="vr-step-loc" class="mt-4">
           <button type="button" id="vr-locate" class="btn-sun w-full justify-center">📍 Find my beach</button>
           <p id="vr-loc-msg" class="mt-2 text-sm" aria-live="polite"></p>
@@ -366,8 +366,8 @@ const faq = [
       pos = p.coords;
       const here: [number, number] = [p.coords.latitude, p.coords.longitude], slack = Math.min(p.coords.accuracy || 0, 500) / 1000;
       const near = beaches.map((b: any) => ({ b, d: kmTo(here, b.at) })).sort((x: any, y: any) => x.d - y.d);
-      const ok = near.filter((x: any) => x.d - slack <= 1);
-      if (!ok.length) { locMsg.innerHTML = `You don't seem to be at a beach on our map. The closest is <b>${esc(near[0].b.name)}</b>, about ${near[0].d.toFixed(1)} km away. Come back when you're on the sand!`; ph('beach_report_far', { km: Math.round(near[0].d) }); return; }
+      const ok = near.filter((x: any) => x.d - slack <= 10);
+      if (!ok.length) { locMsg.innerHTML = `You need to be within 10 km of a beach on our map. The closest is <b>${esc(near[0].b.name)}</b>, about ${near[0].d.toFixed(0)} km away.`; ph('beach_report_far', { km: Math.round(near[0].d) }); return; }
       sel.innerHTML = ok.map((x: any) => `<option value="${x.b.id}">${esc(x.b.name)} (${esc(x.b.area)})</option>`).join('');
       locMsg.textContent = '';
       document.getElementById('vr-step-loc')!.classList.add('hidden');

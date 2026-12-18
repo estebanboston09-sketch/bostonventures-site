@@ -3,6 +3,12 @@ import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 const guides = (await getCollection('guides')).sort((a, b) => b.data.updated.localeCompare(a.data.updated));
 const fixed = [{ href: '/guides/cancun-airport', emoji: '✈️', title: 'Cancún airport arrival guide', text: 'Step by step from the plane to your hotel, without getting scammed.' }];
+// Text the guide search looks through: titles count most, then the answer, FAQs and section headings.
+const heads = (body = '') => body.split('\n').filter((l) => /^#{2,3} /.test(l)).map((l) => l.replace(/^#+ /, '')).join(' · ');
+const index = [
+  { id: 'cancun-airport', target: 'cancun airport arrival', title: 'Cancún airport arrival guide immigration customs scams', rest: 'plane hotel transfer taxi shuttle terminal' },
+  ...guides.map((g) => ({ id: g.id, target: g.data.targetSearch ?? '', title: [g.data.title, g.data.seoTitle].filter(Boolean).join(' '), rest: [g.data.description, g.data.shortAnswer, g.data.faqs.map((f) => f.q).join(' '), heads(g.body)].join(' ') })),
+];
 ---
 <Base title="Cancún & Riviera Maya Travel Guides From a Local" description="Straight answers to every question about a trip to Cancún and the Riviera Maya — airport, money, safety, areas, seasons and day trips — from a local.">
   <section class="bg-navy py-12 text-white"><div class="wrap">
@@ -10,8 +16,55 @@ const fixed = [{ href: '/guides/cancun-airport', emoji: '✈️', title: 'Cancú
     <h1 class="mt-2 text-3xl font-bold sm:text-4xl">Straight answers from a local</h1>
     <p class="mt-2 max-w-2xl text-white/75">Every question you have before and during your trip, answered by someone who lives here. New guides every week.</p>
   </div></section>
-  <div class="wrap mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-    {fixed.map((g) => <a href={g.href} class="card lift reveal group p-6"><span class="text-3xl">{g.emoji}</span><h2 class="mt-3 text-lg font-bold text-navy group-hover:underline">{g.title}</h2><p class="mt-1 text-sm text-ink/70">{g.text}</p></a>)}
-    {guides.map((g) => <a href={`/guides/${g.id}`} class="card lift reveal group p-6"><span class="text-3xl">{g.data.emoji}</span><h2 class="mt-3 text-lg font-bold text-navy group-hover:underline">{g.data.title}</h2><p class="mt-1 text-sm text-ink/70">{g.data.description}</p></a>)}
+  <div class="wrap mt-8">
+    <form id="gs-form" class="card flex items-center gap-2 p-2 pl-4" role="search" onsubmit="return false">
+      <label for="gs" class="sr-only">Search the guides</label>
+      <span aria-hidden="true">🔎</span>
+      <input id="gs" type="search" autocomplete="off" placeholder="Ask anything: do I pay a tax at the airport? can I use dollars?" class="min-w-0 flex-1 bg-transparent py-2 outline-none" />
+    </form>
+    <p id="gs-msg" class="mt-3 text-sm text-ink/70" aria-live="polite"></p>
   </div>
+  <div id="gs-grid" class="wrap mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    {fixed.map((g) => <a href={g.href} data-gid="cancun-airport" class="card lift reveal group p-6"><span class="text-3xl">{g.emoji}</span><h2 class="mt-3 text-lg font-bold text-navy group-hover:underline">{g.title}</h2><p class="mt-1 text-sm text-ink/70">{g.text}</p></a>)}
+    {guides.map((g) => <a href={`/guides/${g.id}`} data-gid={g.id} class="card lift reveal group p-6"><span class="text-3xl">{g.data.emoji}</span><h2 class="mt-3 text-lg font-bold text-navy group-hover:underline">{g.data.title}</h2><p class="mt-1 text-sm text-ink/70">{g.data.description}</p></a>)}
+  </div>
+  <script id="gs-index" type="application/json" set:html={JSON.stringify(index)} />
 </Base>
+<script>
+  import { norm, wordMatches } from '../../lib/fuzzy';
+  const index: { id: string; target: string; title: string; rest: string }[] = JSON.parse(document.getElementById('gs-index')!.textContent!).map((g: any) => ({ ...g, target: norm(g.target), title: norm(g.title), rest: norm(g.rest) }));
+  // Words that don't say what the question is about.
+  const STOP = new Set('a an the i im i m we my our me you your do does did is are am was be been can could should would will to of in on at for from with and or but if it its this that there here what when where which who how why much many any some get got go going need needs have has about vs versus cancun mexico riviera maya trip travel visit visiting tell know best good really just still also'.split(' '));
+  // Ways people ask about the same thing.
+  const SYN: Record<string, string[]> = {
+    tax: ['visitax', 'fee'], visitax: ['tax'], fee: ['tax', 'visitax'], money: ['pesos', 'dollars', 'cash'], cash: ['pesos', 'dollars'], usd: ['dollars'], dollar: ['dollars'], peso: ['pesos'],
+    tip: ['tipping'], tips: ['tipping'], taxi: ['taxis', 'uber'], cab: ['taxi', 'uber'], ride: ['uber', 'taxi', 'transfer'], shuttle: ['transfer'], transport: ['transfer', 'taxi', 'uber'],
+    seaweed: ['sargassum'], sargasso: ['sargassum'], storm: ['hurricane'], hurricanes: ['hurricane'], weather: ['season', 'hurricane'], rain: ['hurricane', 'season'],
+    safe: ['safety', 'safe'], dangerous: ['safe'], crime: ['safe'], kids: ['children', 'families', 'family'], kid: ['children', 'kids'], child: ['children', 'kids'], minor: ['children', 'kids'], baby: ['children', 'kids'],
+    birth: ['certificate'], document: ['documents', 'certificate'], documents: ['certificate'], sim: ['esim'], data: ['esim'], phone: ['esim'], internet: ['esim'], wifi: ['esim'],
+    water: ['drink'], tap: ['water'], ruins: ['chichen', 'tulum'], pyramid: ['chichen'], island: ['isla', 'mujeres'], ferry: ['isla'], swim: ['cenotes', 'whale'], adults: ['adults', 'only'],
+    cheap: ['cheapest'], budget: ['cheapest'], when: ['time', 'season'], month: ['time', 'season'], downtown: ['downtown'], area: ['zone', 'downtown', 'playa', 'tulum'], stay: ['zone', 'downtown', 'playa', 'tulum'], neighborhood: ['zone', 'downtown'],
+  };
+  const words = (q: string) => norm(q).split(' ').filter((w) => w.length > 1 && !STOP.has(w));
+  const hits = (w: string, t: string) => [w, ...(SYN[w] ?? [])].some((x) => wordMatches(x, t));
+  const input = document.getElementById('gs') as HTMLInputElement, msg = document.getElementById('gs-msg')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-gid]')];
+  let timer = 0;
+  const run = () => {
+    const ws = words(input.value);
+    if (!ws.length) { cards.forEach((c) => { c.hidden = false; c.style.order = ''; }); msg.textContent = ''; return; }
+    // The search a guide was written for counts most, then its title, then the rest of the text.
+    const scored = index.map((g) => ({ id: g.id, s: ws.reduce((n, w) => n + (hits(w, g.target) ? 5 : hits(w, g.title) ? 3 : hits(w, g.rest) ? 1 : 0), 0) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s);
+    const top = scored[0]?.s ?? 0;
+    const shown = scored.filter((x) => x.s >= Math.max(1, top / 2));
+    const rank = new Map(shown.map((x, i) => [x.id, i]));
+    cards.forEach((c) => { const r = rank.get(c.dataset.gid!); c.hidden = r === undefined; c.style.order = r === undefined ? '' : String(r); });
+    msg.innerHTML = shown.length
+      ? `${shown.length} guide${shown.length > 1 ? 's' : ''} match. Best match first.`
+      : 'No guide on that yet. <button type="button" id="gs-chat" class="font-semibold text-navy underline">Ask me in the chat</button> and I\'ll answer, and I may write a guide on it.';
+    document.getElementById('gs-chat')?.addEventListener('click', () => document.getElementById('bv-chat-open')?.click());
+    clearTimeout(timer);
+    timer = window.setTimeout(() => (window as any).posthog?.capture(shown.length ? 'guide_search' : 'guide_search_none', { query: input.value.trim().slice(0, 120), results: shown.length, first: shown[0]?.id }), 1500);
+  };
+  input.addEventListener('input', run);
+</script>

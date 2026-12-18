@@ -1,11 +1,11 @@
 // Visitor seaweed reports for the seaweed map (/tools/seaweed-map).
 // Stored in a free Cloudflare D1 database (binding DB). Cloudflare creates it on the first deploy.
-// A report only counts if the visitor's phone is close to the beach they pick.
+// A report only counts if the visitor's phone is within 10 km of the beach they pick.
 // Seaweed levels go live right away; photos and notes wait until Esteban approves them at /admin/reports.
 // Approving needs the ADMIN_KEY secret, which Esteban sets himself in the Cloudflare dashboard.
 
 const LEVELS = ['clear', 'some', 'lots'];
-const MAX_KM = 1.0; // how close the phone must be to the beach pin
+const MAX_KM = 10; // how close the phone must be to the beach pin (Esteban: 10 km, so a photo taken earlier nearby still counts)
 const SHOW_HOURS = 24; // reports older than this are not shown as "now"
 const MAX_PHOTO = 450_000; // bytes of the base64 photo (the page shrinks photos before sending)
 
@@ -106,7 +106,7 @@ export async function handleReports(request, env, url) {
     const lat = Number(body.lat), lng = Number(body.lng), acc = Math.max(0, Number(body.acc) || 0);
     if (!beach || !LEVELS.includes(level) || !Number.isFinite(lat) || !Number.isFinite(lng)) return json({ error: 'Pick a beach and a seaweed level.' }, 400);
     const dist = km([lat, lng], beach.at);
-    if (dist - Math.min(acc, 500) / 1000 > MAX_KM) return json({ error: `You need to be at ${beach.name} to report it. Your phone says you're about ${dist.toFixed(1)} km away.`, far: true }, 400);
+    if (dist - Math.min(acc, 500) / 1000 > MAX_KM) return json({ error: `You need to be within 10 km of ${beach.name} to report it. Your phone says you're about ${dist.toFixed(0)} km away.`, far: true }, 400);
 
     const id = await who(request);
     const recent = await db.prepare('SELECT beach, created FROM reports WHERE who=? AND created > ?').bind(id, now - 24 * 3600_000).all();
