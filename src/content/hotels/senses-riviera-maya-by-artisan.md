@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://sensesrivieramaya.mx/"
 sources: [{"url": "https://www.artisanhotels.mx/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g663501-d7381803-Reviews-Senses_Riviera_Maya_by_Artisan-Playa_Paraiso_Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-Senses-Riviera-Maya-By-Artisan-Gourmet-All-Inclusive-Adults-Only.h16324140.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com.ph/Playa-Del-Carmen-Hotels-Senses-Riviera-Maya-By-Artisan-Gourmet-All-Inclusive-Adults-Only.h16324140.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.oyster.com/playa-del-carmen/hotels/senses-riviera-maya-by-artisan/", "checked": "2026-12"}, {"url": "https://www.zonaturistica.com/en/hotels-in/quintana-roo/playa-paraiso/senses-riviera-maya-by-artisan", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/senses-riviera-maya-by-artisan/main.webp", "alt": "Senses Riviera Maya by Artisan: view of the resort", "credit": "Photo: Senses Riviera Maya by Artisan"}]
 ---

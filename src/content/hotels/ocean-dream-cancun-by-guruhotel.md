@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.5, "outOf": 5, "count": 633, "rank"
 airportMinutes: 29
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/ocean-dream-cancun-by-guruhotel/main.webp", "alt": "Ocean Dream Cancún by GuruHotel: view of the resort", "credit": "Photo: Ocean Dream Cancún by GuruHotel"}]
 sources: [{"url": "https://www.tripadvisor.ca/Hotel_Review-g150807-d6986407-Reviews-Ocean_Dream_Cancun_by_GuruHotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Ocean-Dream-Cancun-By-GuruHotel.h9450296.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.trip.com/hotels/cancun-hotel-detail-3793744/ocean-dream-bpr/", "checked": "2026-12"}]
 ---

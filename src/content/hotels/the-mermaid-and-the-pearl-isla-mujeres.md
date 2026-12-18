@@ -19,5 +19,5 @@ ratings: []
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Isla-Mujeres-Hotels-Captains-Quarters.h113819750.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/ShowUserReviews-g150810-d25072388-r1078936992-The_Mermaid_The_Pearl_Boutique_B_B-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Feature-g150810-d25072388-zft1-The_Mermaid_The_Pearl_Boutique_B_B.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/the-mermaid-and-the-pearl-isla-mujeres/main.webp", "alt": "The Mermaid & The Pearl Boutique B&B: view of the resort", "credit": "Photo: The Mermaid & The Pearl Boutique B&B"}]
 ---

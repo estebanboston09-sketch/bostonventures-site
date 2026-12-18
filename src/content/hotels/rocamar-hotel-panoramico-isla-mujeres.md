@@ -20,5 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.9, "outOf": 5, "count": 548, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1477852-Reviews-Rocamar_Hotel_Panoramico-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Rocamar-Hotel-Panoramico-Isla-Mujeres.h2487077.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/rocamar-hotel-panoramico-isla-mujeres/main.webp", "alt": "Rocamar Hotel Panorámico: view of the resort", "credit": "Photo: Rocamar Hotel Panorámico"}]
 ---

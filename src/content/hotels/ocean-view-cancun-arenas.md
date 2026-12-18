@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.3, "outOf": 5, "count": 1456, "rank
 airportMinutes: 30
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/ocean-view-cancun-arenas/main.webp", "alt": "Ocean View Cancún Arenas: view of the resort", "credit": "Photo: Ocean View Cancún Arenas"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-d628864", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Ocean-View-Cancun-Arenas.h688993.Hotel-Information", "checked": "2026-12"}]
 ---

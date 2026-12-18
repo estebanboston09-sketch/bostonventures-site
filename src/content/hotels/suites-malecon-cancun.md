@@ -20,6 +20,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.6, "outOf": 5, "count": 263, "rank"
 airportMinutes: 25
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/suites-malecon-cancun/main.webp", "alt": "Suites Malecón Cancún: view of the resort", "credit": "Photo: Suites Malecón Cancún"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d4586043-Reviews-Suites_Malecon_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Cancun-Hotels-Suites-Malecon-Cancun.h9785512.Hotel-Information", "checked": "2026-12"}]
 ---

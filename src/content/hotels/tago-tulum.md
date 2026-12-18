@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.hilton.com/en/hotels/czmttlx-tago-tulum/"
 sources: [{"url": "https://www.hilton.com/en/hotels/czmttlx-tago-tulum/", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/h9479017.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d17812438-Reviews-Tago_Tulum_Hotel-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: [{"src": "https://www.hilton.com/im/en/CZMTTLX/21063577/czmttlx-145113315-exterior-5516x3103.jpg", "alt": "TAGO Tulum, an SLH Hotel: official photo", "credit": "Photo: TAGO Tulum", "creditUrl": "https://www.hilton.com/en/hotels/czmttlx-tago-tulum/"}]
+photos: [{"src": "/hotels/tago-tulum/main.webp", "alt": "TAGO Tulum, an SLH Hotel: view of the resort", "credit": "Photo: TAGO Tulum, an SLH Hotel"}, {"src": "https://www.hilton.com/im/en/CZMTTLX/21063577/czmttlx-145113315-exterior-5516x3103.jpg", "alt": "TAGO Tulum, an SLH Hotel: official photo", "credit": "Photo: TAGO Tulum", "creditUrl": "https://www.hilton.com/en/hotels/czmttlx-tago-tulum/"}]
 ---

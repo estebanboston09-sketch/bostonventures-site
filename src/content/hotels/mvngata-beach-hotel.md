@@ -22,5 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.mvngatabeachhotel.com/en/home.html"
 sources: [{"url": "https://www.mvngatabeachhotel.com/en/home.html", "checked": "2026-12"}, {"url": "https://mvngatahotel.com/mexican-boutique-hotel-luxury-and-design/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d23176844-Reviews-Mvngata_Beach_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d23176844-Reviews-Mvngata_Beach_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://expedia.ie/Playa-Del-Carmen-Hotels-Mvngata-Boutique-Hotel.h64860557.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Mvngata-Boutique-Hotel.h64860557.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/mvngata-beach-hotel/main.webp", "alt": "Mvngata Beach Hotel: view of the resort", "credit": "Photo: Mvngata Beach Hotel"}]
 ---

@@ -21,6 +21,6 @@ ratings: [{"site": "Expedia", "score": 8.0, "outOf": 10, "count": 1002, "url": "
 airportMinutes: 28
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/suites-gaby/main.webp", "alt": "Suites Gaby: view of the resort", "credit": "Photo: Suites Gaby"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1474625-Reviews-Suites_Gaby_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Cancun-Hotels-Suites-Gaby.h2723113.Hotel-Information", "checked": "2026-12"}]
 ---

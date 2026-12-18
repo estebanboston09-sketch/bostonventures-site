@@ -21,5 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.3, "outOf": 5, "count": 753, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d153604-Reviews-Hotel_Posada_Del_Mar-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Posada-Del-Mar.h1570382.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/hotel-posada-del-mar-isla-mujeres/main.webp", "alt": "Hotel Posada del Mar: view of the resort", "credit": "Photo: Hotel Posada del Mar"}]
 ---

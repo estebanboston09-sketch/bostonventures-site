@@ -20,6 +20,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.1, "outOf": 5, "count": 661, "rank"
 airportMinutes: 37
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/sotavento-hotel-yacht-club/main.webp", "alt": "Sotavento Hotel & Yacht Club: view of the resort", "credit": "Photo: Sotavento Hotel & Yacht Club"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d629119-Reviews-Sotavento_Hotel_Yacht_Club-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/h2539896.Hotel-Information", "checked": "2026-12"}]
 ---

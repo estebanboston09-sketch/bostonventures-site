@@ -21,5 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.3, "outOf": 5, "count": 888, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d153605-Reviews-Maria_del_Mar_Beach_Hotel-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-Cabanas-Maria-Del-Mar.h2581460.Hotel-Information", "checked": "2026-12"}, {"url": "https://oyster.com/isla-mujeres/hotels/cabanas-maria-del-mar", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/maria-del-mar-beach-hotel-isla-mujeres/main.webp", "alt": "María del Mar Beach Hotel: view of the resort", "credit": "Photo: María del Mar Beach Hotel"}]
 ---

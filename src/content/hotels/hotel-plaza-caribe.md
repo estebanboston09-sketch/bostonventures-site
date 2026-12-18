@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.4, "outOf": 5, "count": 507, "rank"
 airportMinutes: 28
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-plaza-caribe/main.webp", "alt": "Hotel Plaza Caribe: view of the resort", "credit": "Photo: Hotel Plaza Caribe"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154407-Reviews-Hotel_Plaza_Caribe-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Plaza-Caribe.h17834.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.trip.com/hotels/cancun-hotel-detail-756969/hotel-plaza-caribe/", "checked": "2026-12"}]
 ---

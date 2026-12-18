@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 1198, "rank
 airportMinutes: 30
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/nilu-cancun-zona-hotelera-by-selina/main.webp", "alt": "Nílu Cancún Zona Hotelera by Selina: view of the resort", "credit": "Photo: Nílu Cancún Zona Hotelera by Selina"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154408-Reviews-Nilu_Cancun_Zona_Hotelera_by_Selina-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Selina-Cancun-Laguna-Hotel-Zone.h27406592.Hotel-Information", "checked": "2026-12"}]
 ---

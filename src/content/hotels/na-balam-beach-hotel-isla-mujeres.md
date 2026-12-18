@@ -22,5 +22,5 @@ ratings: [{"site": "Expedia", "score": 8.4, "outOf": 10, "count": 887, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d153603-Reviews-Na_Balam_Beach_Spa_Boutique_Hotel-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/cn/Isla-Mujeres-Hotels-Na-Balam-Hotel.h22975.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/na-balam-beach-hotel-isla-mujeres/main.webp", "alt": "Na Balam Beach Hotel: view of the resort", "credit": "Photo: Na Balam Beach Hotel"}]
 ---

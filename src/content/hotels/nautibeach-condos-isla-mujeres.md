@@ -19,5 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.6, "outOf": 5, "count": 1028, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.in/Hotel_Review-g150810-d258497-Reviews-Nautibeach_Condos-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Nautibeach-Condos.h4015554.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/nautibeach-condos-isla-mujeres/main.webp", "alt": "Nautibeach Condos: view of the resort", "credit": "Photo: Nautibeach Condos"}]
 ---

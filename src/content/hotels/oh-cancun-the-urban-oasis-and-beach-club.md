@@ -22,6 +22,6 @@ airportMinutes: 27
 factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://oasishoteles.com/en/hotels/oh-cancun"
-photos: []
+photos: [{"src": "/hotels/oh-cancun-the-urban-oasis-and-beach-club/main.webp", "alt": "Oh! Cancún The Urban Oasis & Beach Club: view of the resort", "credit": "Photo: Oh! Cancún The Urban Oasis & Beach Club"}]
 sources: [{"url": "https://oasishoteles.com/en/hotels/oh-cancun", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Oh-Cancun-The-Urban-Oasis.h11517991.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d7229684-Reviews-Oh_Cancun_The_Urban_Oasis_Beach_Club-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
 ---
