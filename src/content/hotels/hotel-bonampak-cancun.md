@@ -21,6 +21,6 @@ ratings: [{"site": "Expedia", "score": 9.2, "outOf": 10, "count": 1000, "url": "
 airportMinutes: 25
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-bonampak-cancun/main.webp", "alt": "Hotel Bonampak Cancún: view of the resort", "credit": "Photo: Hotel Bonampak Cancún"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d226435-Reviews-Hotel_Bonampak_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Bonampak.h15083296.Hotel-Information", "checked": "2026-12"}]
 ---

@@ -20,6 +20,6 @@ ratings: [{"site": "TripAdvisor", "score": 4.0, "outOf": 5, "count": 673, "rank"
 airportMinutes: 27
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-casa-turquesa/main.webp", "alt": "Hotel Casa Turquesa: view of the resort", "credit": "Photo: Hotel Casa Turquesa"}]
 sources: [{"url": "https://www.tripadvisor.ca/Hotel_Review-g150807-d153907-Reviews-Hotel_Casa_Turquesa-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Grand-Hotel-Turquesa.h980531.Hotel-Information", "checked": "2026-12"}]
 ---

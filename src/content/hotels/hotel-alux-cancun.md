@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.2, "outOf": 5, "count": 116, "rank"
 airportMinutes: 28
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-alux-cancun/main.webp", "alt": "Hotel Alux Cancún: view of the resort", "credit": "Photo: Hotel Alux Cancún"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d617567-Reviews-Hotel_Alux_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.in/Cancun-Hotels-Hotel-Alux-Cancun.h8961476.Hotel-Information", "checked": "2026-12"}]
 ---

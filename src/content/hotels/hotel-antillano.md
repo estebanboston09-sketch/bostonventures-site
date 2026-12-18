@@ -21,6 +21,6 @@ ratings: [{"site": "Expedia", "score": 7.8, "outOf": 10, "count": 459, "url": "h
 airportMinutes: 26
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-antillano/main.webp", "alt": "Hotel Antillano: view of the resort", "credit": "Photo: Hotel Antillano"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d153589-Reviews-Antillano_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Antillano.h8833.Hotel-Information", "checked": "2026-12"}]
 ---

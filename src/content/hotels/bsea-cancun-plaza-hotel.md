@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.0, "outOf": 5, "count": 495, "rank"
 airportMinutes: 14
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/bsea-cancun-plaza-hotel/main.webp", "alt": "Bsea Cancún Plaza Hotel: view of the resort", "credit": "Photo: Bsea Cancún Plaza Hotel"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154410-Reviews-Bsea_Cancun_Plaza-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/Cancun-Hotels-Bsea-Cancun-Plaza-Hotel.h5823727.Hotel-Information", "checked": "2026-12"}]
 ---

@@ -21,5 +21,5 @@ airportMinutes: 51
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d3157969-Reviews-La_Pasion_Colonial_Hotel_Boutique_By_Bunik-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d3157969-Reviews-La_Pasion_Hotel_Boutique_by_Bunik-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-La-Pasion-Hotel-Boutique-By-Bunik.h5151337.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.oyster.com/playa-del-carmen/hotels/la-pasion-hotel-boutique/", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/la-pasion-colonial-hotel-boutique-by-bunik/main.webp", "alt": "La Pasion Colonial Hotel Boutique By Bunik: view of the resort", "credit": "Photo: La Pasion Colonial Hotel Boutique By Bunik"}]
 ---

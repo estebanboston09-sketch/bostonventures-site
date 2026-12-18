@@ -19,6 +19,6 @@ extras: {"rooms": ["Pool-view rooms, suites and family rooms (TripAdvisor)"], "k
 ratings: [{"site": "TripAdvisor", "score": 4.0, "outOf": 5, "count": 82, "rank": "#7 of 102 B&Bs / inns in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d12964737-Reviews-Hotel_Villa_Palmeras_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 8.2, "outOf": 10, "url": "https://www.expedia.com/Cancun-Hotels-Villa-Palmeras.h19637549.Hotel-Information", "checked": "Dec 2026"}]
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-villa-palmeras-cancun/main.webp", "alt": "Hotel Villa Palmeras Cancún: view of the resort", "credit": "Photo: Hotel Villa Palmeras Cancún"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d12964737-Reviews-Hotel_Villa_Palmeras_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Villa-Palmeras.h19637549.Hotel-Information", "checked": "2026-12"}, {"url": "https://nz.trip.com/hotels/alfredo-v-bonfil-hotel-detail-11604109/villa-palmeras", "checked": "2026-12"}]
 ---

@@ -19,5 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 345, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1179254-Reviews-El_Milagro_Beach_Hotel_and_Marina-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-El-Milagro-Beach-Hotel-Marina.h15759200.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/el-milagro-beach-hotel-and-marina/main.webp", "alt": "El Milagro Beach Hotel & Marina: view of the resort", "credit": "Photo: El Milagro Beach Hotel & Marina"}]
 ---

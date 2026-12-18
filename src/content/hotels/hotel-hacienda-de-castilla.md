@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.5, "outOf": 5, "count": 245, "rank"
 airportMinutes: 32
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-hacienda-de-castilla/main.webp", "alt": "Hotel Hacienda de Castilla: view of the resort", "credit": "Photo: Hotel Hacienda de Castilla"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1966345-Reviews-Hotel_Hacienda_De_Castilla-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Hacienda-De-Castilla.h4235431.Hotel-Information", "checked": "2026-12"}]
 ---

@@ -21,5 +21,5 @@ airportMinutes: 54
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ie/Playa-Del-Carmen-Hotels-Antera-Hotel-Residences.h33273173.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d13212018-Reviews-Antera_Hotel_Residences-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.myboutiquehotel.com/en/boutique-hotels-playa-del-carmen/antera-hotel-residences.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/antera-hotel-residences/main.webp", "alt": "Antera Hotel & Residences: view of the resort", "credit": "Photo: Antera Hotel & Residences"}]
 ---

@@ -20,6 +20,6 @@ ratings: [{"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 7319, "rank
 airportMinutes: 37
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/all-ritmo-cancun-resort-and-waterpark/main.webp", "alt": "All Ritmo Cancún Resort & Waterpark: view of the resort", "credit": "Photo: All Ritmo Cancún Resort & Waterpark"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-d154427", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-All-Ritmo-Cancun-Resort-Water-Park-All-Inclusive.h375956.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-All-Ritmo-Cancun-Resort-Water-Park.h375956.Hotel-Information", "checked": "2026-12"}]
 ---

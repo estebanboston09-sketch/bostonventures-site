@@ -21,5 +21,5 @@ airportMinutes: 53
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ie/Playa-Del-Carmen-Hotels-Bric-Hotel-Spa.h3526555.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d273218-Reviews-BRIC_Hotel_Spa-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/bric-hotel-spa/main.webp", "alt": "BRIC Hotel & Spa: view of the resort", "credit": "Photo: BRIC Hotel & Spa"}]
 ---

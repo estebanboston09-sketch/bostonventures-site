@@ -21,6 +21,6 @@ ratings: [{"site": "TripAdvisor", "score": 3.0, "outOf": 5, "count": 233, "rank"
 airportMinutes: 37
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/hotel-calypso-cancun/main.webp", "alt": "Hotel Calypso Cancún: view of the resort", "credit": "Photo: Hotel Calypso Cancún"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d259121-Reviews-Hotel_Calypso_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Calypso-Hotel-Cancun.h1858661.Hotel-Information", "checked": "2026-12"}]
 ---

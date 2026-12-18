@@ -21,5 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 178, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.uk/Cancun-Hotels-Lotus-Boutique-Hotel-Adults-Only.h35356665.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Isla-Mujeres-Hotels-Lotus-Beach-Hotel.h40103530.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d17497833-Reviews-Lotus_Beach_Hotel-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/lotus-beach-hotel-isla-mujeres/main.webp", "alt": "Lotus Beach Hotel: view of the resort", "credit": "Photo: Lotus Beach Hotel"}]
 ---

@@ -20,6 +20,6 @@ ratings: [{"site": "Expedia", "score": 8.6, "outOf": 10, "count": 461, "url": "h
 airportMinutes: 25
 factsChecked: "2026-12"
 needsReview: false
-photos: []
+photos: [{"src": "/hotels/grand-city-hotel-cancun/main.webp", "alt": "Grand City Hotel Cancún: view of the resort", "credit": "Photo: Grand City Hotel Cancún"}]
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d2429475-Reviews-Grand_City_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Grand-City-Hotel.h8844773.Hotel-Information", "checked": "2026-12"}]
 ---

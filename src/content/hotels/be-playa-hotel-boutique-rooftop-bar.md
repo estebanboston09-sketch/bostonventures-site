@@ -20,5 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 894, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://guide.michelin.com/en/hotels-stays/playa-del-carmen/be-playa-5515", "checked": "2026-12"}, {"url": "https://www.expedia.com.au/Playa-Del-Carmen-Hotels-Be-Playa-Hotel-Boutique-Rooftop-Bar.h3898657.Hotel-Information", "checked": "2026-12"}, {"url": "https://tripadvisor.com/Hotel_Review-g150812-d1966238-Reviews-Be_Playa_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/be-playa-hotel-boutique-rooftop-bar/main.webp", "alt": "Be Playa Hotel Boutique & Rooftop Bar: view of the resort", "credit": "Photo: Be Playa Hotel Boutique & Rooftop Bar"}]
 ---

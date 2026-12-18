@@ -22,5 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 219, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Isla-Mujeres-Hotels-Casa-Ixchel.h1802442.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d585011-Reviews-Casa_Ixchel-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.oyster.com/isla-mujeres/hotels/casa-ixchel/", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/casa-ixchel-isla-mujeres/main.webp", "alt": "Casa Ixchel: view of the resort", "credit": "Photo: Casa Ixchel"}]
 ---
