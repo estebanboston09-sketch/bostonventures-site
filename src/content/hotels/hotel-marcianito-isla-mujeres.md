@@ -1,0 +1,24 @@
+---
+name: "Hotel Marcianito Isla Mujeres"
+aliases: ["Hotel Marcianito", "Marcianito", "Marcianito Isla Mujeres"]
+area: "isla-mujeres"
+address: "Av. Abasolo 10, between Juárez and Hidalgo, Centro, 77400 Isla Mujeres, Q.R."
+allInclusive: false
+adultsOnly: false
+rooms: 13
+priceLevel: 1
+bestFor: ["budget"]
+highlights: ["Budget hotel a few steps from Hidalgo street in Isla Mujeres town (Expedia)", "North Beach about 3 minutes on foot (Expedia)", "Family rooms with two double beds (Expedia)", "Daily housekeeping, guests say"]
+goodToKnow: ["Cash only (Expedia)", "Economy rooms may have only a fan; ask for air conditioning (TripAdvisor reviews)", "No pool, no restaurant and no elevator; 3 floors (Expedia)", "Front desk 9 am – 10:30 pm; check-in until 10 pm (Expedia)", "Late-night music from Hidalgo street can carry into rooms"]
+location: {"lat": 21.258, "lng": -86.7477}
+about: "A basic, inexpensive hotel on Abasolo street, half a block from the restaurants and bars of Hidalgo in the middle of Isla Mujeres town. Rooms are small and simple, and there is no pool or restaurant, but North Beach and the ferry are only a few minutes away on foot. It suits backpackers and budget travelers who mostly need a clean place to sleep."
+amenities: ["Air conditioning (some rooms)", "Fridge", "Safe", "Free Wi-Fi", "Daily housekeeping"]
+dining: []
+practical: [{"label": "Check-in / out", "value": "3 – 10 pm / before 11 am; late check-out costs extra (Expedia)"}, {"label": "Front desk", "value": "9 am – 10:30 pm (Expedia)"}, {"label": "Minimum age", "value": "18 to check in (Expedia)"}, {"label": "Payment", "value": "Cash only (Expedia)"}, {"label": "Elevator", "value": "None; 3 floors (Expedia)"}, {"label": "Parking", "value": "Free off-site parking nearby (Expedia)"}, {"label": "Pets", "value": "Not allowed (Expedia)"}]
+travelers: {"summary": "Guests mostly praise the friendly staff, the clean rooms with daily maid service, cold air conditioning in the A/C rooms and the central spot near the beach and ferry, all for a low price. The usual complaints are noise from street music at night and staff in the morning, thin walls, hot water that is not always there, hard beds and small lapses such as stained towels or missing toiletries.", "praise": ["Very central, a short walk to North Beach and the ferry", "Clean rooms and daily housekeeping", "Friendly, helpful staff", "Good value"], "complaints": ["Street music at night and staff noise in the morning", "Thin walls and hard beds", "Hot water not always reliable", "Stained linens or missing toiletries at times"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d286218-Reviews-Hotel_Marcianito-Isla_Mujeres_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com.au/Cancun-Hotels-Hotel-Marcianito.h7994021.Hotel-Information"}]}
+extras: {"rooms": ["13 rooms (TripAdvisor)", "Family room, two double beds, about 18 m² (194 sq ft), sleeps 4 (Expedia)", "Standard double with fan and A/C, queen bed, about 17 m² (183 sq ft) (Expedia)", "Economy room, queen bed (Expedia)", "Rooms have a fridge and safe (TripAdvisor)"], "kids": ["Kids stay free (TripAdvisor)"], "extraCosts": ["Late check-out (Expedia)", "Air conditioning in basic fan rooms, if available, costs extra, a guest said"], "accessibility": ["No elevator; stairs to 3 floors (Expedia)"], "warnings": ["Cash only (Expedia)", "No pool"], "wifi": "Free in rooms and some public areas (Expedia); one guest found it nearly unusable.", "built": "Built 1992 (Expedia)", "beachReality": ["North Beach, the calm swimming beach, is about 3–6 minutes on foot (Expedia, TripAdvisor)"], "walkable": ["Hidalgo street restaurants and bars, about 1 minute (Expedia)", "North Beach, about 3 minutes (Expedia)", "Punta Norte lighthouse, about 5 minutes (Expedia)", "Ferry terminal, within about 5 minutes (Expedia)"], "bestRooms": ["Third-floor rooms, which guests say get more breeze and some sea views", "Standard rooms with A/C rather than fan-only rooms"], "avoidRooms": ["Fan-only economy rooms in hot months"]}
+ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 185, "rank": "#30 of 54 hotels in Isla Mujeres", "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d286218-Reviews-Hotel_Marcianito-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 7.8, "outOf": 10, "count": 391, "url": "https://www.expedia.com.au/Cancun-Hotels-Hotel-Marcianito.h7994021.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.expedia.com.au/Cancun-Hotels-Hotel-Marcianito.h7994021.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d286218-Reviews-Hotel_Marcianito-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+---
