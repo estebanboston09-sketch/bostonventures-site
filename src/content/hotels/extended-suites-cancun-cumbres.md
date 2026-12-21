@@ -1,0 +1,25 @@
+---
+name: "Extended Suites Cancún Cumbres"
+aliases: ["Extended Suites Cancun Cumbres", "Extended Suites Cancún"]
+area: "downtown"
+address: "Súper Manzana 311, Mz 26, Lt 18, Cumbres, 77535 Cancún, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+rooms: 123
+priceLevel: 1
+airportMinutes: 13
+bestFor: ["budget"]
+highlights: ["Apartment-style suites with a kitchenette and a full-size fridge (Expedia)", "About 13 minutes by car from Cancún airport (Expedia)", "Outdoor pool, gym and laundry (TripAdvisor, Expedia)", "Free parking and a small shop on site (TripAdvisor)", "Two small shopping centers within a 5-minute walk (Expedia)"]
+goodToKnow: ["Inland, in the Cumbres neighborhood: Playa Delfines is about 30 minutes by car (Expedia)", "No restaurant on site is listed", "Cookware and utensils are not in the room; reviewers say kits are rented at reception", "Free Wi-Fi is listed only for some public areas on Expedia", "Cleaning is not daily: the hotel tells reviewers it comes on the seventh day, or sooner for a fee", "MXN 250 damage deposit (Expedia)"]
+location: {"lat": 21.1105, "lng": -86.842}
+about: "A practical aparthotel in Cumbres, a modern residential area between the airport and downtown Cancún. It is made for longer or work stays: small suites with a kitchenette, a pool, laundry and shops nearby. It is not a beach hotel, and it works best if you have a car."
+amenities: ["Kitchenettes", "Outdoor pool", "Gym", "Free parking", "Laundry", "Mini market", "Elevator"]
+dining: []
+practical: [{"label": "Check-in / out", "value": "From 3 pm / before noon (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Deposit", "value": "MXN 250 damage deposit before check-in (Expedia)"}, {"label": "Housekeeping", "value": "Costs extra (Expedia)"}, {"label": "Pool hours", "value": "9 am to 8 pm (Expedia)"}, {"label": "Parking", "value": "Free, uncovered, on site (Expedia)"}, {"label": "Pets", "value": "No pets or service animals (Expedia)"}]
+travelers: {"summary": "Guests like the price, the space, the handy location near main roads and shops, and helpful staff. The common complaints are about upkeep: worn furniture, humidity and musty smells, and kitchens that come without the basics.", "praise": ["Good value close to the airport", "Friendly staff", "Roomy suites with a kitchen area", "Shops and restaurants within a short walk"], "complaints": ["Damp or musty smells, and mold in some older reviews", "Worn or stained furniture", "No dishes, glasses or cookware unless you rent them", "Some guests found floors and bathrooms not clean enough"], "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d17443535-Reviews-Extended_Suites_Cancun_Cumbres-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cancun-Hotels-Extended-Suites-Cancun-Cumbres.h28831632.Hotel-Information"}], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026"}
+extras: {"rooms": ["Suite with one queen, about 248 sq ft, sleeps 2 (Expedia)", "Suite with two queens, about 301 sq ft, sleeps 4 (Expedia)", "Kitchenette with stovetop, microwave and full-size fridge (Expedia)"], "kids": ["No kids' facilities listed"], "diningRules": ["No restaurant listed; Starbucks is about 5 minutes on foot (Expedia)"], "extraCosts": ["MXN 250 damage deposit (Expedia)", "Housekeeping and late check-out cost extra (Expedia)", "Kitchen utensil rental, guests say"], "accessibility": ["Elevator, accessible parking and accessible path to the elevator; access may have limitations (Expedia)"], "warnings": ["Several reviewers said they could not get a refund after cancelling"], "pools": ["One outdoor pool with loungers and umbrellas, 9 am to 8 pm (Expedia)"], "activities": ["Fitness center (TripAdvisor)"], "spa": ["No spa listed (Expedia, TripAdvisor)"], "wifi": "Expedia lists free Wi-Fi in some public areas only; TripAdvisor lists it as free.", "beachReality": ["No beach: inland, about 30 minutes by car from Playa Delfines (Expedia)"], "walkable": ["Pabellón Cumbres shopping center, about 3 minutes (Expedia)", "Plaza La Roca, about 5 minutes (Expedia)", "Taco and pizza places within about 4 to 15 minutes (TripAdvisor, Expedia)"], "built": "Built 2011 (Expedia)"}
+ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 76, "rank": "#127 of 254 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d17443535-Reviews-Extended_Suites_Cancun_Cumbres-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 8.0, "outOf": 10, "count": 1056, "url": "https://www.expedia.com/Cancun-Hotels-Extended-Suites-Cancun-Cumbres.h28831632.Hotel-Information", "checked": "Oct 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d17443535-Reviews-Extended_Suites_Cancun_Cumbres-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Extended-Suites-Cancun-Cumbres.h28831632.Hotel-Information", "checked": "2026-12"}]
+---

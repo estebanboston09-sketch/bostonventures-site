@@ -14,12 +14,13 @@ export const LEVELS: Record<Level, { label: string; es: string; color: string; a
 };
 
 export const REPORT = {
-  date: '2026-12-16',
+  date: '2026-12-18',
   source: 'Semáforo del Sargazo, SEMA Quintana Roo (Red de Monitoreo del Sargazo)',
   officialUrl: 'https://www.facebook.com/search/top?q=Red%20de%20Monitoreo%20del%20Sargazo%20de%20Quintana%20Roo',
-  // 2026-12-16 report: statewide 122 low, 11 moderate, 2 abundant (Punta Molas, Bacalar Chico), 5 none, 0 excessive.
-  // Those totals are identical to the 2026-12-14 report, so the north/south split below is the one published for 12-14.
-  north: { total: 100, excessive: 0, abundant: 1, moderate: 8, low: 88, none: 3 },
+  // North counts: 2026-12-18 SEMA map (Grupo Animal, 2026-12-20): 84 low, 12 moderate, 1 abundant, 3 none.
+  // South counts were not in that report, so the south line is still the 2026-12-14/16 one.
+  // The beaches it names were updated; beaches it does not name keep their last known level.
+  north: { total: 100, excessive: 0, abundant: 1, moderate: 12, low: 84, none: 3 },
   south: { total: 40, excessive: 0, abundant: 1, moderate: 3, low: 34, none: 2 },
 };
 
@@ -37,7 +38,7 @@ export const BEACHES: Beach[] = [
   { area: 'Cancún', name: 'Playa Ballenas', level: 'low', at: [21.0905, -86.768] },
   { area: 'Cancún', name: 'Playa San Miguel', level: 'low', at: [21.079, -86.773] },
   { area: 'Cancún', name: 'Playa Delfines', level: 'low', at: [21.06, -86.78] },
-  { area: 'Cancún', name: 'Playa Coral', level: 'moderate', at: [21.044, -86.7845] },
+  { area: 'Cancún', name: 'Playa Coral', level: 'low', at: [21.044, -86.7845] },
   { area: 'Cancún', name: 'Punta Nizuc', level: 'low', at: [21.034, -86.779] },
   // Isla Mujeres
   { area: 'Isla Mujeres', name: 'Playa Norte', level: 'low', at: [21.262, -86.751] },
@@ -46,8 +47,8 @@ export const BEACHES: Beach[] = [
   { area: 'Isla Mujeres', name: 'Playa Lancheros', level: 'low', at: [21.2215, -86.734] },
   { area: 'Isla Mujeres', name: 'Punta Sur', level: 'low', at: [21.205, -86.715] },
   // Puerto Morelos
-  { area: 'Puerto Morelos', name: 'Puerto Morelos Norte', level: 'low', at: [20.865, -86.87] },
-  { area: 'Puerto Morelos', name: 'Puerto Morelos Centro', level: 'low', at: [20.847, -86.875] },
+  { area: 'Puerto Morelos', name: 'Puerto Morelos Norte', level: 'moderate', at: [20.865, -86.87] },
+  { area: 'Puerto Morelos', name: 'Puerto Morelos Centro', level: 'moderate', at: [20.847, -86.875] },
   { area: 'Puerto Morelos', name: 'Punta Brava', level: 'low', at: [20.822, -86.888] },
   // Playa del Carmen
   { area: 'Playa del Carmen', name: 'Playa Colosio', level: 'low', at: [20.656, -87.049] },
@@ -74,8 +75,8 @@ export const BEACHES: Beach[] = [
   { area: 'Tulum', name: 'Tulum ruins beach', level: 'low', at: [20.2145, -87.429] },
   { area: 'Tulum', name: 'Tulum hotel zone north', level: 'low', at: [20.201, -87.433] },
   { area: 'Tulum', name: 'Punta Piedra', level: 'low', at: [20.17, -87.451] },
-  { area: 'Tulum', name: 'Tulum hotel zone south', level: 'low', at: [20.148, -87.462] },
-  { area: 'Tulum', name: 'Arco Maya', level: 'low' },
+  { area: 'Tulum', name: 'Tulum hotel zone south', level: 'moderate', at: [20.148, -87.462] },
+  { area: 'Tulum', name: 'Arco Maya', level: 'moderate' },
   // Holbox
   { area: 'Holbox', name: 'Holbox Centro', level: 'moderate', at: [21.524, -87.379] },
   { area: 'Holbox', name: 'Punta Cocos', level: 'low', at: [21.515, -87.4] },
