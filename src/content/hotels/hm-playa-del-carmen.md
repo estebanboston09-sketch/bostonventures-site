@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 1403, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1500200-Reviews-HM_Playa_del_Carmen-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-HM-Playa-Del-Carmen.h11516987.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hm-playa-del-carmen/main.webp", "alt": "HM Playa del Carmen: view of the resort", "credit": "Photo: HM Playa del Carmen"}]
 ---

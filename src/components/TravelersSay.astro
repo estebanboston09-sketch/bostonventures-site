@@ -1,10 +1,10 @@
 ---
 // "What travelers say": our own-words summary of common themes in public reviews, with a switch between praise and complaints.
-interface Props { t: { summary: string; praise: string[]; complaints: string[]; basedOn: string; links: { name: string; url: string }[] }; name: string; who?: string }
-const { t, name, who = 'travelers' } = Astro.props;
-const id = 'ts-' + Math.random().toString(36).slice(2, 8);
+interface Props { t: { summary: string; praise: string[]; complaints: string[]; basedOn: string; links: { name: string; url: string }[] }; name: string; who?: string; sid?: string }
+const { t, name, who = 'travelers', sid } = Astro.props;
+const id = sid ?? 'ts-' + Math.random().toString(36).slice(2, 8);
 ---
-<section class="card reveal overflow-hidden" id={id}>
+<section class="card reveal scroll-mt-32 overflow-hidden" id={id}>
   <div class="bg-sand-2 p-6">
     <p class="eyebrow">What other {who} say</p>
     <h2 class="mt-1 text-2xl font-bold text-navy">The overall feeling about {name}</h2>

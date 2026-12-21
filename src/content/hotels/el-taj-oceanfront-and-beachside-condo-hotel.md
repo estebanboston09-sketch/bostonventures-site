@@ -21,4 +21,5 @@ airportMinutes: 54
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d659080-Reviews-El_Taj_Oceanfront_Beachside_Condos_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://expedia.com/Playacar-hotels-El-Taj-Oceanfront-&-Beachside-Condo-Hotel.h2857483.Hotel-information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/el-taj-oceanfront-and-beachside-condo-hotel/main.webp", "alt": "El Taj Oceanfront & Beachside Condo Hotel: view of the resort", "credit": "Photo: El Taj Oceanfront & Beachside Condo Hotel"}]
 ---

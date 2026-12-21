@@ -21,4 +21,5 @@ airportMinutes: 51
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1179622-Reviews-Hotel_Hacienda_Real_Del_Caribe-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.travelocity.com/es/Playa-Del-Carmen-Hoteles-Hacienda-Real-Del-Caribe.h7500773.Informacion-Hotel", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Hacienda-Real-Del-Caribe.h7500773.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hacienda-real-del-caribe/main.webp", "alt": "Hacienda Real del Caribe: view of the resort", "credit": "Photo: Hacienda Real del Caribe"}]
 ---

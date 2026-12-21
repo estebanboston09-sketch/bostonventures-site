@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 76, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d17443535-Reviews-Extended_Suites_Cancun_Cumbres-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Extended-Suites-Cancun-Cumbres.h28831632.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/extended-suites-cancun-cumbres/main.webp", "alt": "Extended Suites Cancún Cumbres: view of the resort", "credit": "Photo: Extended Suites Cancún Cumbres"}]
 ---

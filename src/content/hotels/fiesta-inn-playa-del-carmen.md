@@ -23,4 +23,5 @@ airportMinutes: 50
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-Fiesta-Inn-Playa-Del-Carmen.h15711343.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d10540838-Reviews-Fiesta_Inn_Playa_del_Carmen-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/fiesta-inn-playa-del-carmen/main.webp", "alt": "Fiesta Inn Playa del Carmen: view of the resort", "credit": "Photo: Fiesta Inn Playa del Carmen"}]
 ---

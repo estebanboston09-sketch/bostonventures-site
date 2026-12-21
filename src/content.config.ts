@@ -30,7 +30,27 @@ const hotels = defineCollection({
     about: z.string().optional(),
     amenities: z.array(z.string()).default([]),
     // Restaurants/bars from the hotel's official site.
-    dining: z.array(z.object({ name: z.string(), type: z.string(), note: z.string().optional() /* buffet, reservations, extra cost… */ })).default([]),
+    dining: z.array(z.object({
+      name: z.string(), type: z.string(), note: z.string().optional(), // buffet, extra cost…
+      meals: z.string().optional(),       // "Breakfast & lunch", "Dinner only"
+      hours: z.string().optional(),       // "6:30 p.m.–10:30 p.m." (official site)
+      reservation: z.string().optional(), // "Book at the concierge or in the app", "No reservation"
+      dressCode: z.string().optional(),   // "Long pants for men", "Casual"
+      menuUrl: z.string().url().optional(), // only a menu the hotel itself publishes
+    })).default([]),
+    diningChecked: z.string().optional(), // "2026-12" — month restaurant details were checked on the official site
+    // Kids & teens, from the official site. Only for hotels that take kids.
+    kidsInfo: z.object({
+      club: z.string().optional(),        // "Explorer's Club"
+      ages: z.string().optional(),        // "4–12"
+      hours: z.string().optional(),       // "9 a.m.–5 p.m., daily"
+      teens: z.string().optional(),       // "Core Zone teen club, 13–17: video games, ping pong"
+      waterPark: z.string().optional(),   // "Splash park with slides"
+      kidsPool: z.string().optional(),
+      babysitting: z.string().optional(), // "Available for an extra fee, book 24 h ahead"
+      notes: z.array(z.string()).default([]),
+      checked: z.string().optional(),     // "2026-12"
+    }).optional(),
     // Check-in, minimum age, Wi-Fi, fees, dress code… { label, value } from official sources.
     practical: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
     // Summary in our own words of what travelers commonly mention in public reviews. No copied reviews, no star ratings.

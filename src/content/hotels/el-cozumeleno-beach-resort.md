@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://hotelcoz.com/en/"
 sources: [{"url": "https://hotelcoz.com/en/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d153006-Reviews-or10-Hotel_El_Cozumeleno_Beach_Resort-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.th/Cozumel-Hotels-El-Cozumeleno-Beach-Resort-All-Inclusive.h527214.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Cozumel-Hotels-El-Cozumeleno-Beach-Resort-All-Inclusive.h527214.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.resortpass.com/hotels/el-cozumeleno-beach-resort?date=2026-12-31", "checked": "2026-12"}]
+photos: [{"src": "/hotels/el-cozumeleno-beach-resort/main.webp", "alt": "El Cozumeleño Beach Resort: view of the resort", "credit": "Photo: El Cozumeleño Beach Resort"}]
 ---
