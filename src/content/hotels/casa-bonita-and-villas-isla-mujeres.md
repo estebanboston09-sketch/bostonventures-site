@@ -20,5 +20,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://casabonitaandvillas.com/"
 sources: [{"url": "https://casabonitaandvillas.com/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1211529-Reviews-Casa_Bonita_and_Villas-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.laterooms.com/hotel/isla-mujeres/casa-bonita-and-villas", "checked": "2026-12"}]
-photos: [{"src": "https://casabonitaandvillas.com/wp-content/uploads/2025/04/DJI_0114.jpg", "alt": "Casa Bonita and Villas: official photo", "credit": "Photo: Casa Bonita and Villas", "creditUrl": "https://casabonitaandvillas.com/"}]
+photos: [{"src": "/hotels/casa-bonita-and-villas-isla-mujeres/main.webp", "alt": "Casa Bonita and Villas: view of the resort", "credit": "Photo: Casa Bonita and Villas"}, {"src": "https://casabonitaandvillas.com/wp-content/uploads/2025/04/DJI_0114.jpg", "alt": "Casa Bonita and Villas: official photo", "credit": "Photo: Casa Bonita and Villas", "creditUrl": "https://casabonitaandvillas.com/"}]
 ---

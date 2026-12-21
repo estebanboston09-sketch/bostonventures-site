@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 1899, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d19369566-Reviews-Copal_Tulum_Hotel-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Copal-Tulum-Hotel.h44035250.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/copal-tulum-hotel/main.webp", "alt": "Copal Tulum Hotel: view of the resort", "credit": "Photo: Copal Tulum Hotel"}]
 ---

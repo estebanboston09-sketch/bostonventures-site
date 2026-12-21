@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 75, "url": 
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g27512879-d14005073-Reviews-Bahia_Tolok_Hotel_Boutique-Aeropuerto_Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Bahia-Tolok.h35140722.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/bahia-tolok-isla-mujeres/main.webp", "alt": "Bahía Tolok Isla Mujeres: view of the resort", "credit": "Photo: Bahía Tolok Isla Mujeres"}]
 ---

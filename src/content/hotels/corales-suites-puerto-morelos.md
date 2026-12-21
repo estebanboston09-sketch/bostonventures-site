@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://coralespuertomorelos.com/"
 sources: [{"url": "https://www.expedia.com/Cancun-Hotels-Corales-Suites.h7481051.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d5484942-Reviews-Corales_Suites-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://puertomorelos.mx/en/product/corales-suites/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/corales-suites-puerto-morelos/main.webp", "alt": "Corales Suites: view of the resort", "credit": "Photo: Corales Suites"}]
 ---

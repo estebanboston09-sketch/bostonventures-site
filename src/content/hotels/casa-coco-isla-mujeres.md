@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.9, "outOf": 5, "count": 174, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d12316959-Reviews-Casa_Coco_by_Coco_B_Isla-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-Casa-Coco-By-Coco-B-Isla.h18335944.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.orbitz.com/Cancun-Hotels-Casa-Coco-By-Coco-B-Isla.h18335944.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-coco-isla-mujeres/main.webp", "alt": "Casa Coco Isla Mujeres: view of the resort", "credit": "Photo: Casa Coco Isla Mujeres"}]
 ---

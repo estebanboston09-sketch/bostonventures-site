@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 1642, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d226297-Reviews-Casa_Mexicana_Cozumel-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Casa-Mexicana-Cozumel.h794109.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-mexicana-cozumel/main.webp", "alt": "Casa Mexicana Cozumel: view of the resort", "credit": "Photo: Casa Mexicana Cozumel"}]
 ---

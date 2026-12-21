@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.6, "outOf": 5, "count": 875, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d1627968-Reviews-Blue_Angel_Resort-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/blue-angel-resort-cozumel/main.webp", "alt": "Blue Angel Resort: view of the resort", "credit": "Photo: Blue Angel Resort"}]
 ---

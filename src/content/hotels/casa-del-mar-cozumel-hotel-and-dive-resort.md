@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.9, "outOf": 5, "count": 713, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d153031-Reviews-or10-Casa_Del_Mar_Cozumel_Hotel_Dive_Resort-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-del-mar-cozumel-hotel-and-dive-resort/main.webp", "alt": "Casa del Mar Cozumel Hotel & Dive Resort: view of the resort", "credit": "Photo: Casa del Mar Cozumel Hotel & Dive Resort"}]
 ---

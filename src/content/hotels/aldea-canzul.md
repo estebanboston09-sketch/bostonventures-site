@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://canzul.mx/"
 sources: [{"url": "https://www.hyatt.com/mr-and-mrs-smith/en-US/m1554-aldea-canzul", "checked": "2026-12"}, {"url": "https://www.mrandmrssmith.com/luxury-hotels/aldea-canzul", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d14109693-Reviews-Aldea_Canzul_by_Ahau_Collection-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Tulum-Hotels-Aldea-Canzul-Tulum.h29751240.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/aldea-canzul/main.webp", "alt": "Aldea Canzul: view of the resort", "credit": "Photo: Aldea Canzul"}]
 ---

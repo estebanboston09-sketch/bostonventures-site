@@ -20,4 +20,5 @@ ratings: [{"site": "Expedia", "score": 8.6, "outOf": 10, "count": 104, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Cancun-Hotels-Buenos-Dias-BB.h12849720.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d3405014-Reviews-Buenos_Dias-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/buenos-dias-bed-and-breakfast-puerto-morelos/main.webp", "alt": "Buenos Días B&B Puerto Morelos: view of the resort", "credit": "Photo: Buenos Días B&B Puerto Morelos"}]
 ---

@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.casaelmoro.com/en/"
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d655832-Reviews-Casa_El_Moro_Hotel-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-Hotel-El-Moro.h6485795.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-el-moro-hotel-puerto-morelos/main.webp", "alt": "Casa El Moro Hotel: view of the resort", "credit": "Photo: Casa El Moro Hotel"}]
 ---

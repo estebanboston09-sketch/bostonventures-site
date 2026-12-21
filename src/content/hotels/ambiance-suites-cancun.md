@@ -18,4 +18,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 630, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1482685-Reviews-Ambiance_Suites_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Cancun-Hotels-Ambiance-Suites-Cancun.h3758814.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/ambiance-suites-cancun/main.webp", "alt": "Ambiance Suites Cancún: view of the resort", "credit": "Photo: Ambiance Suites Cancún"}]
 ---

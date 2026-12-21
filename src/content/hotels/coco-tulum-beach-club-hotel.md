@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 1383, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d1627965-Reviews-Coco_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/coco-tulum-beach-club-hotel/main.webp", "alt": "Coco Tulum Beach Club & Hotel: view of the resort", "credit": "Photo: Coco Tulum Beach Club & Hotel"}]
 ---

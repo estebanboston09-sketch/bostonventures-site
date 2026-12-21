@@ -21,4 +21,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.coralprincess.com/en/"
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d154467-Reviews-or40-Coral_Princess_Hotel_Dive_Resort-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Coral-Princess-Golf-Dive-Resort.h460430.Hotel-Reviews", "checked": "2026-12"}, {"url": "https://www.coralprincess.com/en/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/coral-princess-hotel-and-dive-resort/main.webp", "alt": "Coral Princess Hotel & Dive Resort: view of the resort", "credit": "Photo: Coral Princess Hotel & Dive Resort"}]
 ---
