@@ -69,7 +69,7 @@ The nightly scheduled task writes **one guide per night**. Each guide goes to it
 | 23 | renting-a-car-in-cancun | renting a car in cancun | planning |
 | 24 | what-to-pack-for-cancun | what to pack for cancun | planning |
 | 25 | cancun-with-kids | cancun with kids | planning |
-| 26 | local-food-to-try-in-cancun | local food to try in cancun | food |
+| 26 | local-food-to-try-in-cancun | local food to try in cancun | food — drafted 2026-12-21 (no current street-food prices found; only Esteban's Nov 2023 Mercado 23 prices, labelled) |
 | 27 | cancun-nightlife | cancun nightlife guide | planning |
 | 28 | holbox-from-cancun | holbox from cancun | day-trips |
 | 29 | cozumel-from-cancun | cozumel day trip from cancun | day-trips |
