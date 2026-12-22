@@ -1,5 +1,6 @@
 // Live beach cams. All streams are run by Webcams de México on YouTube.
-// Each video ID was checked against the webcamsdemexico.com page on 2026-12-08 (the Presidente page only opened as a 2026-12-06 copy). If a stream stops,
+// Each video ID was checked against the webcamsdemexico.com page on 2026-12-08 (the Presidente page only opened as a 2026-12-06 copy).
+// Re-checked 2026-12-21 and still the same: langosta, punta-cancun, punta-west, grand-park-royal, cozumel-gpr. If a stream stops,
 // look up the new ID on the webcamsdemexico.com page in `page`.
 export interface BeachCam { id: string; yt: string; name: string; area: string; view: string; at: [number, number]; page: string }
 const W = 'https://webcamsdemexico.com/webcam/';
