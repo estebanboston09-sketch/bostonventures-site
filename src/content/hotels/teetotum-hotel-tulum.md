@@ -1,0 +1,23 @@
+---
+name: "Teetotum Hotel"
+aliases: ["Teetotum Hotel Restaurant Lounge", "Teetotum Tulum", "Teetotum Hotel Tulum"]
+area: "tulum"
+address: "Av. Cobá Sur Lote 2, on the road to the beach, 77780 Tulum, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 2
+bestFor: ["couples", "quiet", "foodies"]
+highlights: ["Tiny boutique hotel with a courtyard pool, poolside bar and its own restaurant", "On Avenida Cobá Sur, between downtown Tulum and the beach road", "Rooftop terrace and a laid-back, owner-run feel", "Pets stay free (Expedia)"]
+goodToKnow: ["Not on the beach: it sits on the road from town to the beach", "No elevator; upper floor by stairs (Expedia)", "The entrance sign is small and easy to miss, a reviewer says", "Mosquitoes around the pool and breakfast area bothered one guest"]
+location: {"lat": 20.2085, "lng": -87.4595}
+about: "A very small, design-minded boutique hotel on Avenida Cobá Sur, the road that links Tulum town with the beach. A handful of rooms wrap around a courtyard pool with a bar, and the on-site restaurant serves breakfast, lunch and dinner. It suits couples who want a relaxed, personal stay between the town and the beach."
+amenities: ["Courtyard pool", "Restaurant", "Poolside bar", "Rooftop terrace", "Massages", "Pet-friendly", "Free parking", "Free Wi-Fi"]
+dining: [{"name": "Teetotum restaurant", "type": "Hotel restaurant: cooked-to-order breakfast, lunch and dinner (Expedia)", "hours": "Breakfast 8 am–1 pm (Expedia)"}, {"name": "Pool bar and lounge", "type": "Poolside cocktail bar (Expedia, TripAdvisor)"}]
+practical: [{"label": "Check-in / out", "value": "From 3 pm / noon (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Meal plan", "value": "Not all-inclusive; restaurant on site"}, {"label": "Children", "value": "Welcome; no cribs, rollaway beds US$20 per night (Expedia)"}, {"label": "Pets", "value": "Stay free (Expedia)"}, {"label": "Parking", "value": "Free on site (Expedia)"}, {"label": "Deposit", "value": "Cash deposit may be asked at check-in; some rates need a PayPal deposit (Expedia)"}]
+travelers: {"summary": "Guests love the relaxed, personal atmosphere, the hosts and staff, and the food and cocktails from the hotel's own restaurant and bar. The few complaints are about mosquitoes, a worn or dark room, weak shower pressure and a hard-to-find entrance.", "praise": ["Warm hosts and staff who make guests feel at home", "Good food, breakfast and cocktails", "Clean, comfortable rooms", "Relaxed, unpretentious vibe around the pool", "Handy spot between town and the beach"], "complaints": ["Mosquitoes at breakfast and by the pool", "One room felt dark and worn, with weak water pressure", "Hard to find: small sign and a confusing map route", "No elevator"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150813-d672010-Reviews-Teetotum_Hotel-Tulum_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Tulum-Hotels-Teetotum-Hotel-Restaurant-Lounge.h15526438.Hotel-Information"}]}
+extras: {"rooms": ["4 rooms (TripAdvisor)", "King room: about 249 sq ft, sleeps 3 (Expedia)", "One building on two floors (Expedia)"], "kids": ["No cribs; rollaway beds US$20 per night (Expedia)"], "extraCosts": ["Rollaway beds US$20 per night (Expedia)", "Massages by reservation (Expedia)"], "accessibility": ["No elevator; upper floor by stairs only (Expedia)"], "warnings": ["Mosquitoes reported in the open-air areas"], "pools": ["One outdoor courtyard pool with loungers (Expedia)"], "activities": ["Rooftop terrace (TripAdvisor)", "Bicycles (TripAdvisor)", "Library (Expedia)"], "spa": ["Massages by reservation (Expedia)"], "wifi": "Free in rooms and some public areas (Expedia).", "beachReality": ["No beach: the beach road is a short drive or bike ride away"], "walkable": ["Parque del Jaguar, about 13 minutes (Expedia)", "Parque Dos Aguas, about 14 minutes (Expedia)", "Chedraui supermarket next door on Av. Cobá Sur (TripAdvisor)"]}
+ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 433, "rank": "#64 of 255 hotels in Tulum", "url": "https://www.tripadvisor.com/Hotel_Review-g150813-d672010-Reviews-Teetotum_Hotel-Tulum_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.expedia.com/Tulum-Hotels-Teetotum-Hotel-Restaurant-Lounge.h15526438.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d672010-Reviews-Teetotum_Hotel-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
+---

@@ -1,0 +1,22 @@
+---
+name: "The Boat House Cancún"
+aliases: ["The Boat House", "Boat House Cancun", "The Boat House Hostel Cancun"]
+area: "downtown"
+address: "Calle Alcatraces, SM 22, Mz 13, Lt 61, 77500 Cancún, Quintana Roo"
+allInclusive: false
+adultsOnly: true
+priceLevel: 1
+bestFor: ["budget", "adults-only"]
+highlights: ["Small, calm hostel in the centre of downtown, a short walk from Parque de las Palapas", "Air-conditioned dorms and private double rooms", "Shared kitchen, terrace with hammocks and board games", "Adults only (18+); Tripadvisor Travelers' Choice 2026"]
+goodToKnow: ["Taxes and an environmental fee are added on arrival (Hostelworld)", "Card payments carry a 5% surcharge; cash in pesos or dollars is accepted (Hostelworld)", "Downtown, not on the beach: buses to the Hotel Zone leave from nearby", "It is a relaxed hostel rather than a party one, reviewers say"]
+location: {"lat": 21.1625, "lng": -86.8277}
+about: "A small, newer hostel on Calle Alcatraces, in the middle of downtown Cancún near Parque de las Palapas. It offers air-conditioned shared dorms and simple private double rooms, a guest kitchen, a terrace with hammocks and a bar. Guests are adults only, and reviewers describe it as clean and quiet rather than a party place."
+amenities: ["Dorms and private rooms", "Air-conditioning", "Shared kitchen", "Terrace and hammocks", "Free lockers", "Free Wi-Fi", "Adults only"]
+dining: [{"name": "Hostel bar", "type": "Small bar for drinks", "note": "Extra cost"}, {"name": "Guest kitchen", "type": "Shared self-catering kitchen"}]
+practical: [{"label": "Check-in / out", "value": "3 pm–11 pm / 12 pm"}, {"label": "Late check-out", "value": "Until 6 pm for MXN 100 (about US$5) per person (Hostelworld)"}, {"label": "Reception", "value": "8 am–midnight (Hostelworld)"}, {"label": "Minimum age", "value": "18; no children or pets"}, {"label": "Curfew", "value": "None (Hostelworld)"}, {"label": "Payment", "value": "Card with a 5% surcharge, or cash in MXN or USD (Hostelworld)"}, {"label": "Taxes and fees", "value": "16% VAT, city tax and an environmental fee of about US$4 (MXN 80) per bed per day are not included in the rate (Hostelworld)"}, {"label": "Deposit", "value": "About MXN 400 in cash, refunded at check-out (Trip.com)"}]
+travelers: {"summary": "Reviews are very positive: guests praise the friendly staff, the cleanliness, the central location and the price, and like the calm, social feel. Complaints are rare; one returning guest found the second stay worse, felt watched by staff and said items went missing.", "praise": ["Friendly, helpful staff, often named", "Very clean rooms and common areas", "Central spot near Parque de las Palapas and buses", "Good value", "Easy to meet people without a party scene"], "complaints": ["One guest felt staff watched guests too closely", "The same guest reported items going missing", "Taxes and fees added on top of the booked price"], "basedOn": "TripAdvisor, Hostelworld and Trip.com reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d26449575-Reviews-The_Boat_House_Cancun-Cancun_Yucatan_Peninsula.html"}, {"name": "Hostelworld", "url": "https://www.hostelworld.com/hostels/p/320323/the-boat-house/"}]}
+extras: {"rooms": ["Shared dorms and basic double rooms, all with air-conditioning (Trip.com)"], "extraCosts": ["16% VAT, city tax and an environmental fee per bed per night (Hostelworld)", "5% surcharge on card payments (Hostelworld)", "Late check-out MXN 100 per person (Hostelworld)", "Airport drop-off for a fee (Trip.com)"], "awards": ["Tripadvisor Travelers' Choice 2026"], "warnings": ["Not the separate 'The Boat House Suites' property, which has its own listings"], "activities": ["Board games and hammocks on the terrace", "Charcoal grills (Trip.com)", "Free city maps and a free city tour (Hostelworld)"], "wifi": "Free; reviewers call it good.", "beachReality": ["No beach: downtown; the Hotel Zone beaches are a bus ride away"], "walkable": ["Parque de las Palapas and its food stalls", "ADO bus station, about 10 minutes (reviewer)", "Shops and markets of downtown"]}
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d26449575-Reviews-The_Boat_House_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.hostelworld.com/hostels/p/320323/the-boat-house/", "checked": "2026-12"}, {"url": "https://www.trip.com/hotels/cancun-hotel-detail-111455467/the-boat-house-cancun/", "checked": "2026-12"}]
+---
