@@ -1,0 +1,23 @@
+---
+name: "Mayafair Design Hotel"
+aliases: ["Mayafair Design Hotel Cancún", "Mayafair Design Hotel Cancun", "MayaFair Design Hotel", "Mayafair Cancún", "Hotel Mayafair"]
+area: "hotel-zone"
+allInclusive: false
+adultsOnly: false
+priceLevel: 1
+rooms: 65
+bestFor: ["budget"]
+highlights: ["Budget rooms at Km 8.5, steps from Plaza Caracol mall (Expedia)", "Caracol and Forum beaches about 10 minutes on foot (Expedia)", "Free self-parking (Expedia)", "Built inside an old shopping plaza, with Art Deco styling (Expedia, reviews)"]
+goodToKnow: ["No pool, a reviewer says, and none is listed (Expedia)", "Not on the beach", "Several reviewers describe rooms with no windows, or windows that don't open", "MXN 2,000 deposit per stay (Expedia)", "Reviews are mixed to poor: check recent ones before booking"]
+location: {"lat": 21.1337, "lng": -86.7474}
+about: "A low-cost hotel in a converted shopping plaza on the lagoon side of the Hotel Zone at Km 8.5, right by Plaza Caracol and the clubs of Punta Cancún. Rooms are large but basic, and there is no pool. It's an option for people who want a cheap bed near the nightlife and can walk to the beach."
+amenities: ["Budget", "Walk to Plaza Caracol", "Free parking", "Free Wi-Fi", "Elevator", "Coffee shop"]
+practical: [{"label": "Check-in / out", "value": "3 pm–midnight / before 11 am (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Children", "value": "Up to 12 stay free in existing beds; no rollaways or cribs (Expedia)"}, {"label": "Meal plan", "value": "Room only; cooked-to-order breakfast for a fee (Expedia)"}, {"label": "Pets", "value": "Dogs and cats, MXN 150 per pet per day (Expedia)"}, {"label": "Smoking", "value": "Not allowed (Expedia)"}, {"label": "Parking", "value": "Free self-parking (Expedia)"}, {"label": "Deposit", "value": "MXN 2,000 per stay (Expedia)"}, {"label": "City tax", "value": "MXN 85.40 per night (Expedia)"}]
+travelers: {"summary": "The location is what guests like: next to Plaza Caracol, the clubs and a short walk to the beach, and some find the staff friendly and the rooms roomy. Many reviews, though, describe a tired building with dampness and musty smells, windowless rooms, weak air conditioning, plumbing and hot-water problems, and refund disputes.", "praise": ["Central Km 8.5 location near shops, clubs and the beach", "Friendly staff, in some reviews", "Large rooms", "Low price"], "complaints": ["Damp, musty rooms and cleanliness problems", "Rooms without windows or with windows that don't open", "Weak or broken air conditioning; slow hot water", "Refund and billing disputes; dated, unfinished feel"], "basedOn": "Expedia and TripAdvisor reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1239590-Reviews-Mayafair_Design_Hotel-Cancun_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cancun-Hotels-Mayafair-Design-Hotel.h2489197.Hotel-Information"}]}
+extras: {"rooms": ["Superior Room: about 753 sq ft, sleeps 4 (Expedia)", "Design Double Room and King Room: about 430 sq ft, sleep 2 (Expedia)"], "extraCosts": ["Breakfast for a fee (Expedia)", "Area shuttle for a fee (Expedia)", "Pet fee MXN 150 per day (Expedia)"], "accessibility": ["Elevator; 3 floors (Expedia)"], "warnings": ["Windowless rooms reported by several reviewers", "Flooding during heavy rain reported by a reviewer", "Refund disputes reported in reviews"], "pools": ["No pool (reviewer; none listed on Expedia)"], "activities": ["Billiards (Expedia)"], "wifi": "Free (Expedia).", "beachReality": ["No beach at the hotel; Caracol beach is about 9 minutes on foot (Expedia)"], "walkable": ["Plaza Caracol mall, about 2 minutes (Expedia)", "Cancún Convention Center, about 8 minutes (Expedia)", "Caracol beach, about 9 minutes; Forum beach, about 11 minutes (Expedia)"], "avoidRooms": ["Windowless rooms (a 2023 reviewer named room 118), which reviewers found damp"]}
+ratings: [{"site": "TripAdvisor", "score": 2.8, "outOf": 5, "count": 246, "rank": "#231 of 254 hotels in Cancún", "url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1239590-Reviews-Mayafair_Design_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 6.6, "outOf": 10, "count": 967, "url": "https://www.expedia.com/Cancun-Hotels-Mayafair-Design-Hotel.h2489197.Hotel-Information", "checked": "Dec 2026"}]
+airportMinutes: 32
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.expedia.com/Cancun-Hotels-Mayafair-Design-Hotel.h2489197.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1239590-Reviews-Mayafair_Design_Hotel-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+---
