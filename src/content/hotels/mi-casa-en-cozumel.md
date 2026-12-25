@@ -1,0 +1,23 @@
+---
+name: "Mi Casa en Cozumel"
+aliases: ["Mi Casa Cozumel", "Mi Casa en Cozumel B&B", "Mi Casa en Cozumel Guest House"]
+area: "other"
+address: "5a Avenida Sur #707, between Calles 7 and 9 Sur, Centro, 77600 Cozumel, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 1
+rooms: 9
+bestFor: ["budget", "couples"]
+highlights: ["Small 9-room guest house in downtown San Miguel (TripAdvisor)", "Free cooked breakfast every morning, 7:30–10 am (Expedia)", "Pool (seasonal, May–October) and a garden (Expedia)", "About a 6-minute walk to Plaza Punta Langosta and 10 minutes to the main square (Expedia)", "Pets allowed for a fee (Expedia)"]
+goodToKnow: ["Cash only (Expedia)", "No front desk: arrange your arrival time with the hosts ahead (Expedia)", "Upper floors by stairs only; no elevator (Expedia)", "Not on the beach", "Some street and dog noise at night, reviewers say"]
+location: {"lat": 20.50548, "lng": -86.9537}
+about: "A small, host-run guest house a few blocks inland from the waterfront in San Miguel, Cozumel's town. Rooms are simple and air-conditioned, there's a plant-filled courtyard with a small pool, and the hosts cook breakfast each morning. It suits travelers on a budget who want to walk to restaurants and the ferry area."
+amenities: ["Free breakfast", "Pool", "Garden and terrace", "Air conditioning", "Free Wi-Fi", "Walk to town"]
+practical: [{"label": "Check-in / out", "value": "Noon–9 pm / before 11 am (Expedia)"}, {"label": "Arrival", "value": "No front desk; contact the hosts at least 48 hours ahead (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Payment", "value": "Cash only; deposit may be required (Expedia)"}, {"label": "Meal plan", "value": "Free full breakfast 7:30–10 am (Expedia)"}, {"label": "Children", "value": "Welcome; no cribs (Expedia)"}, {"label": "Pets", "value": "Allowed, USD 10 per pet per night (Expedia)"}, {"label": "Parking", "value": "Free nearby and street parking (Expedia)"}, {"label": "Getting there", "value": "About 11 minutes by car from Cozumel airport (Expedia)"}]
+travelers: {"summary": "Guests praise the hosts, the home-cooked breakfast, clean rooms, the quiet feel for a downtown spot, and the easy walk to restaurants and the waterfront, all at a fair price. Complaints are about stairs, cash-only payment, no front desk, firm beds and patchy Wi-Fi in some rooms.", "praise": ["Friendly, attentive hosts", "Freshly cooked breakfast", "Clean rooms and comfortable air conditioning", "Walkable downtown location", "Good value"], "complaints": ["Cash only and no front desk; you may wait at the door", "Stairs, with little help for heavy bags", "Firm beds and street noise for some", "Wi-Fi weak in some rooms"], "basedOn": "Expedia and TripAdvisor reviews, read Dec 2026", "links": [{"name": "Expedia", "url": "https://www.expedia.co.uk/Cozumel-Hotels-Mi-Casa-En-Cozumel.h11920884.Hotel-Information"}, {"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150809-d629662-Reviews-Mi_Casa_en_Cozumel-Cozumel_Yucatan_Peninsula.html"}]}
+extras: {"rooms": ["Standard Room with 1 king bed and terrace, about 323 sq ft, sleeps 2 (Expedia)", "Some suites and interconnecting rooms; rooms have AC, TV, fridge and safe (TripAdvisor, Expedia)"], "kids": ["Children welcome; children's pool listed; no cribs (Expedia)", "Balconies and terraces may not suit small children (Expedia)"], "extraCosts": ["Pet fee USD 10 per night (Expedia)"], "accessibility": ["No elevator; upper floors by stairs only, with handrails (Expedia)", "A reviewer found the stairs hard with limited mobility"], "warnings": ["Cash only (Expedia)", "No front desk; arrival must be arranged (Expedia)"], "pools": ["Seasonal outdoor pool (May–October) and a children's pool (Expedia)"], "activities": ["Library and tour/ticket help (Expedia)"], "wifi": "Free in rooms (Expedia); reviewers say it is unreliable in some rooms.", "beachReality": ["No beach at the guest house; it's a downtown stay"], "walkable": ["Plaza Punta Langosta, about 6 minutes (Expedia)", "Main square and Cozumel island museum, about 10 minutes (Expedia)", "Restaurants nearby, reviewers say"]}
+ratings: [{"site": "Expedia", "score": 9.0, "outOf": 10, "count": 121, "url": "https://www.expedia.co.uk/Cozumel-Hotels-Mi-Casa-En-Cozumel.h11920884.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.expedia.co.uk/Cozumel-Hotels-Mi-Casa-En-Cozumel.h11920884.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d629662-Reviews-Mi_Casa_en_Cozumel-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
+---

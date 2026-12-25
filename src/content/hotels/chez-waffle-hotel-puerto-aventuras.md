@@ -1,0 +1,24 @@
+---
+name: "Chez Waffle Hotel"
+aliases: ["Chez Waffle", "Chez Waffle by Inmense", "Chez Waffle Puerto Aventuras", "LM by Inmense", "Hotel Chez Waffle Puerto Aventuras"]
+area: "riviera-maya"
+address: "Punta Matzoma 33, 77733 Puerto Aventuras, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 2
+airportMinutes: 70
+bestFor: ["budget", "quiet"]
+highlights: ["Small hotel inside Puerto Aventuras with a waffle restaurant and café on site (Expedia)", "Free continental breakfast (Expedia)", "Oasis Beach about a 2-minute walk; the marina about 10 minutes (Expedia)", "Free bikes (Expedia)", "Outdoor pool plus a natural pool with fish, reviewers say"]
+goodToKnow: ["No elevator (Expedia)", "Only two room types, both about 215 sq ft (Expedia)", "Rooms feel dated to several 2026 reviewers", "Late check-out USD 18 (Expedia)", "Expedia lists free parking, but one reviewer said there is no lot: ask before you drive"]
+location: {"lat": 20.49709, "lng": -87.23305}
+about: "A small, casual hotel in the gated marina community of Puerto Aventuras, a couple of minutes' walk from Oasis Beach. Rooms are simple suites with two double beds, and the on-site restaurant is known for its waffles, with a continental breakfast included. It works as a low-key, low-cost base for exploring the coast between Playa del Carmen and Tulum."
+amenities: ["Free breakfast", "Waffle restaurant and café", "Outdoor pool", "Free bikes", "Free Wi-Fi", "Near the beach"]
+dining: [{"name": "Chez Waffle restaurant", "type": "Waffles, breakfast dishes and café drinks", "note": "Continental breakfast included (Expedia); reviewers mention waffles, chilaquiles and smoothies"}]
+practical: [{"label": "Check-in / out", "value": "2 pm–10 pm / 11 am (Expedia)"}, {"label": "Late check-out", "value": "USD 18 (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Meal plan", "value": "Continental breakfast included (Expedia)"}, {"label": "Children", "value": "Welcome; up to 2 children aged 3 and under stay free in existing beds; no cots (Expedia)"}, {"label": "Pets", "value": "Not allowed (Expedia)"}, {"label": "Parking", "value": "Free self-parking listed (Expedia); confirm with the hotel"}, {"label": "Taxes", "value": "Not included in Expedia's nightly prices (Expedia)"}]
+travelers: {"summary": "Guests like the friendly staff, clean rooms, included breakfast, free bikes and the quiet setting near the beach, and many call it good value. Common complaints are dated or worn rooms and balcony furniture, pools that need cleaning at times, occasional hot-water or power problems and some noise from the courtyard.", "praise": ["Friendly, helpful staff", "Clean rooms", "Included breakfast and the waffles", "Quiet, safe area close to the beach", "Good value, with free bikes and easy self check-in"], "complaints": ["Dated rooms and worn or rusty balcony furniture", "Pool and natural pool sometimes need cleaning", "Hot-water, power or water outages in some stays", "Courtyard and hallway noise"], "basedOn": "Expedia reviews, read Dec 2026", "links": [{"name": "Expedia", "url": "https://www.expedia.com.au/Puerto-Aventuras-Hotels-LM-By-Inmense.h6543001.Hotel-Information"}]}
+extras: {"rooms": ["Standard Suite and Junior Suite, each about 215 sq ft with water view and two double beds, sleeping 4 (Expedia)", "Rooms have air conditioning, a safe, a 42-inch TV, a microwave and a coffee maker (Expedia)"], "kids": ["Children welcome; up to 2 children aged 3 and under stay free; no cots (Expedia)"], "extraCosts": ["Late check-out USD 18 (Expedia)"], "accessibility": ["No elevator (Expedia)"], "warnings": ["Rooms described as dated, with rusty balcony furniture and dampness, in a March 2026 review", "One reviewer said there is no parking lot, though Expedia lists free parking"], "pools": ["Outdoor pool with loungers (Expedia)", "Reviewers also mention a natural pool with fish"], "activities": ["Free bikes (Expedia)", "Tour and ticket help at the desk (Expedia)"], "wifi": "Free in rooms (Expedia).", "beachReality": ["No beach at the hotel; Oasis Beach is about 2 minutes on foot (Expedia)"], "walkable": ["Oasis Beach, about 2 minutes (Expedia)", "Puerto Aventuras marina, about 10 minutes (Expedia)", "CEDAM museum, about 11 minutes; Dolphin Discovery, about 13 minutes (Expedia)", "A 2026 reviewer found the area very quiet, with good local buses"]}
+ratings: [{"site": "Expedia", "score": 8.2, "outOf": 10, "count": 250, "url": "https://www.expedia.com.au/Puerto-Aventuras-Hotels-LM-By-Inmense.h6543001.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.expedia.com.au/Puerto-Aventuras-Hotels-LM-By-Inmense.h6543001.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Puerto-Aventuras-Hotels-Chez-Waffle-By-Inmense.h6543001.Hotel-Information", "checked": "2026-12"}]
+---
