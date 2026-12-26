@@ -1,5 +1,6 @@
 ---
 name: "Hilton Cancún Mar Caribe All-Inclusive Resort"
+aliases: ["Royal Uno", "Royal Uno All Inclusive Resort & Spa", "Royal UNO Cancún"]
 brand: "Hilton"
 area: "hotel-zone"
 allInclusive: true

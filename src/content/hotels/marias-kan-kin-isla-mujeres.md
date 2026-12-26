@@ -1,0 +1,25 @@
+---
+name: "Maria's Kan Kin"
+aliases: ["Maria's Kan Kin with Private Beach", "Marias Kan Kin", "Maria's Kan-kin", "Maria's Kan Kin Isla Mujeres", "Hotel Maria's Kan Kin"]
+area: "isla-mujeres"
+address: "Carretera al Parque El Garrafón Km 4.5, Fracc. Mar Turquesa, 77400 Isla Mujeres, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 2
+rooms: 9
+restaurants: 1
+bestFor: ["couples", "quiet"]
+highlights: ["Small hotel on the quiet south end of Isla Mujeres with its own little beach and pier (Expedia, Oyster)", "Infinity-style pool above the sea (Oyster)", "Open-air palapa restaurant with sea views, serving seafood and international food (Oyster)", "About 2 minutes on foot from Garrafón reef park (Expedia)"]
+goodToKnow: ["Far from town: about a 20-minute drive to North Beach and the ferry (Oyster)", "No elevator; steps and slopes make it hard for people with limited mobility, reviewers say (Expedia)", "Breakfast about US$10 per person (Expedia)", "Music from the restaurant can be loud, some reviewers say"]
+location: {"lat": 21.2105, "lng": -86.7225}
+about: "A nine-suite hotel near Garrafón on the quiet southern end of Isla Mujeres, with a small private beach and pier reached by steps below the pool. Rooms are individually decorated, some with sea-view balconies or two bedrooms, and the open-air restaurant looks over the water. It's peaceful, but you'll need a golf cart or taxi to reach the town and its restaurants."
+amenities: ["Private beach", "Pool", "Restaurant with sea views", "Snorkeling and kayaks", "Free parking", "Free Wi-Fi"]
+dining: [{"name": "Restaurant", "type": "Open-air palapa restaurant: seafood and international (Oyster)", "meals": "Breakfast, lunch and dinner (Expedia)"}, {"name": "Pool bar", "type": "Bar (Expedia)"}]
+practical: [{"label": "Check-in / out", "value": "3–11 pm, no after-hours check-in / before noon (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Breakfast", "value": "Continental, 9–11 am, about US$10 per person (Expedia)"}, {"label": "City tax", "value": "About US$1.77 per person per night (Expedia)"}, {"label": "Pool", "value": "Seasonal, February–December, 8 am–7 pm (Expedia)"}, {"label": "Parking", "value": "Free self-parking, limited (Expedia)"}, {"label": "Pets", "value": "Not allowed, no service animals (Expedia)"}]
+travelers: {"summary": "Guests love the quiet setting, the private beach and views, the clean rooms and the warm, helpful staff, with the manager often named. Complaints include firm mattresses, loud music from the restaurant, beach chairs not being set up, occasional hot-water, power or TV problems, limited privacy in a street-facing room and the long distance from town.", "praise": ["Quiet, peaceful location", "Private beach and sea views", "Friendly staff and manager", "Clean rooms with good air conditioning", "Breakfast"], "complaints": ["Firm mattresses", "Loud music from the restaurant at times", "Beach chairs not always set up; disputes over beach access", "Far from town and restaurants; hot-water or power problems in single reviews"], "basedOn": "Expedia reviews and Oyster's review, read Dec 2026", "links": [{"name": "Expedia", "url": "https://www.expedia.co.uk/Cancun-Hotels-Marias-Kan-Kin-With-Private-Beach.h9829349.Hotel-Information"}, {"name": "Oyster", "url": "https://oyster.com/isla-mujeres/hotels/marias-kan-kin"}]}
+extras: {"rooms": ["Nine individually decorated suites (Oyster)", "Junior Suite, Family Suite (2 bedrooms), Romantic Suite with beach view and Standard Double: about 377 sq ft (Expedia)", "Elite Triple Room: 2 bedrooms, 2 kings, sleeps 4 (Expedia)", "Some rooms have sofa beds, garden patios or sea-view balconies (Oyster)"], "extraCosts": ["Breakfast about US$10 per person (Expedia)"], "accessibility": ["No elevator; steps and slopes on the grounds (Expedia)"], "pools": ["One outdoor pool overlooking the sea, open February–December (Expedia, Oyster)"], "activities": ["Kayaks and snorkeling (Expedia)"], "wifi": "Free in rooms and some public areas (Expedia); Oyster found Wi-Fi only in the restaurant.", "beachReality": ["Small private white-sand beach with a pier, loungers and palapas, reached by stairs from the pool (Oyster)", "Reviewers say chairs aren't always set up"], "walkable": ["Garrafón reef park, about 2 minutes (Expedia)", "Punta Sur, about 19 minutes (Expedia)", "Few restaurants nearby; town is about a 15–20 minute drive (Oyster)"], "avoidRooms": ["A street-facing room had little privacy, one reviewer says"]}
+ratings: [{"site": "Expedia", "score": 8.2, "outOf": 10, "count": 179, "url": "https://www.expedia.co.uk/Cancun-Hotels-Marias-Kan-Kin-With-Private-Beach.h9829349.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.expedia.co.uk/Cancun-Hotels-Marias-Kan-Kin-With-Private-Beach.h9829349.Hotel-Information", "checked": "2026-12"}, {"url": "https://oyster.com/isla-mujeres/hotels/marias-kan-kin", "checked": "2026-12"}, {"url": "https://www.frommers.com/destinations/isla-mujeres/hotels/marias-kan-kin", "checked": "2026-12"}]
+---
