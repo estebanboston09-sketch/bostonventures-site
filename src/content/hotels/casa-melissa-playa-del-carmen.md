@@ -1,0 +1,25 @@
+---
+name: "Casa Melissa"
+aliases: ["Hotel Casa Melissa", "Casa Melissa - Near Yucatek Divers", "Casa Melissa Playa del Carmen"]
+area: "playa-del-carmen"
+address: "Avenida Juárez, between 1ra and 5ta Avenida Norte, Centro, 77710 Playa del Carmen, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 1
+rooms: 32
+restaurants: 0
+airportMinutes: 51
+bestFor: ["budget"]
+highlights: ["About 1 minute from Parque Los Fundadores and 2–3 minutes from Fifth Avenue and the main beach (Expedia)", "Oceanfront rooms and junior suites with sea views (Expedia)", "Outdoor pool plus a children's pool (Expedia)", "Elevator and 24-hour front desk (Expedia)", "Steps from the Cozumel ferry and the ADO bus station, reviewers say"]
+goodToKnow: ["No breakfast or restaurant; cafés and restaurants are a minute away (TripAdvisor, Expedia)", "No on-site parking; nearby paid lots (Expedia)", "Expedia says cash isn't accepted, only cards", "No late check-in after midnight (Expedia)", "No rollaway beds; ask about the price for a third guest before booking"]
+location: {"lat": 20.6237, "lng": -87.0737}
+about: "A simple 32-room hotel on Avenida Juárez at the very south end of downtown, between the beach and Fifth Avenue, next to Parque Los Fundadores and the Cozumel ferry. Rooms are basic but clean, and the best ones face the sea. There's a small pool and no restaurant, but you're surrounded by places to eat."
+amenities: ["Outdoor pool", "Children's pool", "Ocean-view rooms", "Elevator", "24-hour front desk", "Free Wi-Fi"]
+practical: [{"label": "Check-in / out", "value": "3 pm–midnight / by 12 pm; no after-hours check-in (Expedia)"}, {"label": "Minimum age", "value": "18 to check in; up to 2 kids under 12 free in existing beds; no rollaway beds (Expedia)"}, {"label": "Breakfast", "value": "Not offered (TripAdvisor, Expedia)"}, {"label": "Parking", "value": "None on site; off-site lots nearby (Expedia)"}, {"label": "Payment", "value": "Credit cards; Expedia says cash isn't accepted"}, {"label": "Pets", "value": "Not allowed (Expedia)"}]
+travelers: {"summary": "Location is what guests rave about: the beach, ferry, bus station, Fifth Avenue and Parque Los Fundadores are all a minute or two away. They also mention clean, roomy rooms, friendly staff and good value. Complaints are mostly small: hard beds, tired towels and bathrooms, the odd problem with the safe, hot water or Wi-Fi, a small pool and neighborhood dogs barking at night.", "praise": ["Unbeatable location by the beach, ferry, bus station and Fifth Avenue", "Clean, fairly spacious rooms", "Friendly staff", "Good value", "Sea-view front rooms worth the extra cost"], "complaints": ["Hard beds and worn towels", "Dated bathrooms; occasional hot-water or water-pressure problems", "Small pool, and smoking near it bothered one guest", "Dogs barking nearby at night"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d2558261-Reviews-Casa_Melissa-Playa_del_Carmen_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://expedia.ca/Playa-Del-Carmen-Hotels-Casa-Melissa.h4808374.Hotel-Information"}]}
+extras: {"rooms": ["Standard room with partial ocean view (Expedia)", "Oceanfront standard room and oceanfront junior suite with king bed (Expedia)", "Ocean-view studio with 2 double beds (Expedia)", "Rooms have a balcony, fridge, coffee maker, safe and blackout curtains (TripAdvisor)"], "kids": ["Children's pool; up to 2 children under 12 stay free in existing beds (Expedia)"], "accessibility": ["Elevator, ramp and handrails at the entrance (five steps up) (Expedia)", "Wheelchair accessible with possible limitations (Expedia)"], "pools": ["One small outdoor pool and a children's pool (Expedia, TripAdvisor)"], "wifi": "Free in rooms (Expedia); generally works, with an occasional outage.", "beachReality": ["No hotel beach; the main beach and Playacar beach are 2–3 minutes on foot (Expedia)", "Busy area right by the ferry pier"], "walkable": ["Portal Maya and Parque Los Fundadores about 1 minute on foot (Expedia)", "Fifth Avenue about 2 minutes, main beach about 3 minutes on foot (Expedia)", "Cozumel ferry and ADO bus station very close, reviewers say"], "bestRooms": ["Oceanfront rooms at the front, which reviewers say are worth the upgrade"]}
+ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 280, "rank": "#17 of 220 B&Bs/Inns in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d2558261-Reviews-Casa_Melissa-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 8.4, "outOf": 10, "count": 1004, "url": "https://expedia.ca/Playa-Del-Carmen-Hotels-Casa-Melissa.h4808374.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://expedia.ca/Playa-Del-Carmen-Hotels-Casa-Melissa.h4808374.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d2558261-Reviews-Casa_Melissa-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+---
