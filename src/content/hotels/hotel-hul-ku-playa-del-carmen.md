@@ -1,0 +1,24 @@
+---
+name: "Hotel Hul-Ku"
+aliases: ["Hotel Hulku", "Hul-Ku Playa del Carmen", "Hotel Hulku Playa del Carmen"]
+area: "playa-del-carmen"
+address: "Avenida 20 Norte between Calle 4 and 6, Centro, 77710 Playa del Carmen, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+priceLevel: 1
+rooms: 39
+airportMinutes: 51
+bestFor: ["budget"]
+highlights: ["Garden courtyard with an outdoor pool (TripAdvisor, Expedia)", "About 3 minutes' walk to Fifth Avenue and 8 minutes to the main beach (Expedia)", "Rooms with balconies; some with kitchenettes (TripAdvisor, Expedia)", "Free Wi-Fi (Expedia)"]
+goodToKnow: ["Busy nightlife block: music from nearby bars carries at night, reviewers say", "No elevator; rooms spread over 4 floors (Expedia)", "Breakfast costs extra (Expedia)", "USD 100 breakage deposit per stay (Expedia)", "No pets, including service animals (Expedia)"]
+location: {"lat": 20.6256, "lng": -87.0762}
+about: "A budget hotel in central Playa del Carmen, on 20th Avenue a few blocks from Fifth Avenue and the beach. Its rooms sit in low buildings around a plant-filled courtyard and pool. It suits travelers who want to be in the middle of town for little money and can live with some street noise."
+amenities: ["Outdoor pool", "Garden courtyard", "Balconies", "Free Wi-Fi", "24-hour front desk", "Bicycles"]
+practical: [{"label": "Check-in / out", "value": "3 pm–midnight / before 11 am (Expedia)"}, {"label": "Minimum age", "value": "18 to check in (Expedia)"}, {"label": "Deposit", "value": "USD 100 breakage deposit per stay (Expedia)"}, {"label": "Breakfast", "value": "Continental, 7:30–10:30 am, about USD 6 adults / USD 3 kids (Expedia)"}, {"label": "Pool hours", "value": "9 am–9 pm (Expedia)"}, {"label": "Pets", "value": "Not allowed, including service animals (Expedia)"}]
+travelers: {"summary": "Guests like the leafy courtyard and pool, the central spot near Fifth Avenue and the beach, clean rooms, helpful staff and good value. The main complaints are bar music late at night, small rooms and bathrooms, stairs with no elevator, a basic paid breakfast, unreliable Wi-Fi, and a December 2026 reviewer who hurt themselves on an awkward bathroom step and door stop.", "praise": ["Pretty garden courtyard and pool", "Central location near Fifth Avenue and the beach", "Clean rooms, some recently renovated", "Friendly, helpful staff", "Good value"], "complaints": ["Loud music from nearby bars at night", "Small rooms and bathrooms", "Stairs only, no elevator", "Basic paid breakfast and patchy Wi-Fi"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1384734-Reviews-Hotel_Hul_Ku-Playa_del_Carmen_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.co.in/Playa-Del-Carmen-Hotels-Hotel-Hulku.h6542100.Hotel-Information"}]}
+extras: {"rooms": ["Standard Double, 2 double beds or 1 king, about 172 sq ft (Expedia)", "Superior Double with kitchenette, about 172 sq ft (Expedia)", "Junior Suite, 2 doubles or 1 king, about 258 sq ft (Expedia)"], "kids": ["Family rooms (TripAdvisor)"], "extraCosts": ["Breakfast about USD 6 adults / USD 3 kids (Expedia)", "USD 100 breakage deposit (Expedia)", "Airport shuttle for a fee (Expedia)"], "accessibility": ["No elevator; stairs can be hard for guests with limited mobility (Expedia, reviews)"], "warnings": ["Late-night music from nearby bars (reviews)", "A Dec 2026 review reports injuries from a concrete step under the sink and a badly placed door stop"], "pools": ["One outdoor pool, 9 am–9 pm (Expedia)"], "wifi": "Free in rooms and some public areas (Expedia); reviewers say it's unreliable for work.", "beachReality": ["No beach at the hotel; the main beach is about 8 minutes on foot (Expedia)"], "walkable": ["Fifth Avenue about 3 minutes on foot (Expedia)", "Central square about 6 minutes (Expedia)", "Main beach about 8 minutes, Playacar beach about 10 (Expedia)"], "bestRooms": ["Recently renovated rooms, reviewers say"], "avoidRooms": ["Street-side rooms if you're a light sleeper (bar noise), reviewers say"]}
+ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 211, "rank": "#147 of 311 hotels in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1384734-Reviews-Hotel_Hul_Ku-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 8.2, "outOf": 10, "count": 252, "url": "https://www.expedia.co.in/Playa-Del-Carmen-Hotels-Hotel-Hulku.h6542100.Hotel-Information", "checked": "Dec 2026"}]
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1384734-Reviews-Hotel_Hul_Ku-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.in/Playa-Del-Carmen-Hotels-Hotel-Hulku.h6542100.Hotel-Information", "checked": "2026-12"}]
+---
