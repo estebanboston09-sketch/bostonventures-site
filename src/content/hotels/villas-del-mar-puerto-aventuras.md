@@ -1,0 +1,22 @@
+---
+name: "Villas Del Mar"
+aliases: ["Villas Del Mar Puerto Aventuras", "Villas del Mar Condos", "Villas del Mar 1", "Villas Del Mar Puerto Aventuras Condominiums"]
+area: "riviera-maya"
+address: "Bahía Yalten 1, Puerto Aventuras, 77750 Quintana Roo"
+allInclusive: false
+adultsOnly: false
+bestFor: ["families"]
+highlights: ["Beachfront condo complex in Puerto Aventuras with privately owned two- and three-bedroom rentals (TripAdvisor, Wanderlog)", "Two large pools with shallow ends, reviewers say", "Protected, shallow beach with an area set aside for owners and guests, according to reviews", "Units with kitchens, air conditioning and ocean views (TripAdvisor)", "Restaurants, shops and the Puerto Aventuras marina are nearby (TripAdvisor, Wanderlog)"]
+goodToKnow: ["Units are rented by their owners or rental agencies, so quality and service depend on the unit (reviews)", "Several reviewers mention worn furniture, maintenance problems and slow fixes in some units", "Gets busy during spring break, reviewers say", "Sargassum seaweed can arrive in late winter and spring, reviewers say", "The beach is smaller than some photos suggest, a reviewer says"]
+location: {"lat": 20.500612, "lng": -87.229278}
+about: "A low-rise condo complex on the beach in Puerto Aventuras, where owners rent out their two- and three-bedroom units with kitchens and sea views. Guests share two big pools and a calm, protected stretch of beach, and the town's restaurants and marina are close by. Because each unit is managed separately, experiences range from excellent to disappointing."
+amenities: ["Beachfront", "Two pools", "Kitchens", "Ocean views", "Free parking", "Free Wi-Fi", "Self-serve laundry"]
+practical: [{"label": "Booking", "value": "Units are rented individually through owners and rental sites; there is no single hotel front desk (TripAdvisor, Wanderlog)"}, {"label": "Parking", "value": "Free (TripAdvisor)"}, {"label": "Wi-Fi", "value": "Free (TripAdvisor)"}, {"label": "Laundry", "value": "Self-serve laundry (TripAdvisor)"}]
+travelers: {"summary": "Most guests like the beachfront location, the two big pools with shallow areas for kids, the calm beach and the walk to restaurants, and many found their condos roomy and comfortable. Because owners manage their own units, others describe dated furnishings, broken fixtures, leaks or pests, and slow responses from management. Crowds at spring break and seaweed in late winter also come up.", "praise": ["Calm, protected beach right in front", "Two large pools that suit families", "Walkable to restaurants and activities", "Spacious condos with ocean views", "Helpful owners and staff"], "complaints": ["Dated, worn furniture in some units", "Maintenance and cleanliness problems in some units", "Slow response to problems", "Spring-break crowds and seasonal seaweed"], "basedOn": "TripAdvisor reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g153510-d263329-Reviews-Villas_Del_Mar-Puerto_Aventuras_Yucatan_Peninsula.html"}]}
+extras: {"rooms": ["Two- and three-bedroom condos (Wanderlog)", "Kitchenette or kitchen, refrigerator and air conditioning; ocean-view units (TripAdvisor)"], "warnings": ["Quality depends on the owner or agency; a reviewer warns about slow maintenance with one rental agency", "Reviewers mention reduced overnight security"], "pools": ["Two large outdoor pools with shallow ends, reviewers say"], "wifi": "Free (TripAdvisor)", "beachReality": ["Shallow, protected beach that suits kids, reviewers say", "Smaller than photos suggest, and sargassum can arrive in late winter, reviewers say"], "walkable": ["Restaurants and activities within walking distance, reviewers say", "Puerto Aventuras marina about 5 minutes away (TripAdvisor)"], "bestRooms": ["Reviewers liked units C101, C302 and A008"], "avoidRooms": []}
+ratings: [{"site": "TripAdvisor", "score": 4.7, "outOf": 5, "count": 114, "rank": "#2 of 15 specialty lodging in Puerto Aventuras", "url": "https://www.tripadvisor.com/Hotel_Review-g153510-d263329-Reviews-Villas_Del_Mar-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
+photos: []
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g153510-d263329-Reviews-Villas_Del_Mar-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://wanderlog.com/place/details/5603982/villas-del-mar-1-puerto-aventuras", "checked": "2026-12"}]
+---
