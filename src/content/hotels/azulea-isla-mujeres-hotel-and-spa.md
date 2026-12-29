@@ -18,4 +18,5 @@ ratings: [{"site": "Expedia", "score": 8.4, "outOf": 10, "count": 90, "url": "ht
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Isla-Mujeres-Hotels-Azulea-Isla-Mujeres-Hotel-Spa.h108764936.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g27469371-d33011152-Reviews-Azulea_Isla_Mujeres_Hotel-La_Gloria_Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/azulea-isla-mujeres-hotel-and-spa/main.webp", "alt": "Azulea Isla Mujeres Hotel & Spa: view of the resort", "credit": "Photo: Azulea Isla Mujeres Hotel & Spa"}]
 ---

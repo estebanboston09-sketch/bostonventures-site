@@ -18,4 +18,5 @@ ratings: [{"site": "Travelocity", "score": 9.2, "outOf": 10, "count": 136, "url"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.travelocity.com/Isla-Mujeres-Hotels-Bartolome-Oceanfront-Suites.h99262726.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com/Isla-Mujeres-Hotels-Bartolome-Oceanfront-Suites.h99262726.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/bartolome-oceanfront-suites-isla-mujeres/main.webp", "alt": "Bartolome Oceanfront Suites: view of the resort", "credit": "Photo: Bartolome Oceanfront Suites"}]
 ---

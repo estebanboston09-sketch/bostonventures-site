@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 691, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d2010119-Reviews-Hostel_3B_Chic_Cheap-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d2010119-Reviews-Hostel_3B_Chic_Cheap-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Hostel-3B-Chic-Cheap.h39482632.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hostel-3b-playa-del-carmen/main.webp", "alt": "3B Wellness Hotel & Hostel: view of the resort", "credit": "Photo: 3B Wellness Hotel & Hostel"}]
 ---

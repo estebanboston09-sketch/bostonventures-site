@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 8.8, "outOf": 10, "count": 262, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Puerto-Morelos-Hotels-Areia-Hotel-Spa.h106667918.Hotel-Information", "checked": "2026-12"}, {"url": "https://hotels.com/ho3414373376", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/ShowTopic-g240327-i395-k15087450-Areia_boutique_hotel_any_experience-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/areia-boutique-hotel-puerto-morelos/main.webp", "alt": "Areia Boutique Hotel: view of the resort", "credit": "Photo: Areia Boutique Hotel"}]
 ---

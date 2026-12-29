@@ -19,4 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 355, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Puerto-Aventuras-Hotels-Aventuras-Club-Lagoon.h5153379.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g153510-d1141938-Reviews-Aventuras_Club_Lagoon_and_All_Suites_Resort-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/aventuras-club-lagoon/main.webp", "alt": "Aventuras Club Lagoon: view of the resort", "credit": "Photo: Aventuras Club Lagoon"}]
 ---

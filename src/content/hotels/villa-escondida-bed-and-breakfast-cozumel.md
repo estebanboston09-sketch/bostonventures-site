@@ -19,4 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 5.0, "outOf": 5, "count": 284, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.ca/Hotel_Review-g150809-d952296-Reviews-Bed_Breakfast_Villa_Escondida_Cozumel-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.kayak.com/Cozumel-Hotels-Villa-Escondida-Cozumel-B-B.565018.ksp", "checked": "2026-12"}]
+photos: [{"src": "/hotels/villa-escondida-bed-and-breakfast-cozumel/main.webp", "alt": "Bed & Breakfast Villa Escondida Cozumel: view of the resort", "credit": "Photo: Bed & Breakfast Villa Escondida Cozumel"}]
 ---

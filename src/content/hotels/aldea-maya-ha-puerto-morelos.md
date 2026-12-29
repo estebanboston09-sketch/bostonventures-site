@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.9, "outOf": 5, "count": 58, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d23143351-Reviews-Aldea_Maya_ha-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Puerto-Morelos-Hotels-Aldea-Maya-Ha-Cabanas-Con-Cenotes.h71802181.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/aldea-maya-ha-puerto-morelos/main.webp", "alt": "Aldea Maya-ha: view of the resort", "credit": "Photo: Aldea Maya-ha"}]
 ---

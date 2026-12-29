@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 184, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Isla-Mujeres-Hotels-Balu-Hotel.h113641847.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Isla-Mujeres-Hotels-Balu-Hotel.h113641847.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d13324389-Reviews-Balu_Hotel-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/balu-hotel-isla-mujeres/main.webp", "alt": "Balu Hotel: view of the resort", "credit": "Photo: Balu Hotel"}]
 ---

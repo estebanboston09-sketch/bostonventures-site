@@ -19,4 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 153, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d1070770-Reviews-Abbey_del_Sol-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cancun-Hotels-Abbey-Del-Sol.h19127960.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/abbey-del-sol-puerto-morelos/main.webp", "alt": "Abbey del Sol: view of the resort", "credit": "Photo: Abbey del Sol"}]
 ---

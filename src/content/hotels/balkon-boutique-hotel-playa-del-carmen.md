@@ -20,4 +20,5 @@ ratings: [{"site": "Expedia", "score": 8.6, "outOf": 10, "count": 88, "url": "ht
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Balkon-Boutique-Hotel.h72926985.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d23768738-Reviews-Balkon_Boutique_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/balkon-boutique-hotel-playa-del-carmen/main.webp", "alt": "Balkón Boutique Hotel: view of the resort", "credit": "Photo: Balkón Boutique Hotel"}]
 ---
