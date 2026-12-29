@@ -71,7 +71,7 @@ The nightly scheduled task writes **one guide per night**. Each guide goes to it
 | 25 | cancun-with-kids | cancun with kids | planning |
 | 26 | local-food-to-try-in-cancun | local food to try in cancun | food — published 2026-12-25 (drafted 2026-12-21) (no current street-food prices found; only Esteban's Nov 2023 Mercado 23 prices, labelled) |
 | 27 | cancun-nightlife | cancun nightlife guide | planning — published 2026-12-26 (drafted 2026-12-25) |
-| 28 | holbox-from-cancun | holbox from cancun | day-trips — drafted 2026-12-26 (branch guia/holbox-from-cancun) |
+| 28 | holbox-from-cancun | holbox from cancun | day-trips — published 2026-12-29 (drafted 2026-12-26) |
 | 29 | cozumel-from-cancun | cozumel day trip from cancun | day-trips |
 | 30 | cancun-weather-by-month | cancun weather by month | seasons |
 
