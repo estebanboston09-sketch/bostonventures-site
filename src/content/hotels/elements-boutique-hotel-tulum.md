@@ -20,4 +20,5 @@ ratings: [{"site":"TripAdvisor","score":4.3,"outOf":5,"count":222,"rank":"#107 o
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d11948831-Reviews-Elements_Boutique_Hotel_Tulum-Tulum_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.travelocity.com/Tulum-Hotels-Elements-Tulum-Boutique-Hotel.h16455930.Hotel-Information","checked":"2026-12"},{"url":"https://expedia.com/Tulum-Hotels-Elements-Tulum-Boutique-Hotel.h16455930.Hotel-Information","checked":"2026-12"}]
+photos: [{"src": "/hotels/elements-boutique-hotel-tulum/main.webp", "alt": "Elements Boutique Hotel Tulum: view of the resort", "credit": "Photo: Elements Boutique Hotel Tulum"}]
 ---

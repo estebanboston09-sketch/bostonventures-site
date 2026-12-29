@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.1, "outOf": 5, "count": 134, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://hotels.com/ho661081248/casa-caribe-cancun-cancun-mexico", "checked": "2026-12"}, {"url": "https://www.expedia.com.hk/Cancun-Hotels-Casa-Caribe-Cancun.h20627539.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Casa-Caribe-Cancun.h20627539.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d9977496-Reviews-Casa_Caribe_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-caribe-cancun/main.webp", "alt": "Casa Caribe Cancún: view of the resort", "credit": "Photo: Casa Caribe Cancún"}]
 ---

@@ -19,4 +19,5 @@ extras: {"rooms": ["Family Room: 2 bedrooms, queen, king and double sofa bed, ab
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.uk/Cancun-Hotels-Casa-Azul-Maya.h26503518.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d14176675-Reviews-Hotel_Casa_Azul_Maya-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-azul-maya-isla-mujeres/main.webp", "alt": "Casa Azul Maya: view of the resort", "credit": "Photo: Casa Azul Maya"}]
 ---

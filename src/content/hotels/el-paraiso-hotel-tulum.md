@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 374, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Tulum-Hotels-El-Paraiso-Hotel-Tulum.h45712913.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d951951-Reviews-El_Paraiso_Hotel_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/el-paraiso-hotel-tulum/main.webp", "alt": "El Paraiso Hotel Tulum: view of the resort", "credit": "Photo: El Paraiso Hotel Tulum"}]
 ---

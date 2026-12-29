@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 584, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://expedia.com/Akumal-Hotels-Del-Sol-Beachfront-Hotel-And-Condos.h23699242.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com.au/ShowUserReviews-g499445-d252823-r1041859533-Del_Sol_Beachfront_Properties-Akumal_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.oyster.com/riviera-maya/hotels/del-sol-beachfront/", "checked": "2026-12"}, {"url": "https://uk.hotels.com/ho759375744/del-sol-beachfront-hotel-and-condos-akumal-mexico", "checked": "2026-12"}]
+photos: [{"src": "/hotels/del-sol-beachfront-akumal/main.webp", "alt": "Del Sol Beachfront Hotel & Condos: view of the resort", "credit": "Photo: Del Sol Beachfront Hotel & Condos"}]
 ---

@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-dorado-seaside-palms-in-puerto-aventuras/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-dorado-seaside-palms-in-puerto-aventuras/", "checked": "2026-12"}, {"url": "https://www.lomashospitality.com/en/hotel-dorado-seaside-palms-in-puerto-aventuras/rooms/", "checked": "2026-12"}, {"url": "https://www.lomashospitality.com/en/hotel-dorado-seaside-palms-in-puerto-aventuras/spa/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d219161", "checked": "2026-12"}, {"url": "https://www.expedia.com/Kantenah-Hotels-El-Dorado-Seaside-Palms-Adults-Only.h17568314.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.aaa.com/tripcanvas/hotel/el-dorado-seaside-palms-AA121435", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/el-dorado-seaside-palms/main.webp", "alt": "El Dorado Seaside Palms: view of the resort", "credit": "Photo: El Dorado Seaside Palms"}]
 ---

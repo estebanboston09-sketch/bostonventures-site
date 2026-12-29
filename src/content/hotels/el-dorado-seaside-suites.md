@@ -23,5 +23,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.lomashospitality.com/en/hotel-dorado-seaside-suites-in-puerto-aventuras/"
 sources: [{"url": "https://www.lomashospitality.com/en/hotel-dorado-seaside-suites-in-puerto-aventuras/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-d9787632", "checked": "2026-12"}, {"url": "https://www.expedia.com/cn/Kantenah-Hotels-El-Dorado-Seaside-Suites.h330315.Hotel-Information", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/el-dorado-seaside-suites/main.webp", "alt": "El Dorado Seaside Suites: view of the resort", "credit": "Photo: El Dorado Seaside Suites"}]
 ---

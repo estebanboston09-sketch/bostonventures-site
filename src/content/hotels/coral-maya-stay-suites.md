@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 111, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.nz/Puerto-Aventuras-Hotels-Coral-Maya-Stay-Suites.h4807766.Hotel-Information", "checked": "2026-12"}, {"url": "https://expedia.ca/Puerto-Aventuras-Hotels-Coral-Maya-Stay-Suites.h4807766.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g153510-d3317609-Reviews-Coral_Maya_Condo_Hotel-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.kayak.com/Puerto-Aventuras-Hotels-Coral-Maya-Condo-Hotel.645648.ksp", "checked": "2026-12"}]
+photos: [{"src": "/hotels/coral-maya-stay-suites/main.webp", "alt": "Coral Maya Stay Suites: view of the resort", "credit": "Photo: Coral Maya Stay Suites"}]
 ---

@@ -22,4 +22,5 @@ ratings: [{"site":"TripAdvisor","score":4.6,"outOf":5,"count":90,"rank":"#111 of
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d17387594-Reviews-Era_Hotel_Spa_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Era-Hotel-SPA-Tulum.h36173067.Hotel-Information", "checked": "2026-12"}, {"url": "https://guide.michelin.com/en/hotels-stays/tulum/era-hotel-spa-tulum-11625", "checked": "2026-12"}]
+photos: [{"src": "/hotels/era-hotel-and-spa-tulum/main.webp", "alt": "Era Hotel & Spa Tulum: view of the resort", "credit": "Photo: Era Hotel & Spa Tulum"}]
 ---

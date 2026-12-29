@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 8.8, "outOf": 10, "count": 142, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Playa-Del-Carmen-Hotels-Condohotel-Fabiola.h13220851.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Playa-Del-Carmen-Hotels-Fabiola-Condo-Hotel.h13220851.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.frommers.com/destinations/playa-del-carmen/hotels/condohotel-fabiola", "checked": "2026-12"}]
+photos: [{"src": "/hotels/fabiola-condo-hotel/main.webp", "alt": "Fabiola Condo Hotel: view of the resort", "credit": "Photo: Fabiola Condo Hotel"}]
 ---

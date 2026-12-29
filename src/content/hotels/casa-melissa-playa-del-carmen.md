@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 280, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://expedia.ca/Playa-Del-Carmen-Hotels-Casa-Melissa.h4808374.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d2558261-Reviews-Casa_Melissa-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/casa-melissa-playa-del-carmen/main.webp", "alt": "Casa Melissa: view of the resort", "credit": "Photo: Casa Melissa"}]
 ---

@@ -20,4 +20,5 @@ ratings: [{"site":"TripAdvisor","score":4.5,"outOf":5,"count":660,"rank":"#53 of
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.expedia.com/Tulum-Hotels-Casa-Don-Diego.h8089340.Hotel-Information","checked":"2026-12"},{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d578621-Reviews-Casa_Don_Diego_Tulum-Tulum_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d578621-Reviews-or20-Casa_Don_Diego_Tulum-Tulum_Yucatan_Peninsula.html","checked":"2026-12"}]
+photos: [{"src": "/hotels/casa-don-diego-tulum/main.webp", "alt": "Casa Don Diego Tulum: view of the resort", "credit": "Photo: Casa Don Diego Tulum"}]
 ---

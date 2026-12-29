@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.0, "outOf": 5, "count": 96, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Hotel-Caribbean-Paradise-Boutique-Dive-Center.h1141205.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com.au/Playa-Del-Carmen-Hotels-Caribbean-Paradise-Boutique-Hotel.h1141205.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d282089-Reviews-Caribbean_Paradise_Boutique_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/caribbean-paradise-hotel-and-spa-playa-del-carmen/main.webp", "alt": "Caribbean Paradise Hotel & Spa: view of the resort", "credit": "Photo: Caribbean Paradise Hotel & Spa"}]
 ---

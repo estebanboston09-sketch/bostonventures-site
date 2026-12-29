@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 8.2, "outOf": 10, "count": 250, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Puerto-Aventuras-Hotels-LM-By-Inmense.h6543001.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Puerto-Aventuras-Hotels-Chez-Waffle-By-Inmense.h6543001.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g153510-d637854-Reviews-Chez_Waffle_Hotel-Puerto_Aventuras_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/chez-waffle-hotel-puerto-aventuras/main.webp", "alt": "Chez Waffle Hotel: view of the resort", "credit": "Photo: Chez Waffle Hotel"}]
 ---

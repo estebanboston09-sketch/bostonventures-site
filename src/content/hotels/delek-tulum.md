@@ -22,4 +22,5 @@ ratings: [{"site":"TripAdvisor","score":4.7,"outOf":5,"count":371,"rank":"#46 of
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d14961813-Reviews-Delek_Tulum-Tulum_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.expedia.com/Tulum-Hotels-Delek-Tulum.h28929900.Hotel-Information","checked":"2026-12"},{"url":"https://guide.michelin.com/sg/en/hotels-stays/tulum/delek-tulum-9223","checked":"2026-12"},{"url":"https://www.expedia.ca/Tulum-Hotels-Delek-Tulum.h28929900.Hotel-Information","checked":"2026-12"}]
+photos: [{"src": "/hotels/delek-tulum/main.webp", "alt": "Delek Tulum: view of the resort", "credit": "Photo: Delek Tulum"}]
 ---

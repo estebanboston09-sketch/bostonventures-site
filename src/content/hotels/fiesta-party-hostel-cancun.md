@@ -21,4 +21,5 @@ ratings: [{"site": "Hostelworld", "score": 8.8, "outOf": 10, "count": 1161, "url
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d15082286-Reviews-Fiesta_Party_Hostel_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.hostelworld.com/hostels/p/291277/fiesta-party-hostel-cancun/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/fiesta-party-hostel-cancun/main.webp", "alt": "Fiesta Party Hostel Cancún: view of the resort", "credit": "Photo: Fiesta Party Hostel Cancún"}]
 ---

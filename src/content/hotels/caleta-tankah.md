@@ -21,4 +21,5 @@ ratings: [{"site":"TripAdvisor","score":4.1,"outOf":5,"count":529,"rank":"#22 of
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d2041223-Reviews-Caleta_Tankah-Tulum_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.expedia.com/Tulum-Hotels-Hotel-Caleta-Tankah.h9442805.Hotel-Information","checked":"2026-12"},{"url":"https://www.expedia.com/Tulum-Hotels-Caleta-Tankah.h119632252.Hotel-Information","checked":"2026-12"}]
+photos: [{"src": "/hotels/caleta-tankah/main.webp", "alt": "Caleta Tankah: view of the resort", "credit": "Photo: Caleta Tankah"}]
 ---
