@@ -668,13 +668,13 @@ Done (Dec 2026): Sacred Cenote, Tsukán, Lol-Ha, Tajma Ha, Chac Mool (rows 34–
 
 ## Nightly beach cam check
 
-The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. Webcams de México restarts its streams often, and every restart gets a **new YouTube video ID**. The old ID still exists on YouTube (as an ended stream), so a YouTube/oEmbed check alone is NOT enough: the player on our site then shows "video unavailable". Check every cam, every night:
+The live cams on /tools/seaweed-map come from `src/data/beachcams.ts`. Webcams de México restarts its streams often, and every restart gets a **new YouTube video ID**. YouTube and webcamsdemexico.com are blocked from the cloud, so since 2026-12-29 **the website checks the cams itself**: `worker/cams.js` runs on Cloudflare every 30 minutes, reads each camera's webcamsdemexico.com page for the current stream ID, asks YouTube whether it is live, and the page swaps in the new ID and marks dead cams "Offline right now" automatically. Every night:
 
-1. For each cam, WebFetch its `page` on webcamsdemexico.com and read the YouTube embed ID it uses right now (`youtube.com/embed/<ID>`).
-2. If that ID is different from our `yt`, confirm it with `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=<ID>` (one at a time; YouTube rate-limits parallel fetches). The title must name the same place. Then replace `yt` and update the date in the comment at the top of the file.
-3. If the page has no YouTube embed any more, or the camera no longer shows a beach, remove that cam. Never guess an ID.
-4. Optional: if webcamsdemexico.com lists a new Quintana Roo beach camera, add it the same way (real beach view only, approximate `at` pin from the hotel's location).
-5. Build, then commit and push to `main` with the hotel batch. In the nightly message, list which cams got a new ID and which were removed (or "all 10 cams OK").
+1. Open `https://bostonventurestravel.com/api/beach-cams?refresh=1` (WebFetch, or curl to bostonventurestravel.com). Each cam has `yt` (the ID in use now), `live` (true / false / null = couldn't tell) and `note`.
+2. For every cam whose `yt` differs from `beachcams.ts`, copy the new `yt` into the file and update the date in the comment at the top (so the page is right even before the script runs).
+3. A cam that has been `live: false` with "camera page unreadable" for 3 nights in a row has probably been removed by Webcams de México: list it in the nightly message for Esteban to decide. Never remove a cam or guess an ID yourself.
+4. If every cam shows `live: null`, the checker itself is broken (YouTube may be blocking Cloudflare): say so plainly in the nightly message. Never write "all cams OK" unless the checker returned `live: true` for them.
+5. Build, then commit and push to `main` with the hotel batch. In the nightly message, list how many cams are live, which got a new ID and which are offline.
 6. **Then run the "Nightly cenote batch" section above** (up to 10 new cenotes, published straight to `main` like the hotel batch). List the cenotes added in the nightly message.
 
 ## Visitor searches that found nothing

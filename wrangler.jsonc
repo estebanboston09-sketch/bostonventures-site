@@ -20,5 +20,7 @@
     "CF_MODEL": "@cf/google/gemma-4-26b-a4b-it",
     "CLAUDE_MODEL": "claude-haiku-5-5"
   },
+  // Checks the live beach cams every 30 minutes (worker/cams.js). Free.
+  "triggers": { "crons": ["*/30 * * * *"] },
   "observability": { "enabled": true }
 }
