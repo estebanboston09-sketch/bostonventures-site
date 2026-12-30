@@ -1,0 +1,22 @@
+---
+name: "Isla Retreats"
+aliases: ["Isla Retreats Isla Mujeres", "Isla Retreats Villas", "Isla Retreats - Entire Resort"]
+area: "isla-mujeres"
+address: "Av. Jesús Martínez Ross 4, Colonia Salina Chica, 77400 Isla Mujeres, Quintana Roo"
+allInclusive: false
+adultsOnly: true
+bestFor: ["adults-only", "couples", "quiet"]
+highlights: ["Six owner-run 1- and 2-bedroom villas around a garden in Salina Chica, adults only (TripAdvisor)", "Heated saltwater pool (TripAdvisor)", "Villas with kitchenettes and private balconies (TripAdvisor)", "Free parking, free Wi-Fi, BBQ, laundry service and a backup generator (TripAdvisor)", "North Beach about 1.8 mi away, a 4-minute drive (Expedia)"]
+goodToKnow: ["Not on the beach: it is in a residential area in the middle of the island; guests rent golf carts to get around (the owners help arrange them)", "Book each villa separately; the whole property can also be rented, and that listing says children are welcome (Expedia)", "Check-in 3 p.m.–midnight, check-out by 11 a.m. (Expedia)", "No smoking (Expedia)"]
+location: {"lat": 21.2404, "lng": -86.73575}
+about: "A tiny, owner-run cluster of six adults-only villas in Salina Chica, a quiet residential part of Isla Mujeres between the town and the south of the island. The villas have kitchenettes and balconies around a tropical garden and a heated saltwater pool. Reviewers love the spotless villas, the quiet nights and the hands-on owners, but you need a golf cart or taxi for the beach and town."
+amenities: ["Heated saltwater pool", "Kitchenettes", "Free parking", "Free Wi-Fi", "BBQ", "Adults only"]
+practical: [{"label": "Check-in / check-out", "value": "Check-in 3 p.m.–midnight, check-out by 11 a.m. (Expedia)"}, {"label": "Minimum age", "value": "Adults only (TripAdvisor); the whole-property rental takes children (Expedia)"}, {"label": "Parking", "value": "Free (TripAdvisor)"}, {"label": "Smoking", "value": "Not allowed (Expedia)"}, {"label": "Getting around", "value": "Golf cart or taxi; the owners help arrange golf carts, guests say"}]
+travelers: {"summary": "Reviews are almost all glowing. Guests praise the spotless villas, the kind and responsive owners and staff, the heated pool, the quiet, secure setting and the help with golf carts and activities, and several mention the generator during power cuts. There are hardly any complaints; a few older reviews rate the location lower because the beach and town are not right outside.", "praise": ["Spotless, well-equipped villas", "Warm, responsive owners and staff", "Heated saltwater pool", "Quiet, secure setting", "Help arranging golf carts and tours"], "complaints": ["Not walking distance to the beach for everyone; a golf cart helps", "A few older reviews rate the location lower"], "basedOn": "TripAdvisor reviews and Expedia listing, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d12646832-Reviews-Isla_Retreats-Isla_Mujeres_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cancun-Hotels-Isla-Retreats-Entire-Resort.h29395695.Hotel-Information"}]}
+extras: {"rooms": ["6 villas with 1 or 2 bedrooms, kitchenettes and private balconies (TripAdvisor)", "Whole property sleeps 12 in 8 bedrooms, 8 bathrooms (Expedia)"], "kids": ["Adults only for individual villas (TripAdvisor); children welcome when renting the whole property (Expedia)"], "warnings": ["No smoking (Expedia)"], "pools": ["One heated saltwater pool (TripAdvisor)"], "activities": ["BBQ area (TripAdvisor)", "Owners help book golf carts and activities, per guests"], "wifi": "Free (TripAdvisor, Expedia)", "beachReality": ["No beach on site; North Beach is about a 4-minute drive (Expedia), and guests say beaches are close by golf cart"], "walkable": ["Crayola House, about 14 minutes on foot (Expedia)", "Local bars and restaurants nearby, per guests"], "bestRooms": [], "avoidRooms": []}
+ratings: [{"site": "TripAdvisor", "score": 5.0, "outOf": 5, "count": 111, "rank": "#3 of 58 B&Bs / inns in Isla Mujeres", "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d12646832-Reviews-Isla_Retreats-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
+photos: []
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d12646832-Reviews-Isla_Retreats-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Isla-Retreats-Entire-Resort.h29395695.Hotel-Information", "checked": "2026-12"}]
+---
