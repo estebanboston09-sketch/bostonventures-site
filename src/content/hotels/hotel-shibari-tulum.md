@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 240, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d25986787-Reviews-Hotel_Shibari_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Hotel-Shibari-Tulum-Restaurant-Cenote-Club.h92418875.Hotel-Reviews", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-shibari-tulum/main.webp", "alt": "Hotel Shibari Tulum: view of the resort", "credit": "Photo: Hotel Shibari Tulum"}]
 ---

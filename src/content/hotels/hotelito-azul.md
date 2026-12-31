@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 888, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d12249035-Reviews-Hotelito_Azul-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Hotelito-Azul.h17937052.Hotel-Information", "checked": "2026-12"}, {"url": "https://guide.michelin.com/en/hotels-stays/tulum/hotelito-azul-tulum-8857", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotelito-azul/main.webp", "alt": "Hotelito Azul: view of the resort", "credit": "Photo: Hotelito Azul"}]
 ---

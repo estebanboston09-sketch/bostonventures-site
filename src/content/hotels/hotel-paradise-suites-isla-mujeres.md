@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 96, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d12390010-Reviews-Hotel_Paradise_Suites-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Paradise-Suites.h18552323.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Paradise-Suites.h18552323.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-paradise-suites-isla-mujeres/main.webp", "alt": "Hotel Paradise Suites Isla Mujeres: view of the resort", "credit": "Photo: Hotel Paradise Suites Isla Mujeres"}]
 ---

@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.1, "outOf": 5, "count": 206, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://expedia.com/Cancun-Hotels-Hotel-Plaza-Kokai-Cancun.h28065.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154415-Reviews-Hotel_Plaza_Kokai-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-plaza-kokai-cancun/main.webp", "alt": "Hotel Plaza Kokai Cancún: view of the resort", "credit": "Photo: Hotel Plaza Kokai Cancún"}]
 ---

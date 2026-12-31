@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 7.0, "outOf": 10, "count": 246, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/cn/Cancun-Hotels-Hotel-Soberanis.h1785138.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d300107-Reviews-Hotel_Soberanis_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-soberanis-cancun/main.webp", "alt": "Hotel Soberanis Cancún: view of the resort", "credit": "Photo: Hotel Soberanis Cancún"}]
 ---

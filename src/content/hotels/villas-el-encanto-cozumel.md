@@ -19,4 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.7, "outOf": 5, "count": 186, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d1111059-Reviews-Hotel_Villas_El_Encanto-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ca/Cozumel-Hotels-Villas-El-Encanto.h7409361.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/villas-el-encanto-cozumel/main.webp", "alt": "Hotel Villas El Encanto: view of the resort", "credit": "Photo: Hotel Villas El Encanto"}]
 ---

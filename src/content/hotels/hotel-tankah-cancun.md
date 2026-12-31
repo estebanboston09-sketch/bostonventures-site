@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.2, "outOf": 5, "count": 52, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d226439-Reviews-Hotel_Tankah-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Tankah.h8961542.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-tankah-cancun/main.webp", "alt": "Hotel Tankah: view of the resort", "credit": "Photo: Hotel Tankah"}]
 ---

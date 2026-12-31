@@ -20,4 +20,5 @@ ratings: [{"site": "Expedia", "score": 8.2, "outOf": 10, "count": 256, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.uk/Cancun-Hotels-Sol-Caribe-Departamentos-Suites.h11518152.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-sol-caribe-isla-mujeres/main.webp", "alt": "Hotel Sol Caribe Isla Mujeres: view of the resort", "credit": "Photo: Hotel Sol Caribe Isla Mujeres"}]
 ---

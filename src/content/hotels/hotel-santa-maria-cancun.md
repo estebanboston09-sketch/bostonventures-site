@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.5, "outOf": 5, "count": 80, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.ph/Cancun-Hotels-Hotel-Santa-Maria-Cancun.h8364209.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.kayak.com/Cancun-Hotels-Hotel-Santa-Maria-Cancun.2148872.ksp", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d652793-Reviews-Hotel_Santa_Maria-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-santa-maria-cancun/main.webp", "alt": "Hotel Santa María Cancún: view of the resort", "credit": "Photo: Hotel Santa María Cancún"}]
 ---

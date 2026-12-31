@@ -19,4 +19,5 @@ ratings: [{"site":"TripAdvisor","score":4.1,"outOf":5,"count":333,"rank":"#23 of
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.tripadvisor.com/Hotel_Review-g150809-d252675-Reviews-Hotel_Plaza_Cozumel-Cozumel_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.expedia.com/Cozumel-Hotels-Hotel-Plaza-Cozumel.h3908405.Hotel-Information","checked":"2026-12"},{"url":"https://www.oyster.com/cozumel/hotels/hotel-plaza-cozumel/","checked":"2026-12"},{"url":"https://www.expedia.ca/Cozumel-Hotels-Hotel-Plaza-Cozumel.h3908405.Hotel-Information","checked":"2026-12"}]
+photos: [{"src": "/hotels/hotel-plaza-cozumel/main.webp", "alt": "Hotel Plaza Cozumel: view of the resort", "credit": "Photo: Hotel Plaza Cozumel"}]
 ---

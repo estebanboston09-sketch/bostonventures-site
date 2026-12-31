@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.2, "outOf": 5, "count": 385, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g13882869-d525178-Reviews-Hotel_Vista_Del_Mar-San_Miguel_de_Cozumel_Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-vista-del-mar-cozumel/main.webp", "alt": "Hotel Vista del Mar Cozumel: view of the resort", "credit": "Photo: Hotel Vista del Mar Cozumel"}]
 ---

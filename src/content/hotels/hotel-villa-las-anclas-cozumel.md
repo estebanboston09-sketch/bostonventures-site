@@ -19,4 +19,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.9, "outOf": 5, "count": 509, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d252678-Reviews-Hotel_Villa_Las_Anclas-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://expedia.com/Cozumel-Hotels-Hotel-Villa-Las-Anclas.h7764540.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-villa-las-anclas-cozumel/main.webp", "alt": "Hotel Villa Las Anclas: view of the resort", "credit": "Photo: Hotel Villa Las Anclas"}]
 ---

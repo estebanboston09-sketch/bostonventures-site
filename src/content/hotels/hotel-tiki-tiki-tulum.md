@@ -24,4 +24,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.hyatt.com/mr-and-mrs-smith/m1464-hotel-tiki-tiki-tulum"
 sources: [{"url": "https://www.hyatt.com/mr-and-mrs-smith/m1464-hotel-tiki-tiki-tulum", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d9858282-Reviews-Hotel_Tiki_Tiki_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://expedia.com/Tulum-Hotels-Hotel-Tiki-Tiki.h14690404.Hotel-Information", "checked": "2026-12"}, {"url": "https://guide.michelin.com/en/hotels-stays/tulum/hotel-tiki-tiki-tulum-8132", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-tiki-tiki-tulum/main.webp", "alt": "Hotel Tiki Tiki Tulum: view of the resort", "credit": "Photo: Hotel Tiki Tiki Tulum"}]
 ---

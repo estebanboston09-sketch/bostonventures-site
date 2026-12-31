@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 634, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.mx/en/Playa-Del-Carmen-Hotels-Riviera-Del-Sol.h899112.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Playa-Del-Carmen-Hotels-Riviera-Del-Sol.h899112.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d268057-Reviews-Hotel_Riviera_del_Sol-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.oyster.com/playa-del-carmen/hotels/hotel-riviera-del-sol/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-riviera-del-sol-playa-del-carmen/main.webp", "alt": "Hotel Riviera del Sol: view of the resort", "credit": "Photo: Hotel Riviera del Sol"}]
 ---

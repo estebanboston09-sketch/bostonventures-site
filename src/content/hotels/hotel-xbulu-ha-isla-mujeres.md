@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 287, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://expedia.com.au/Cancun-Hotels-Hotel-Xbulu-Ha.h7994015.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1225233-Reviews-Hotel_Xbulu_Ha-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-xbulu-ha-isla-mujeres/main.webp", "alt": "Hotel Xbulu-Ha Isla Mujeres: view of the resort", "credit": "Photo: Hotel Xbulu-Ha Isla Mujeres"}]
 ---

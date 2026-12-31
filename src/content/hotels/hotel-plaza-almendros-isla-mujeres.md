@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 311, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d616791-Reviews-Hotel_Plaza_Almendros-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Hotel-Plaza-Almendros.h4540065.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-plaza-almendros-isla-mujeres/main.webp", "alt": "Hotel Plaza Almendros Isla Mujeres: view of the resort", "credit": "Photo: Hotel Plaza Almendros Isla Mujeres"}]
 ---
