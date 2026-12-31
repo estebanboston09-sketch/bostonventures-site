@@ -20,4 +20,5 @@ airportMinutes: 17
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Cancun-Hotels-LOL-HA-Hotel-Boutique.h76702369.Hotel-Information", "checked": "2026-12"}, {"url": "https://hotels.com/ho2455475808/lol-ha-hotel-boutique-cancun-mexico", "checked": "2026-12"}]
+photos: [{"src": "/hotels/lol-ha-hotel-boutique-cancun/main.webp", "alt": "LOL-HA Hotel Boutique: view of the resort", "credit": "Photo: LOL-HA Hotel Boutique"}]
 ---

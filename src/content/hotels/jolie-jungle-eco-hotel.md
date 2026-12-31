@@ -22,4 +22,5 @@ factsChecked: "2026-12"
 needsReview: false
 officialUrl: "https://www.joliejungle.com/"
 sources: [{"url": "https://www.joliejungle.com/", "checked": "2026-12"}, {"url": "https://www.joliejungle.com/actividades.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.co.uk/Hotel_Review-g240327-d1893784-Reviews-Jolie_Jungle_Eco_Hotel-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Leona-Vicario-Hotels-Jolie-Jungle-Eco-Hotel.h6707709.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/jolie-jungle-eco-hotel/main.webp", "alt": "Jolie Jungle Eco Hotel: view of the resort", "credit": "Photo: Jolie Jungle Eco Hotel"}]
 ---

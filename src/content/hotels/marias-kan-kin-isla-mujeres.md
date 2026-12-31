@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.9, "outOf": 5, "count": 194, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.uk/Cancun-Hotels-Marias-Kan-Kin-With-Private-Beach.h9829349.Hotel-Information", "checked": "2026-12"}, {"url": "https://oyster.com/isla-mujeres/hotels/marias-kan-kin", "checked": "2026-12"}, {"url": "https://www.frommers.com/destinations/isla-mujeres/hotels/marias-kan-kin", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150810-d154560-Reviews-Maria_s_Kan_kin-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/marias-kan-kin-isla-mujeres/main.webp", "alt": "Maria's Kan Kin: view of the resort", "credit": "Photo: Maria's Kan Kin"}]
 ---

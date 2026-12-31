@@ -17,7 +17,7 @@ travelers: {"summary": "Reviewers are consistently delighted with the hosts, who
 dining: []
 extras: {"rooms": ["2 casitas, newly remodeled (TripAdvisor)", "Mini-split A/C, ceiling fans, pillow-top mattresses (TripAdvisor)", "Kitchenette with microwave, pizza oven and fridge (TripAdvisor)"], "pools": ["Small rooftop pool (TripAdvisor, reviews)"], "wifi": "Free (TripAdvisor)", "beachReality": ["Not on the beach: reviewers say it is close to both beaches"], "walkable": ["Restaurants such as Los Tacos de Humo and El Mexicano about 1 minute, Playa El Centro about 4 minutes, the malecón about 5 minutes (TripAdvisor)", "Reviewers mention the ferry and the market as walkable"], "bestRooms": [], "avoidRooms": []}
 ratings: [{"site": "TripAdvisor", "score": 4.9, "outOf": 5, "count": 107, "rank": "#8 of 58 B&Bs / inns in Isla Mujeres", "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1413067-Reviews-La_Vida_Dulce_Casitas-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
-photos: []
+photos: [{"src": "/hotels/la-vida-dulce-casitas-isla-mujeres/main.webp", "alt": "La Vida Dulce Casitas: view of the resort", "credit": "Photo: La Vida Dulce Casitas"}]
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1413067-Reviews-La_Vida_Dulce_Casitas-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]

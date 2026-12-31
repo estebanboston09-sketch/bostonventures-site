@@ -20,5 +20,5 @@ ratings: [{"site": "Expedia", "score": 9.0, "outOf": 10, "count": 412, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g499445-d525248-Reviews-Las_Villas_Akumal-Akumal_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/Akumal-Hotels-Las-Villas-Akumal.h1563718.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Akumal-Hotels-Las-Villas-Akumal.h1563718.Hotel-Information", "checked": "2026-12"}, {"url": "https://nz.trip.com/hotels/akumal-hotel-detail-3687608/las-villas-akumal", "checked": "2026-12"}]
-photos: []
+photos: [{"src": "/hotels/las-villas-akumal/main.webp", "alt": "Las Villas Akumal: view of the resort", "credit": "Photo: Las Villas Akumal"}]
 ---

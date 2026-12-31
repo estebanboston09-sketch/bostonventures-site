@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.7, "outOf": 5, "count": 262, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-Hotelito-Del-Mar-By-Xperience-Hotels.h19005642.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d12827683-Reviews-Hotelito_del_Mar-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d12827683-Reviews-Hotelito_del_Mar-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotelito-del-mar-playa-del-carmen/main.webp", "alt": "Hotelito del Mar: view of the resort", "credit": "Photo: Hotelito del Mar"}]
 ---

@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 2340, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Playa-Del-Carmen-Hotels-Illusion-Boutique-Hotel-By-Xperience-Hotels.h1163348.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Playa-Del-Carmen-Hotels-Illusion-Boutique-Hotel-By-Xperience-Hotels.h1163348.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d530526-Reviews-Illusion_Hotel_Boutique_By_Ours-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/illusion-boutique-hotel-playa-del-carmen/main.webp", "alt": "Illusion Boutique Hotel: view of the resort", "credit": "Photo: Illusion Boutique Hotel"}]
 ---

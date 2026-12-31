@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 118, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-MARQUEE-Playa-Hotel.h21395365.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.hotels.com/ho685651680", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d13216905-Reviews-Marquee_Playa_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://guide.michelin.com/en/hotels-stays/playa-del-carmen/marquee-playa-hotel-11813", "checked": "2026-12"}]
+photos: [{"src": "/hotels/marquee-playa-hotel/main.webp", "alt": "Marquee Playa Hotel: view of the resort", "credit": "Photo: Marquee Playa Hotel"}]
 ---

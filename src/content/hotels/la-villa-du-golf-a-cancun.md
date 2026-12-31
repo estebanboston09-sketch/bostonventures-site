@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.7, "outOf": 5, "count": 110, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d9695273-Reviews-La_Villa_du_Golf_a_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Cancun-Hotels-La-Villa-Du-Golf-A-Cancun.h11971112.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.com.sg/Cancun-Hotels-La-Villa-Du-Golf-A-Cancun.h11971112.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/la-villa-du-golf-a-cancun/main.webp", "alt": "La Villa du Golf à Cancún: view of the resort", "credit": "Photo: La Villa du Golf à Cancún"}]
 ---

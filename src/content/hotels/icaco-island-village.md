@@ -18,4 +18,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 112, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d12263363-Reviews-Icaco_Island_Village-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Isla-Mujeres-Hotels-Icaco-Island-Village-Adults-Only.h18335833.Hotel-Information", "checked": "2026-12"}, {"url": "https://uk.hotels.com/ho692234/icaco-island-village-adults-only-isla-mujeres-mexico/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/icaco-island-village/main.webp", "alt": "Icaco Island Village: view of the resort", "credit": "Photo: Icaco Island Village"}]
 ---

@@ -23,4 +23,5 @@ ratings: [{"site":"TripAdvisor","score":3.9,"outOf":5,"count":557,"rank":"#137 o
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.tripadvisor.com/Hotel_Review-d270505","checked":"2026-12"},{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d270505-Reviews-Maya_Tulum_By_G_Hotels-Tulum_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.expedia.ca/Tulum-Hotels-Maya-Tulum-Resort-Wellness-Retreat.h16476867.Hotel-Information","checked":"2026-12"}]
+photos: [{"src": "/hotels/maya-tulum-by-g-hotels/main.webp", "alt": "Maya Tulum by G Hotels: view of the resort", "credit": "Photo: Maya Tulum by G Hotels"}]
 ---

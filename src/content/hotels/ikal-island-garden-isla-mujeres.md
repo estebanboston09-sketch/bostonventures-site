@@ -18,4 +18,5 @@ extras: {"rooms": ["Deluxe Studio, garden view: about 33 m², king (Expedia)", "
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://expedia.com.au/Isla-Mujeres-Hotels-IKAL-Island-Garden-Adults-Only.h107511883.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/ikal-island-garden-isla-mujeres/main.webp", "alt": "IKAL Island Garden: view of the resort", "credit": "Photo: IKAL Island Garden"}]
 ---

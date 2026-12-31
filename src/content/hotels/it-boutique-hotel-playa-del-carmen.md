@@ -23,4 +23,5 @@ officialUrl: "https://www.ithotelplaya.com/EN/home.html"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.ithotelplaya.com/EN/home.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d13327200-Reviews-IT_Boutique_Hotel_Restaurant-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/es/Playa-Del-Carmen-Hoteles-IT-Boutique-Hotel-Restaurant.h21452690.Informacion-Hotel", "checked": "2026-12"}]
+photos: [{"src": "/hotels/it-boutique-hotel-playa-del-carmen/main.webp", "alt": "IT Boutique Hotel & Restaurant: view of the resort", "credit": "Photo: IT Boutique Hotel & Restaurant"}]
 ---
