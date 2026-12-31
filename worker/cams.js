@@ -1,7 +1,7 @@
 // Automatic live-cam checker. Runs on Cloudflare (which can reach YouTube and webcamsdemexico.com),
 // every hour by cron and on demand when the stored check is older than an hour.
 // For each cam it reads the camera's own webcamsdemexico.com page to find the CURRENT YouTube stream ID
-// (they change IDs when a stream restarts), then asks YouTube whether that stream is live right now.
+// (they change IDs when a stream restarts), then checks it still exists on YouTube (YouTube blocks full live checks from Cloudflare).
 // GET /api/beach-cams -> { checked, cams: [{ id, yt, live, checked, note }] }   live: true | false | null (unknown)
 
 const STALE_MS = 60 * 60 * 1000;
@@ -34,21 +34,17 @@ async function fetchText(url, ms = 9000) {
 
 // The stream ID the camera's own page is embedding right now (first YouTube ID on the page).
 async function pageId(page) {
-  const { text } = await fetchText(page);
-  if (!text) return null;
-  const ids = [...text.matchAll(ID_RE)].map((m) => m[1]).filter((v) => !/^(videoseries|embed)/.test(v));
-  return ids[0] ?? null;
+  const { status, text } = await fetchText(page);
+  const ids = text ? [...text.matchAll(ID_RE)].map((m) => m[1]).filter((v) => !/^(videoseries|embed)/.test(v)) : [];
+  return { status, id: ids[0] ?? null };
 }
 
-// true = live now, false = offline/ended/removed, null = could not tell.
-async function liveStatus(yt) {
-  const { status, text } = await fetchText(`https://www.youtube.com/watch?v=${yt}`);
-  if (!text) return { live: status === 404 ? false : null, note: 'youtube ' + status };
-  if (/"isLiveNow":true/.test(text)) return { live: true, note: 'live' };
-  const ps = text.match(/"playabilityStatus":\{"status":"([A-Z_]+)"/)?.[1];
-  if (ps && ps !== 'OK' && ps !== 'LIVE_STREAM_OFFLINE') return { live: false, note: ps.toLowerCase() };
-  if (ps === 'LIVE_STREAM_OFFLINE' || /"isLiveNow":false/.test(text)) return { live: false, note: 'not live' };
-  return { live: null, note: 'unclear' };
+// YouTube blocks (429) watch-page requests from Cloudflare, so liveness comes from the camera's own page:
+// Webcams de México always embeds the stream that is on right now, and removes the page when a camera is retired.
+// oEmbed is a light extra check that the video still exists (404/401 = removed or private).
+async function oembed(yt) {
+  const { status } = await fetchText(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${yt}`, 6000);
+  return status;
 }
 
 export async function refreshCams(env, base) {
@@ -56,24 +52,20 @@ export async function refreshCams(env, base) {
   const list = await camList(env, base);
   const prev = Object.fromEntries((await env.DB.prepare('SELECT id, yt, live FROM cams').all()).results.map((r) => [r.id, r]));
   const now = Date.now();
-  // Camera pages can be read in parallel; YouTube rate-limits (429) parallel requests from Cloudflare,
-  // so those go one at a time with a pause, and a 429 keeps the last known status instead of erasing it.
-  const found = await Promise.all(list.map((c) => pageId(c.page)));
+  const pages = await Promise.all(list.map((c) => pageId(c.page)));
   const out = [];
-  let limited = false;
   for (const [i, c] of list.entries()) {
-    const p = prev[c.id];
-    const yt = found[i] || p?.yt || c.yt;
-    let s = { live: null, note: 'skipped (YouTube busy)' };
-    if (!limited) {
-      s = await liveStatus(yt);
-      if (/429/.test(s.note)) limited = true;
-      await new Promise((r) => setTimeout(r, 700));
-    }
-    if (s.live === null && p && p.yt === yt && p.live !== null) s = { live: !!p.live, note: s.note + ', kept last status' };
-    s.note += found[i] ? '' : ' (camera page unreadable)';
-    // A camera whose own page is gone and whose stream is not live has been taken down.
-    out.push({ id: c.id, yt, ...s, checked: now });
+    const pg = pages[i];
+    const yt = pg.id || prev[c.id]?.yt || c.yt;
+    let live = null, note = '';
+    if (pg.status === 404 || pg.status === 410) { live = false; note = 'camera page removed by Webcams de México'; }
+    else if (pg.id) {
+      const o = await oembed(yt);
+      if (o === 404 || o === 401 || o === 403) { live = false; note = 'stream removed or private on YouTube'; }
+      else { live = true; note = 'stream on the camera page' + (o === 200 ? '' : ` (YouTube ${o})`); }
+    } else note = `camera page unreadable (${pg.status})`;
+    if (live === null && prev[c.id]?.live != null && prev[c.id].yt === yt) { live = !!prev[c.id].live; note += ', kept last status'; }
+    out.push({ id: c.id, yt, live, note, checked: now });
   }
   await env.DB.batch(out.map((c) => env.DB.prepare('INSERT OR REPLACE INTO cams (id, yt, live, checked, note) VALUES (?, ?, ?, ?, ?)')
     .bind(c.id, c.yt, c.live === null ? null : c.live ? 1 : 0, c.checked, c.note)));
