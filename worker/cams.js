@@ -1,10 +1,10 @@
 // Automatic live-cam checker. Runs on Cloudflare (which can reach YouTube and webcamsdemexico.com),
-// every 30 minutes by cron and on demand when the stored check is older than 30 minutes.
+// every hour by cron and on demand when the stored check is older than an hour.
 // For each cam it reads the camera's own webcamsdemexico.com page to find the CURRENT YouTube stream ID
 // (they change IDs when a stream restarts), then asks YouTube whether that stream is live right now.
 // GET /api/beach-cams -> { checked, cams: [{ id, yt, live, checked, note }] }   live: true | false | null (unknown)
 
-const STALE_MS = 30 * 60 * 1000;
+const STALE_MS = 60 * 60 * 1000;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const HDRS = { 'user-agent': UA, 'accept-language': 'en-US,en;q=0.9', cookie: 'CONSENT=YES+1; SOCS=CAI' };
 const ID_RE = /(?:youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=|live\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/g;
@@ -54,20 +54,27 @@ async function liveStatus(yt) {
 export async function refreshCams(env, base) {
   await ensure(env);
   const list = await camList(env, base);
-  const prev = Object.fromEntries((await env.DB.prepare('SELECT id, yt FROM cams').all()).results.map((r) => [r.id, r.yt]));
+  const prev = Object.fromEntries((await env.DB.prepare('SELECT id, yt, live FROM cams').all()).results.map((r) => [r.id, r]));
   const now = Date.now();
-  const out = await Promise.all(list.map(async (c) => {
-    const found = await pageId(c.page);
-    const candidates = [...new Set([found, prev[c.id], c.yt].filter(Boolean))];
-    let best = { yt: candidates[0] ?? c.yt, live: null, note: 'no id' };
-    for (const yt of candidates) {
-      const s = await liveStatus(yt);
-      if (s.live === true) { best = { yt, ...s }; break; }
-      if (yt === candidates[0]) best = { yt, ...s };
+  // Camera pages can be read in parallel; YouTube rate-limits (429) parallel requests from Cloudflare,
+  // so those go one at a time with a pause, and a 429 keeps the last known status instead of erasing it.
+  const found = await Promise.all(list.map((c) => pageId(c.page)));
+  const out = [];
+  let limited = false;
+  for (const [i, c] of list.entries()) {
+    const p = prev[c.id];
+    const yt = found[i] || p?.yt || c.yt;
+    let s = { live: null, note: 'skipped (YouTube busy)' };
+    if (!limited) {
+      s = await liveStatus(yt);
+      if (/429/.test(s.note)) limited = true;
+      await new Promise((r) => setTimeout(r, 700));
     }
-    best.note += found ? '' : ' (camera page unreadable)';
-    return { id: c.id, ...best, checked: now };
-  }));
+    if (s.live === null && p && p.yt === yt && p.live !== null) s = { live: !!p.live, note: s.note + ', kept last status' };
+    s.note += found[i] ? '' : ' (camera page unreadable)';
+    // A camera whose own page is gone and whose stream is not live has been taken down.
+    out.push({ id: c.id, yt, ...s, checked: now });
+  }
   await env.DB.batch(out.map((c) => env.DB.prepare('INSERT OR REPLACE INTO cams (id, yt, live, checked, note) VALUES (?, ?, ?, ?, ?)')
     .bind(c.id, c.yt, c.live === null ? null : c.live ? 1 : 0, c.checked, c.note)));
   return out;
@@ -78,8 +85,8 @@ export async function handleCams(request, env, url, ctx) {
   const rows = (await env.DB.prepare('SELECT id, yt, live, checked, note FROM cams').all()).results;
   const oldest = rows.length ? Math.min(...rows.map((r) => r.checked)) : 0;
   const fmt = (r) => ({ id: r.id, yt: r.yt, live: r.live === null ? null : !!r.live, checked: r.checked, note: r.note });
-  // ?refresh=1 runs a check now (at most once every 2 minutes, so it can't be abused).
-  if (url.searchParams.get('refresh') === '1' && Date.now() - oldest > 2 * 60 * 1000) {
+  // ?refresh=1 runs a check now (at most once every 10 minutes, so it can't be abused or trip YouTube's limits).
+  if (url.searchParams.get('refresh') === '1' && Date.now() - oldest > 10 * 60 * 1000) {
     const out = await refreshCams(env, request.url);
     return json({ checked: Date.now(), cams: out.map((c) => ({ ...c })) }, 200, 'no-store');
   }
