@@ -36,6 +36,7 @@ export function distances(area: string, loc?: LatLng) {
 
 /** What the sea is usually like, from where the hotel is. */
 export function beachType(area: string, loc?: LatLng): { label: string; note: string } | null {
+  if (area === 'airport') return { label: 'No beach', note: 'These hotels are inland by the airport. The nearest beaches are in the Hotel Zone (about 20–30 minutes by car) or Puerto Morelos.' };
   if (area === 'downtown') return { label: 'No beach', note: 'Downtown is inland. The nearest good beaches are in the Hotel Zone, 20–30 minutes away by bus or taxi.' };
   if (area === 'hotel-zone' && loc) {
     if (loc.lat > 21.137) return { label: 'Calm bay', note: 'This part of the Hotel Zone faces north into the bay: gentle water, good for kids and weak swimmers, and usually much less seaweed.' };

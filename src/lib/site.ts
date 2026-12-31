@@ -32,13 +32,14 @@ export const AFFILIATE = {
 
 // Cities for filters: several areas belong to one city (Hotel Zone, downtown and the south end are all Cancún).
 export const CITIES: Record<string, string> = { cancun: 'Cancún', 'costa-mujeres': 'Costa Mujeres', 'isla-mujeres': 'Isla Mujeres', cozumel: 'Cozumel', 'puerto-morelos': 'Puerto Morelos', 'playa-del-carmen': 'Playa del Carmen', 'riviera-maya': 'Riviera Maya', tulum: 'Tulum', other: 'Other' };
-export const cityOf = (area: string) => (['hotel-zone', 'downtown', 'south-cancun'].includes(area) ? 'cancun' : area in CITIES ? area : 'other');
+export const cityOf = (area: string) => (['hotel-zone', 'downtown', 'south-cancun', 'airport'].includes(area) ? 'cancun' : area in CITIES ? area : 'other');
 
 export const AREAS: Record<string, { label: string; blurb: string }> = {
   'hotel-zone': { label: 'Hotel Zone', blurb: 'The 22 km strip of beach resorts, nightlife and malls between the sea and the lagoon.' },
   'downtown': { label: 'Downtown Cancún', blurb: 'Where locals live: cheaper hotels, real Mexican food, no beach on your doorstep.' },
   'costa-mujeres': { label: 'Costa Mujeres', blurb: 'Newer, quieter resort area north of Cancún, close to the Isla Mujeres ferries.' },
   'south-cancun': { label: 'South of the Hotel Zone', blurb: 'Big resorts between the airport and Puerto Morelos — easy airport access, far from nightlife.' },
+  airport: { label: 'Near Cancún Airport', blurb: 'Hotels by the airport and in Alfredo V. Bonfil, the town next to it: handy for an early flight or a late arrival. No beach.' },
   'puerto-morelos': { label: 'Puerto Morelos', blurb: 'Small fishing town between Cancún and Playa, with a reef right offshore.' },
   'playa-del-carmen': { label: 'Playa del Carmen', blurb: 'Walkable beach town about 50 minutes south, with Quinta Avenida and ferries to Cozumel.' },
   'tulum': { label: 'Tulum', blurb: 'Boho beach hotels, ruins on a cliff and cenotes, about 2 hours from Cancún airport.' },

@@ -2,7 +2,7 @@
 name: "Avani Cancún Airport"
 aliases: ["Hotel Avani Cancún Airport", "Avani Cancun Airport", "NH Cancún Airport", "NH Cancun Airport"]
 brand: "Avani (Minor Hotels)"
-area: "other"
+area: "airport"
 address: "Carretera Federal Cancún–Puerto Morelos, SM 47, Mz 01, Lote 1-22, 77506 Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

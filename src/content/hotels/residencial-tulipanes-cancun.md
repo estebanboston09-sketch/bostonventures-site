@@ -1,7 +1,7 @@
 ---
 name: "Residencial Tulipanes Cancún"
 aliases: ["Residencial Tulipanes Cancun", "Residencial Tulipanes", "Tulipanes Cancun", "Tulipanes Cancún"]
-area: "other"
+area: "airport"
 address: "Av. Benito Juárez esq. Margarita Maza de Juárez, SM 308, Mz. 5, Lote 5, Alfredo V. Bonfil, Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

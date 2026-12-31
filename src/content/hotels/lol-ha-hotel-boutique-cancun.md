@@ -1,7 +1,7 @@
 ---
 name: "LOL-HA Hotel Boutique"
 aliases: ["LOL-HA Cancun Boutique Hotel", "LOL HA Hotel Boutique Aeropuerto Cancún", "Lol-Ha Hotel Boutique Cancún", "Hotel Lol Ha Cancun"]
-area: "south-cancun"
+area: "airport"
 address: "Calle Jesús Martínez Ross, Alfredo V. Bonfil, 77560 Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

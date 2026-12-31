@@ -2,7 +2,7 @@
 name: "City Express by Marriott Cancún Aeropuerto"
 aliases: ["City Express by Marriott Cancun Aeropuerto", "City Express Cancún Aeropuerto", "City Express Cancun Airport"]
 brand: "Marriott (City Express)"
-area: "other"
+area: "airport"
 address: "Blvd. Luis Donaldo Colosio, SM 301, Mz 03, Lote 03, 77506 Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

@@ -1,7 +1,7 @@
 ---
 name: "Courtyard by Marriott Cancún Airport"
 brand: "Marriott"
-area: "other"
+area: "airport"
 address: "Blvd. Luis Donaldo Colosio Km 12.5, Lote 1, SM 301, 77560 Cancún, Q.R."
 allInclusive: false
 adultsOnly: false

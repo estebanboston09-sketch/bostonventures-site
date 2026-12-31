@@ -2,7 +2,7 @@
 name: "Comfort Inn Cancún Aeropuerto"
 aliases: ["Comfort Inn Cancun Aeropuerto", "Comfort Inn Cancun Airport"]
 brand: "Choice Hotels (Comfort Inn)"
-area: "other"
+area: "airport"
 address: "Carretera Cancún–Aeropuerto, 77560 Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

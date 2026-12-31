@@ -1,7 +1,7 @@
 ---
 name: "Hotel Villa Palmeras Cancún"
 aliases: ["Villa Palmeras", "Villa Palmeras Cancun", "Hotel Villa Palmeras Cancun"]
-area: "other"
+area: "airport"
 address: "Sergio Butrón Casas Mz 402 Lt 1-C, Alfredo V. Bonfil, 77560 Cancún, Q.R."
 allInclusive: false
 adultsOnly: false

@@ -179,7 +179,8 @@ const beaches = BEACHES.filter((b) => b.at && b.level !== 'pending').map((b) => 
   const guideAreaFor = (area: string, loc?: { lat: number; lng: number } | null) => {
     if (area === 'hotel-zone') return loc && loc.lat < 21.11 ? 'hotel-zone-south' : 'hotel-zone-north';
     if (area === 'south-cancun') return 'hotel-zone-south';
-    if (area === 'downtown' || area === 'isla-mujeres') return 'downtown';
+    if (area === 'downtown' || area === 'isla-mujeres' || area === 'airport') return 'downtown';
+    if (area === 'cozumel') return 'playa-del-carmen';
     if (area === 'costa-mujeres' || area === 'puerto-morelos' || area === 'tulum') return area;
     if (area === 'playa-del-carmen' || area === 'riviera-maya') return loc && loc.lat < 20.45 ? 'tulum' : 'playa-del-carmen';
     return 'hotel-zone-north';

@@ -2,7 +2,7 @@
 name: "Hilton Garden Inn Cancún Airport"
 aliases: ["Hilton Garden Inn Cancun Airport", "HGI Cancún Airport"]
 brand: "Hilton"
-area: "other"
+area: "airport"
 address: "Carr. Cancún-Chetumal Km 22, Ext. Lado Tierra, 77569 Cancún, Q.R."
 allInclusive: false
 adultsOnly: false

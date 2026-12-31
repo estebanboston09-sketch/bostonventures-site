@@ -2,7 +2,7 @@
 name: "Hyatt Place Cancún Airport"
 aliases: ["Hyatt Place Cancun Airport", "Hyatt Place Cancún"]
 brand: "Hyatt Place (Hyatt)"
-area: "other"
+area: "airport"
 address: "Blvd. Luis Donaldo Colosio, MZ 07, Lt 7-01, 77567 Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

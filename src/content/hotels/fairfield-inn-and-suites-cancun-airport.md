@@ -2,7 +2,7 @@
 name: "Fairfield by Marriott Inn & Suites Cancún Airport"
 aliases: ["Fairfield Inn & Suites Cancún Airport", "Fairfield Inn & Suites by Marriott Cancun Airport", "Fairfield Cancun Airport"]
 brand: "Marriott"
-area: "other"
+area: "airport"
 address: "Blvd. Luis Donaldo Colosio SM 305 Mza 01, L-3-02, Cond. S2-1, 77533 Cancún, Q.R."
 allInclusive: false
 adultsOnly: false

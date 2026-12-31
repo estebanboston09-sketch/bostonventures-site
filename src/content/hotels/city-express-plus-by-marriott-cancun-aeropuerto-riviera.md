@@ -2,7 +2,7 @@
 name: "City Express Plus by Marriott Cancún Aeropuerto Riviera"
 aliases: ["City Express Plus Cancun Aeropuerto Riviera", "City Express Plus By Marriott Cancun Apto Riviera", "City Plus Cancún Aeropuerto Riviera", "City Express Plus Cancún Airport"]
 brand: "Marriott (City Express Plus)"
-area: "south-cancun"
+area: "airport"
 address: "Carr. Federal Cancún–Puerto Morelos, SM 47, Mz 01, Lote 1-22, 77506 Cancún, Quintana Roo"
 allInclusive: false
 adultsOnly: false

@@ -147,7 +147,8 @@ export const AREA_GUIDE: Record<GuideArea, AreaGuide> = {
 export function guideAreaFor(area: string, loc?: { lat: number; lng: number }): GuideArea {
   if (area === 'hotel-zone') return loc && loc.lat < 21.11 ? 'hotel-zone-south' : 'hotel-zone-north';
   if (area === 'south-cancun') return 'hotel-zone-south';
-  if (area === 'downtown' || area === 'isla-mujeres') return 'downtown';
+  if (area === 'downtown' || area === 'isla-mujeres' || area === 'airport') return 'downtown';
+  if (area === 'cozumel') return 'playa-del-carmen'; // closest guide: the Cozumel ferry leaves from Playa
   if (area === 'costa-mujeres') return 'costa-mujeres';
   if (area === 'puerto-morelos') return 'puerto-morelos';
   if (area === 'playa-del-carmen' || area === 'riviera-maya') return loc && loc.lat < 20.45 ? 'tulum' : 'playa-del-carmen';
