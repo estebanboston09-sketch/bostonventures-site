@@ -67,6 +67,8 @@ export async function refreshCams(env, base) {
     if (live === null && prev[c.id]?.live != null && prev[c.id].yt === yt) { live = !!prev[c.id].live; note += ', kept last status'; }
     out.push({ id: c.id, yt, live, note, checked: now });
   }
+  // Forget cameras that were removed from the site.
+  await env.DB.prepare(`DELETE FROM cams WHERE id NOT IN (${list.map(() => '?').join(',')})`).bind(...list.map((c) => c.id)).run();
   await env.DB.batch(out.map((c) => env.DB.prepare('INSERT OR REPLACE INTO cams (id, yt, live, checked, note) VALUES (?, ?, ?, ?, ?)')
     .bind(c.id, c.yt, c.live === null ? null : c.live ? 1 : 0, c.checked, c.note)));
   return out;

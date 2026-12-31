@@ -244,10 +244,11 @@ const faq = [
   fetch('/api/beach-cams').then((r) => r.ok ? r.json() : null).then((d) => {
     if (!d?.cams?.length) return;
     const grid = document.querySelector('#live-cams .grid');
-    let live = 0, known = 0;
+    let live = 0, known = 0, shown = 0;
     d.cams.forEach((s: any) => {
       const card = document.getElementById(`cam-${s.id}`);
       if (!card) return;
+      shown++;
       const btn = card.querySelector<HTMLButtonElement>('[data-cam-play]')!;
       if (s.yt && s.yt !== btn.dataset.camPlay && !btn.querySelector('iframe')) {
         btn.dataset.camPlay = s.yt;
@@ -263,7 +264,7 @@ const faq = [
       }
     });
     const cc = document.getElementById('cam-count');
-    if (cc && known) cc.textContent = `📹 ${live} of ${d.cams.length} cams live right now`;
+    if (cc && known) cc.textContent = `📹 ${live} of ${shown} cams live right now`;
   }).catch(() => {});
   document.addEventListener('click', (e) => {
     const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('[data-cam-jump]');
