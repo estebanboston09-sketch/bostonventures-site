@@ -2,7 +2,7 @@
 name: "Cozumel Hotel & Resort, Trademark Collection by Wyndham"
 aliases: ["Hotel Cozumel & Resort", "Cozumel Hotel & Resort", "Hotel Cozumel and Resort", "Cozumel Hotel & Resort All Inclusive", "Cozumel Hotel & Resort Optional All Inclusive"]
 brand: "Trademark Collection by Wyndham"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 1.7, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

@@ -19,4 +19,5 @@ extras: {"rooms": ["18 rooms (Hotels.com)", "Basic Room (1 double), Standard Tri
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/cn/Isla-Mujeres-Hotels-Hotel-Casa-Caracol.h111422946.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.hotels.com/ho3566534272/", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d32871694-Reviews-Hotel_Casa_Caracol-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-casa-caracol-isla-mujeres/main.webp", "alt": "Hotel Casa Caracol: view of the resort", "credit": "Photo: Hotel Casa Caracol"}]
 ---

@@ -1,7 +1,7 @@
 ---
 name: "Hotel Vista del Mar Cozumel"
 aliases: ["Hotel Vista del Mar", "Vista del Mar Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Av. Rafael E. Melgar 443, between Calles 5 and 7 Sur, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

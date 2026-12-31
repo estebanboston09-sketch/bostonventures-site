@@ -2,7 +2,7 @@
 name: "Fiesta Americana Cozumel All Inclusive"
 aliases: ["Fiesta Americana Cozumel", "Fiesta Americana Cozumel Dive Resort", "Fiesta Americana Cozumel Resort"]
 brand: "Fiesta Americana (Grupo Posadas / Travelty)"
-area: "other"
+area: "cozumel"
 address: "Carretera a Chankanaab Km 7.5, Zona Hotelera Sur, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

@@ -1,7 +1,7 @@
 ---
 name: "Blue Angel Resort"
 aliases: ["Blue Angel Cozumel", "Blue Angel Resort Cozumel", "Blue Angel Dive Resort"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 2.2, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

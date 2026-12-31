@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.7, "outOf": 5, "count": 343, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-HOTEL52.h15990017.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d12198005-Reviews-Hotel_52-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150812-d12198005-Reviews-Hotel_52-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-52-playa-del-carmen/main.webp", "alt": "Hotel 52: view of the resort", "credit": "Photo: Hotel 52"}]
 ---

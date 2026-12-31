@@ -1,7 +1,7 @@
 ---
 name: "Casa Mexicana Cozumel"
 aliases: ["Hotel Casa Mexicana Cozumel", "Casa Mexicana"]
-area: "other"
+area: "cozumel"
 address: "Av. Rafael E. Melgar Sur 457, between Calles 5 and 7 Sur, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

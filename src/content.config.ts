@@ -12,7 +12,7 @@ const hotels = defineCollection({
     name: z.string(),
     aliases: z.array(z.string()).default([]), // other names people search for (e.g. a room level like "Coral Level")
     brand: z.string().optional(),
-    area: z.enum(['hotel-zone', 'downtown', 'costa-mujeres', 'south-cancun', 'puerto-morelos', 'playa-del-carmen', 'tulum', 'isla-mujeres', 'riviera-maya', 'other']),
+    area: z.enum(['hotel-zone', 'downtown', 'costa-mujeres', 'south-cancun', 'puerto-morelos', 'playa-del-carmen', 'tulum', 'isla-mujeres', 'cozumel', 'riviera-maya', 'other']),
     address: z.string().optional(),
     allInclusive: z.boolean(),
     adultsOnly: z.boolean(),

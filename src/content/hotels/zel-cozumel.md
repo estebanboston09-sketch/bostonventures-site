@@ -2,7 +2,7 @@
 name: "Zel Cozumel"
 aliases: ["Meliá Cozumel", "Melia Cozumel", "Melia Cozumel All Inclusive", "Meliá Cozumel Golf All Inclusive", "ZEL Cozumel"]
 brand: "Zel (Meliá Hotels International)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Norte Km 5.8, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

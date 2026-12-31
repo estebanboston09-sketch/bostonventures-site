@@ -1,7 +1,7 @@
 ---
 name: "Villa Aldora"
 aliases: ["Villa Aldora Cozumel", "Aldora Divers Villa", "Villa Aldora Dive Resort"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Norte Km 1.5, 77613 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

@@ -49,6 +49,7 @@ export function beachType(area: string, loc?: LatLng): { label: string; note: st
     'south-cancun': { label: 'Open coast', note: 'Between Cancún and Puerto Morelos. Conditions vary by spot; seaweed can arrive in season.' },
     'playa-del-carmen': { label: 'Mostly calm', note: 'Cozumel island shelters this coast, so waves are usually small.' },
     'riviera-maya': { label: 'Varies by bay', note: 'Some hotels sit on calm, reef-protected bays; others face open sea. Check photos of the hotel beach.' },
+    cozumel: { label: 'Calm (west coast)', note: 'Most hotels are on the sheltered west coast: calm, clear water with great snorkeling, often from a dock or rocky shore rather than wide sand. The east side is open sea with strong currents.' },
     tulum: { label: 'Open sea', note: 'Open Caribbean with some waves. Seaweed can be heavy in season.' },
   };
   return map[area] ?? null;

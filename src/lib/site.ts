@@ -31,7 +31,7 @@ export const AFFILIATE = {
 };
 
 // Cities for filters: several areas belong to one city (Hotel Zone, downtown and the south end are all Cancún).
-export const CITIES: Record<string, string> = { cancun: 'Cancún', 'costa-mujeres': 'Costa Mujeres', 'isla-mujeres': 'Isla Mujeres', 'puerto-morelos': 'Puerto Morelos', 'playa-del-carmen': 'Playa del Carmen', 'riviera-maya': 'Riviera Maya', tulum: 'Tulum', other: 'Other' };
+export const CITIES: Record<string, string> = { cancun: 'Cancún', 'costa-mujeres': 'Costa Mujeres', 'isla-mujeres': 'Isla Mujeres', cozumel: 'Cozumel', 'puerto-morelos': 'Puerto Morelos', 'playa-del-carmen': 'Playa del Carmen', 'riviera-maya': 'Riviera Maya', tulum: 'Tulum', other: 'Other' };
 export const cityOf = (area: string) => (['hotel-zone', 'downtown', 'south-cancun'].includes(area) ? 'cancun' : area in CITIES ? area : 'other');
 
 export const AREAS: Record<string, { label: string; blurb: string }> = {
@@ -44,4 +44,5 @@ export const AREAS: Record<string, { label: string; blurb: string }> = {
   'tulum': { label: 'Tulum', blurb: 'Boho beach hotels, ruins on a cliff and cenotes, about 2 hours from Cancún airport.' },
   'riviera-maya': { label: 'Riviera Maya', blurb: 'Big resort strip between Playa del Carmen and Tulum, about an hour or more from Cancún airport.' },
   'isla-mujeres': { label: 'Isla Mujeres', blurb: 'Small, relaxed island a short ferry ride from Cancún, with calm beaches.' },
+  cozumel: { label: 'Cozumel', blurb: 'Big island off Playa del Carmen, reached by ferry or by flying into Cozumel airport. Famous for diving and snorkeling.' },
 };

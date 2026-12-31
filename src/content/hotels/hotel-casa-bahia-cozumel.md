@@ -1,7 +1,7 @@
 ---
 name: "Hotel Casa Bahía Cozumel"
 aliases: ["Hotel Casa Bahía Cozumel - Adults Only", "Casa Bahia Cozumel", "Casa Bahía Hotel", "Suites Bahia", "Suites Bahía Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Calle 3 Sur #299, between Av. Rafael E. Melgar and 5a Av. Sur, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: true
@@ -16,7 +16,7 @@ practical: [{"label": "Check-in / out", "value": "3–11:30 pm / before noon (Ex
 travelers: {"summary": "Recent guests rate it very highly for spotless, freshly renovated rooms, cold air conditioning, friendly staff and the rooftop pool with sea views, all a short walk from shops, restaurants and the ferry. Complaints focus on the rooftop bar and restaurant (slow, limited menu, sometimes closed), pricey food and drinks, and inside rooms with no view.", "praise": ["Very clean, newly renovated rooms", "Friendly, helpful staff", "Rooftop pool and views", "Central, walkable location near the ferry", "Comfortable beds and strong air conditioning"], "complaints": ["Rooftop bar and restaurant slow, limited or closed at times", "Food and drinks on the pricey side", "Basic rooms with no view; one window faced a wall", "Some night noise from the street"], "basedOn": "Expedia and TripAdvisor reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150809-d34196603-Reviews-Hotel_Casa_Bahia_Cozumel_Adults_Only-Cozumel_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.co.uk/Cozumel-Hotels-Suites-Bahia.h792106.Hotel-Information"}]}
 extras: {"rooms": ["Deluxe room about 269 sq ft (Expedia)", "Superior city-view and Premium sea-view rooms about 398 sq ft (Expedia)", "Sea-view suite about 409 sq ft; Grand Suite sea view about 840 sq ft (Expedia)", "Private balconies in some rooms (TripAdvisor)"], "kids": ["Adults only (Expedia, TripAdvisor)"], "extraCosts": ["Breakfast MXN 250–450 per person (Expedia)", "City tax about MXN 82 per room per night (Expedia)"], "accessibility": ["No elevator (Expedia)"], "warnings": ["Rooftop can close in strong wind, one reviewer says", "Cheapest rooms may have no view"], "pools": ["One rooftop infinity pool, 8 am–8 pm (Expedia, TripAdvisor)"], "activities": ["Fitness room (TripAdvisor)"], "wifi": "Free (TripAdvisor, Expedia).", "beachReality": ["No beach at the hotel; the downtown seafront is about half a block away and beach clubs are a taxi ride south"], "walkable": ["Museo de la Isla de Cozumel about 1 minute on foot (Expedia)", "Main square about 2 minutes on foot (Expedia)", "Plaza Punta Langosta about 6 minutes on foot (Expedia)"], "bestRooms": ["Sea-view rooms and suites, for the view (reviews)"], "avoidRooms": ["Basic city-view rooms if you want natural light or a view (reviews)"]}
 ratings: []
-photos: []
+photos: [{"src": "/hotels/hotel-casa-bahia-cozumel/main.webp", "alt": "Hotel Casa Bahía Cozumel: view of the resort", "credit": "Photo: Hotel Casa Bahía Cozumel"}]
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d34196603-Reviews-Hotel_Casa_Bahia_Cozumel_Adults_Only-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.uk/Cozumel-Hotels-Suites-Bahia.h792106.Hotel-Information", "checked": "2026-12"}]

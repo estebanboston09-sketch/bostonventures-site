@@ -2,7 +2,7 @@
 name: "Secrets Aura Cozumel"
 aliases: ["Secrets Aura Cozumel Adults Only All Inclusive", "Aura Cozumel", "Aura Cozumel Grand Resort", "Wyndham Cozumel"]
 brand: "Secrets (Hyatt Inclusive Collection)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 12.9, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: true

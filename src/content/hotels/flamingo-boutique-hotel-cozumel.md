@@ -1,7 +1,7 @@
 ---
 name: "Flamingo Boutique Hotel"
 aliases: ["Flamingo Hotel Cozumel", "Flamingo Hotel", "Hotel Flamingo Cozumel", "Flamingo Boutique Hotel Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Calle 6 Norte 81, Centro, 77600 San Miguel de Cozumel, Quintana Roo (TripAdvisor, Expedia)"
 allInclusive: false
 adultsOnly: false

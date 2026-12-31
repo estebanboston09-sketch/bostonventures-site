@@ -1,7 +1,7 @@
 ---
 name: "Hotel Plaza Cozumel"
 aliases: ["Plaza Cozumel", "Hotel Plaza", "Hotel Plaza Cozumel Centro"]
-area: "other"
+area: "cozumel"
 address: "Calle 2 Norte #3, between Av. Rafael E. Melgar and 5a Avenida, Centro, 77600 San Miguel de Cozumel, Quintana Roo (Expedia, TripAdvisor)"
 allInclusive: false
 adultsOnly: false

@@ -2,7 +2,7 @@
 name: "The Explorean Cozumel"
 aliases: ["The Explorean Cozumel All Inclusive", "Explorean Cozumel", "The Explorean by Fiesta Americana Cozumel"]
 brand: "The Explorean (Grupo Posadas)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur km 7.5, Zona Hotelera Sur, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

@@ -1,7 +1,7 @@
 ---
 name: "Hostel Auikyani"
 aliases: ["Auikyani Dive Hostel", "Hostel Auikyani Cozumel", "Auikyani Hostel", "Auikyani"]
-area: "other"
+area: "cozumel"
 address: "Av. Rafael E. Melgar 125, between Calles 2 and 4 Norte, Centro, 77600 Cozumel, Quintana Roo (Expedia, Hostelworld)"
 allInclusive: false
 adultsOnly: false

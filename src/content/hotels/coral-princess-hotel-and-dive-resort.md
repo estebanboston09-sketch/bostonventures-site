@@ -1,7 +1,7 @@
 ---
 name: "Coral Princess Hotel & Dive Resort"
 aliases: ["Coral Princess", "Coral Princess Cozumel", "Coral Princess Golf & Dive Resort", "Coral Princess Hotel Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Norte Km 2.5, Zona Hotelera Norte, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

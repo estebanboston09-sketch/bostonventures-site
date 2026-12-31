@@ -1,7 +1,7 @@
 ---
 name: "Condumel Condominiums"
 aliases: ["Condumel", "Condumel Cozumel", "Condumel Condobeach Apartments", "Condumel Condos"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Norte Km 1.5, Zona Hotelera Norte, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.0, "outOf": 5, "count": 140, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d6595223-Reviews-Hostel_Natura-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.au/Cancun-Hotels-Hostel-Natura.h11470441.Hotel-Information", "checked": "2026-12"}, {"url": "https://au.hotels.com/ho530204/hostel-natura-cancun-mexico", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hostel-natura-cancun/main.webp", "alt": "Hostel Natura Cancún: view of the resort", "credit": "Photo: Hostel Natura Cancún"}]
 ---

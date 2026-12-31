@@ -2,7 +2,7 @@
 name: "Occidental Cozumel"
 aliases: ["Occidental Cozumel All Inclusive", "Occidental Grand Cozumel", "Occidental Cozumel - All Inclusive"]
 brand: "Occidental (Barceló Hotel Group)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 17, San Francisco Palancar, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

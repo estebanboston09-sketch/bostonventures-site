@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 1232, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154412-Reviews-Hotel_Adhara_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Adhara-Hacienda-Cancun.h26030.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-adhara-cancun/main.webp", "alt": "Hotel Adhara Cancún: view of the resort", "credit": "Photo: Hotel Adhara Cancún"}]
 ---

@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.5, "outOf": 5, "count": 125, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://expedia.com.au/Cancun-Hotels-Hotel-Belmar.h15216691.Hotel-Information", "checked": "2026-12"}, {"url": "https://au.hotels.com/ho595900/hotel-belmar-isla-mujeres-mexico", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d156800-Reviews-Hotel_Belmar-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Cancun-Hotels-Hotel-Belmar.h15216691.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-belmar-isla-mujeres/main.webp", "alt": "Hotel Belmar Isla Mujeres: view of the resort", "credit": "Photo: Hotel Belmar Isla Mujeres"}]
 ---

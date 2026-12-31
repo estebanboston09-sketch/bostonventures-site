@@ -22,4 +22,5 @@ ratings: [{"site": "Expedia", "score": 7.6, "outOf": 10, "count": 204, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.uk/Playa-Del-Carmen-Hotels-Banana-Boutique-Hotel.h18666357.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d446839-Reviews-Banana_Hotel_Boutique-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d27731212-Reviews-Hotel_Banana_Boutique_Spa_by_Paradise_Hotels-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-banana-boutique-and-spa-playa-del-carmen/main.webp", "alt": "Hotel Banana Boutique & Spa: view of the resort", "credit": "Photo: Hotel Banana Boutique & Spa"}]
 ---

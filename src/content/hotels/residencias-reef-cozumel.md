@@ -1,7 +1,7 @@
 ---
 name: "Residencias Reef"
 aliases: ["Residencias Reef Condos", "Residencias Reef Cozumel", "Reef Residences Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 14, Playa San Francisco, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

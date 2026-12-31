@@ -1,7 +1,7 @@
 ---
 name: "Hotel Villas El Encanto"
 aliases: ["Villas El Encanto Cozumel", "Villas El Encanto", "Hotel Villas El Encanto Cozumel", "El Encanto Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Calle 21 Sur #44, between Av. Rafael E. Melgar and 5a Avenida, Col. Andrés Quintana Roo, 77663 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

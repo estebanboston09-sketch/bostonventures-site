@@ -1,7 +1,7 @@
 ---
 name: "Baldwin's Guest House Cozumel"
 aliases: ["Baldwin's Guest House", "Baldwins Guest House Cozumel", "Baldwin's B&B Cozumel", "Baldwin Guest House"]
-area: "other"
+area: "cozumel"
 address: "Av. 50 Bis Norte #528, between Calles 10 and 12, 77622 Cozumel, Quintana Roo (Expedia)"
 allInclusive: false
 adultsOnly: false

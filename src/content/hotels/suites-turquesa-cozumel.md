@@ -1,7 +1,7 @@
 ---
 name: "Suites Turquesa"
 aliases: ["Suites Turquesa Cozumel", "Suites Turquesa by GuruHotel", "Hotel Suites Turquesa"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Norte Km 1.5, Zona Hotelera Norte, 77600 Cozumel, Quintana Roo (Expedia)"
 allInclusive: false
 adultsOnly: false

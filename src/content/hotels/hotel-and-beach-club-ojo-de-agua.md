@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 7.4, "outOf": 10, "count": 719, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d23821480-Reviews-Hotel_Beach_Club_Ojo_de_Agua-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Puerto-Morelos-Hotels-Hotel-Beach-Club-Ojo-De-Agua.h37843879.Hotel-Reviews", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-and-beach-club-ojo-de-agua/main.webp", "alt": "Hotel & Beach Club Ojo de Agua: view of the resort", "credit": "Photo: Hotel & Beach Club Ojo de Agua"}]
 ---

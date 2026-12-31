@@ -1,7 +1,7 @@
 ---
 name: "Hotel B Unique"
 aliases: ["B Unique", "B Unique Cozumel", "Hotel B Unique Cozumel", "B Unique Adults Only"]
-area: "other"
+area: "cozumel"
 address: "Carretera Playa San Juan Km 2.5, Zona Hotelera Norte, 77613 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: true
@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 285, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d17518636-Reviews-Hotel_B_Unique-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-b-unique-cozumel/main.webp", "alt": "Hotel B Unique: view of the resort", "credit": "Photo: Hotel B Unique"}]
 ---

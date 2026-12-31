@@ -1,7 +1,7 @@
 ---
 name: "Casa del Mar Cozumel Hotel & Dive Resort"
 aliases: ["Casa del Mar Cozumel", "Casa Del Mar Hotel Cozumel", "Casa del Mar Dive Resort"]
-area: "other"
+area: "cozumel"
 address: "Carretera a Chankanaab Km 4, Zona Hotelera Sur, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

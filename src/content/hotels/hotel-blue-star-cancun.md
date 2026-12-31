@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 8.0, "outOf": 10, "count": 221, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ca/Cancun-Hotels-Hotel-Blue-Star-Cancun.h31275192.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.kayak.com/Cancun-Hotels-Hotel-Blue-Star-Cancun.4270519.ksp", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d15326747-Reviews-Hotel_Blue_Star-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-blue-star-cancun/main.webp", "alt": "Hotel Blue Star Cancún: view of the resort", "credit": "Photo: Hotel Blue Star Cancún"}]
 ---

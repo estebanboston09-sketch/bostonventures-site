@@ -2,7 +2,7 @@
 name: "Allegro Cozumel"
 aliases: ["Allegro Cozumel All Inclusive", "Hotel Allegro Cozumel", "Allegro Cozumel Resort"]
 brand: "Allegro (Barceló Hotel Group)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 16.5, Playa San Francisco, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

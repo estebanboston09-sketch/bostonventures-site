@@ -22,4 +22,5 @@ officialUrl: "https://www.casaejido.com/en"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.casaejido.com/en", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1758720-Reviews-Hotel_Casaejido-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Apart-Hotel-Casaejido.h4444178.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-casaejido-playa-del-carmen/main.webp", "alt": "Hotel Casaejido: view of the resort", "credit": "Photo: Hotel Casaejido"}]
 ---

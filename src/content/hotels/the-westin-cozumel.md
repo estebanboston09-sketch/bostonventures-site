@@ -2,7 +2,7 @@
 name: "The Westin Cozumel"
 aliases: ["Westin Cozumel", "Westin Cozumel Resort"]
 brand: "Westin (Marriott)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Norte Km 4.8, 77613 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

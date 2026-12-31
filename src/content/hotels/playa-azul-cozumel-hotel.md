@@ -1,7 +1,7 @@
 ---
 name: "Playa Azul Cozumel Hotel"
 aliases: ["Playa Azul Cozumel", "Hotel Playa Azul Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Carretera a San Juan Km 4, Zona Hotelera Norte, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

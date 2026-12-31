@@ -1,7 +1,7 @@
 ---
 name: "Hotel Puerto Libre"
 aliases: ["Hotel Puerto Libre Cozumel", "Puerto Libre Hotel", "Puerto Libre Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Calle 8 Norte #399, corner of Av. Rafael E. Melgar, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.1, "outOf": 5, "count": 139, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d19176317-Reviews-Hotel_Blanco_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-HOTEL-BLANCO-TULUM.h39352972.Hotel-Information", "checked": "2026-12"}, {"url": "https://hotels.com/ho1260295104/hotel-blanco-tulum-tulum-mexico", "checked": "2026-12"}, {"url": "https://www.kayak.com/Tulum-Hotels-Hotel-Blanco-Tulum.5600832.ksp", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-blanco-tulum/main.webp", "alt": "Hotel Blanco Tulum: view of the resort", "credit": "Photo: Hotel Blanco Tulum"}]
 ---

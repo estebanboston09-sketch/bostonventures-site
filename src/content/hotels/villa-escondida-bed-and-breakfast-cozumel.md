@@ -1,7 +1,7 @@
 ---
 name: "Bed & Breakfast Villa Escondida Cozumel"
 aliases: ["Villa Escondida Cozumel", "Villa Escondida B&B", "Villa Escondida Cozumel Bed and Breakfast", "Villa Escondida Guest House Cozumel Downtown", "Villa Escondida B&B Cozumel Downtown"]
-area: "other"
+area: "cozumel"
 address: "10a Avenida Sur, between Calle 3 Sur and Calle Adolfo Rosado Salas, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: true

@@ -2,7 +2,7 @@
 name: "Grand Park Royal Cozumel"
 aliases: ["Grand Park Royal Cozumel All Inclusive", "Park Royal Cozumel", "Grand Park Royal Luxury Resort Cozumel"]
 brand: "Park Royal Hotels & Resorts"
-area: "other"
+area: "cozumel"
 address: "Carretera a Chankanaab Km 3.5, Zona Sur, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

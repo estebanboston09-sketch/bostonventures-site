@@ -1,7 +1,7 @@
 ---
 name: "Hotel Villa Las Anclas"
 aliases: ["Villas Las Anclas", "Hotel Villas Las Anclas", "Villa Las Anclas Cozumel", "Las Anclas Cozumel"]
-area: "other"
+area: "cozumel"
 address: "5a Avenida Sur #325, between Calles 3 and 5 Sur, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

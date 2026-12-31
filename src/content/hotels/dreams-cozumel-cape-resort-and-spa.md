@@ -2,7 +2,7 @@
 name: "Dreams Cozumel Cape Resort & Spa"
 aliases: ["Dreams Cozumel Cape", "Dreams Cozumel", "Dreams Cozumel Cape Resort & Spa All Inclusive"]
 brand: "Dreams Resorts & Spas (Hyatt Inclusive Collection)"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 12.9, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

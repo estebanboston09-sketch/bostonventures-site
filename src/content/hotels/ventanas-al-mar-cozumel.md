@@ -1,7 +1,7 @@
 ---
 name: "Ventanas al Mar"
 aliases: ["Ventanas al Mar Cozumel", "Hotel Ventanas al Mar"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Oriente Km 43.5, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: true

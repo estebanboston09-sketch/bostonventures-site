@@ -1,7 +1,7 @@
 ---
 name: "Hotel Barracuda"
 aliases: ["Barracuda Cozumel", "Hotel Barracuda Cozumel", "Barracuda Hotel"]
-area: "other"
+area: "cozumel"
 address: "Av. Rafael E. Melgar 628, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false
@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.4, "outOf": 5, "count": 223, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d154472-Reviews-Barracuda-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-barracuda-cozumel/main.webp", "alt": "Hotel Barracuda: view of the resort", "credit": "Photo: Hotel Barracuda"}]
 ---

@@ -1,7 +1,7 @@
 ---
 name: "El Cozumeleño Beach Resort"
 aliases: ["Hotel El Cozumeleño Beach Resort", "El Cozumeleno Beach Resort", "El Cozumeleño Beach Resort All Inclusive", "Cozumeleño", "Hotel Coz"]
-area: "other"
+area: "cozumel"
 address: "Playa Santa Pilar Km 4.5, Zona Hotelera Norte, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

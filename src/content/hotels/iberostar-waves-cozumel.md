@@ -2,7 +2,7 @@
 name: "Iberostar Waves Cozumel"
 aliases: ["Iberostar Cozumel", "Iberostar Cozumel All Inclusive", "Iberostar Waves Cozumel All Inclusive"]
 brand: "Iberostar"
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 17782, El Cedral, 77600 Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

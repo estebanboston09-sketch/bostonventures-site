@@ -2,7 +2,7 @@
 name: "Cozumel Palace"
 aliases: ["Cozumel Palace All Inclusive", "Cozumel Palace Resort", "Palace Resorts Cozumel"]
 brand: "Palace Resorts"
-area: "other"
+area: "cozumel"
 address: "Av. Rafael E. Melgar Sur Km 1.5, Zona Hotelera, 77600 San Miguel de Cozumel, Quintana Roo"
 allInclusive: true
 adultsOnly: false

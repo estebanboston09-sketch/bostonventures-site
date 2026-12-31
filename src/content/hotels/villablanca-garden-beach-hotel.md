@@ -1,7 +1,7 @@
 ---
 name: "Villablanca Garden Beach Hotel"
 aliases: ["Villablanca Garden Beach Hotel Cozumel", "Villa Blanca Garden Beach Hotel", "Hotel Villablanca Cozumel", "Villablanca Cozumel", "Garden Beach Hotel Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 3, Zona Hotelera Sur, 77600 Cozumel, Quintana Roo (Expedia, TripAdvisor)"
 allInclusive: false
 adultsOnly: false

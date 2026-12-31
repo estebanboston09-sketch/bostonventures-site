@@ -1,7 +1,7 @@
 ---
 name: "Tamarindo Bed and Breakfast"
 aliases: ["Tamarindo B&B", "Tamarindo B&B Cozumel", "Tamarindo Bed and Breakfast Cozumel", "Hotel Tamarindo Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Calle 4 Norte #421, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

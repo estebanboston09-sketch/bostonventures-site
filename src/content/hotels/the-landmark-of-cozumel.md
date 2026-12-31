@@ -1,7 +1,7 @@
 ---
 name: "The Landmark of Cozumel"
 aliases: ["The Landmark Resort of Cozumel", "Landmark Cozumel", "Landmark Resort Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Carretera Costera Sur Km 6.5, Zona Hotelera Sur, 77675 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

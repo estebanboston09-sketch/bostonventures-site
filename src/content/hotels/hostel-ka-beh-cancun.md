@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 430, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1523525-Reviews-Hostel_Ka_beh-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.hostelworld.com/hostels/p/37838/hostel-ka-beh-cancun/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hostel-ka-beh-cancun/main.webp", "alt": "Hostel Ka'beh Cancún: view of the resort", "credit": "Photo: Hostel Ka'beh Cancún"}]
 ---

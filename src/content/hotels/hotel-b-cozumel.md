@@ -1,7 +1,7 @@
 ---
 name: "Hotel B Cozumel"
 aliases: ["Hotel B", "B Cozumel"]
-area: "other"
+area: "cozumel"
 address: "Carretera Playa San Juan Km 2.5, Zona Hotelera Norte, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

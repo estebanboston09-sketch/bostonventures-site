@@ -1,7 +1,7 @@
 ---
 name: "Mi Casa en Cozumel"
 aliases: ["Mi Casa Cozumel", "Mi Casa en Cozumel B&B", "Mi Casa en Cozumel Guest House"]
-area: "other"
+area: "cozumel"
 address: "5a Avenida Sur #707, between Calles 7 and 9 Sur, Centro, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false

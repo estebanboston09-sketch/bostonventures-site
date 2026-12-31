@@ -2,7 +2,7 @@
 name: "Presidente InterContinental Cozumel Resort & Spa"
 aliases: ["InterContinental Presidente Cozumel", "InterContinental Presidente Cozumel Resort Spa", "Presidente InterContinental Cozumel", "Presidente Cozumel"]
 brand: "InterContinental (IHG)"
-area: "other"
+area: "cozumel"
 address: "Km 6.5 Carretera a Chankanaab, Zona Hotelera Sur, 77600 Cozumel, Quintana Roo"
 allInclusive: false
 adultsOnly: false
