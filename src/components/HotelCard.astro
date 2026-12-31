@@ -3,8 +3,8 @@ import { AREAS, cityOf } from '../lib/site';
 import AreaArt from './AreaArt.astro';
 import { hotelImage } from '../lib/hotelImage';
 import { overallScore } from '../lib/score';
-interface Props { hotel: any }
-const { hotel } = Astro.props;
+interface Props { hotel: any; hide?: boolean }
+const { hotel, hide = false } = Astro.props;
 const d = hotel.data;
 const reviewed = !!d.review;
 const overall = overallScore(d.review);
@@ -12,6 +12,7 @@ const price = d.priceLevel ? '$'.repeat(d.priceLevel) : null;
 const img = hotelImage(d);
 ---
 <a href={`/hotels/${hotel.id}`} class="card lift reveal group flex flex-col overflow-hidden"
+  style={hide ? 'display:none' : undefined}
   data-hotel
   data-area={d.area}
   data-city={cityOf(d.area)}
@@ -23,7 +24,7 @@ const img = hotelImage(d);
   data-tags={d.bestFor.join(' ')}
   data-name={[d.name, ...d.aliases].join(' ').toLowerCase()}>
   <div class="relative h-44 overflow-hidden bg-sand-2">
-    <AreaArt area={d.area} seed={hotel.id} class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105" />
+    {!img && <AreaArt area={d.area} seed={hotel.id} class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105" />}
     {img && <img src={img.src} alt={img.alt} loading="lazy" onerror="this.remove()" class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />}
     <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
     {img?.area && <span class="absolute right-3 top-3 rounded-full bg-black/45 px-2 py-0.5 text-[10px] font-semibold text-white/90">Area photo</span>}

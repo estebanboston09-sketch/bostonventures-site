@@ -51,9 +51,11 @@ const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h
     </form>
     <p id="count" class="mt-4 text-sm text-ink/60"></p>
     <div id="grid" class="mt-3 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {hotels.map((h) => <HotelCard hotel={h} />)}
+      {hotels.map((h, i) => <HotelCard hotel={h} hide={i >= 50} />)}
     </div>
     <p id="empty" class="hidden py-16 text-center text-ink/60">No hotels match. Try removing a filter.</p>
+    <div id="more-wrap" class="mt-6 hidden text-center"><button id="more" type="button" class="btn-ghost">Show more hotels</button></div>
+    <div id="sentinel" aria-hidden="true" class="h-px"></div>
   </section>
 </Base>
 <script>
@@ -65,29 +67,49 @@ const citiesUsed = Object.keys(CITIES).filter((c) => hotels.some((h) => cityOf(h
   if (params.get('area')) { const a = params.get('area')!; $('area').value = ['hotel-zone', 'downtown', 'south-cancun'].includes(a) ? 'cancun' : a; }
   // On phones, lift the search box to the top so the results show above the keyboard.
   $('q').addEventListener('focus', () => { if (innerWidth < 640) setTimeout(() => document.getElementById('filters')!.scrollIntoView({ block: 'start', behavior: 'smooth' }), 250); });
+  // Only the first PAGE matching hotels are shown; more appear as you scroll (search and filters still cover every hotel).
+  const PAGE = 50;
+  let limit = PAGE, matched: HTMLElement[] = [];
+  const grid = document.getElementById('grid')!;
+  function show() {
+    matched.forEach((c, i) => {
+      const was = c.style.display !== 'none';
+      const on = i < limit;
+      c.style.display = on ? '' : 'none';
+      if (on && !was) { c.classList.add('in'); c.style.animation = 'none'; void c.offsetWidth; c.style.animation = `fadein .4s ease ${Math.min(i % PAGE, 8) * 40}ms both`; }
+    });
+    document.getElementById('more-wrap')!.classList.toggle('hidden', matched.length <= limit);
+  }
   function apply() {
     const q = $('q').value.trim().toLowerCase(), area = $('area').value, who = $('who').value, plan = $('plan').value, rev = $('reviewed').checked;
-    let n = 0;
+    const by = $('sort').value;
+    const key = (c: HTMLElement) => by === 'score' ? -(Number(c.dataset.score) || 0) : by === 'price' ? (Number(c.dataset.price) || 9) : by === 'name' ? 0 : -Number(c.dataset.reviewed) * 100 - (Number(c.dataset.score) || 0);
+    matched = [];
     cards.forEach((c) => {
       const d = c.dataset;
       const ok = (!q || fuzzyMatch(q, d.name!)) && (!area || d.city === area) &&
         (!who || (who === 'adults' ? d.adults === '1' : d.adults === '0')) &&
         (!plan || (plan === 'ai' ? d.ai === '1' : d.ai === '0')) && (!rev || d.reviewed === '1');
-      c.style.display = ok ? '' : 'none'; if (ok) n++;
+      if (ok) matched.push(c); else c.style.display = 'none';
     });
+    matched.sort((a, b) => key(a) - key(b) || a.dataset.name!.localeCompare(b.dataset.name!));
+    const n = matched.length;
+    // Put matching cards first, in order, so the grid shows them top to bottom.
+    const frag = document.createDocumentFragment();
+    matched.forEach((c) => { c.style.display = 'none'; frag.appendChild(c); });
+    grid.prepend(frag);
+    limit = PAGE;
+    show();
     $('count').textContent = `${n} hotel${n === 1 ? '' : 's'}`;
-    const grid = document.getElementById('grid')!, by = $('sort').value;
-    const key = (c: HTMLElement) => by === 'score' ? -(Number(c.dataset.score) || 0) : by === 'price' ? (Number(c.dataset.price) || 9) : by === 'name' ? 0 : -Number(c.dataset.reviewed) * 100 - (Number(c.dataset.score) || 0);
-    [...cards].sort((a, b) => key(a) - key(b) || a.dataset.name!.localeCompare(b.dataset.name!)).forEach((c, i) => {
-      grid.appendChild(c);
-      if (c.style.display !== 'none') { c.classList.add('in'); c.style.animation = 'none'; void c.offsetWidth; c.style.animation = `fadein .4s ease ${Math.min(i, 8) * 40}ms both`; }
-    });
     const empty = document.getElementById('empty')!;
     empty.classList.toggle('hidden', n > 0);
     empty.textContent = n === 0 && q ? `"${$('q').value.trim()}" isn't on the site yet. Searches like this tell me which hotels to add next, and new hotels go up every week.` : 'No hotels match. Try removing a filter.';
     clearTimeout(missTimer);
     if (n === 0 && q.length >= 3) missTimer = setTimeout(() => (window as any).posthog?.capture?.('hotel_not_found', { q: $('q').value.trim(), page: 'hotels' }), 1500);
   }
+  const more = () => { if (matched.length > limit) { limit += PAGE; show(); } };
+  document.getElementById('more')!.addEventListener('click', more);
+  new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) more(); }, { rootMargin: '800px' }).observe(document.getElementById('sentinel')!);
   let missTimer: any;
   document.getElementById('filters')!.addEventListener('input', apply);
   document.getElementById('filters')!.addEventListener('change', apply);
