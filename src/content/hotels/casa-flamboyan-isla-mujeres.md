@@ -17,7 +17,7 @@ travelers: {"summary": "Guests are almost unanimous in their praise: big views o
 dining: []
 extras: {"rooms": ["2 suites, Real and Azul, both oceanfront on the second floor (TripAdvisor)", "A/C, private balcony, safe, coffee maker, kitchenette with microwave, walk-in shower (TripAdvisor)"], "pools": ["One small plunge pool shared by the two suites (TripAdvisor, reviews)"], "activities": ["Rooftop terrace; fishing listed as an amenity (TripAdvisor)"], "wifi": "Free (TripAdvisor)", "beachReality": ["Caribbean-side shore; reviewers say it is not for swimming and head to Playa Norte to swim"], "walkable": ["Downtown about 15–20 minutes on foot and the Chedraui supermarket about 20 minutes (reviews)", "Many restaurants within about 1 km (TripAdvisor)"], "bestRooms": [], "avoidRooms": []}
 ratings: []
-photos: []
+photos: [{"src": "/hotels/casa-flamboyan-isla-mujeres/main.webp", "alt": "Casa Flamboyan: view of the resort", "credit": "Photo: Casa Flamboyan"}]
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d644917-Reviews-Casa_Flamboyan-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]

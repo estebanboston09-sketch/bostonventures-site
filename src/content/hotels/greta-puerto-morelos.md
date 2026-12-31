@@ -21,4 +21,5 @@ ratings: [{"site": "Expedia", "score": 9.6, "outOf": 10, "count": 79, "url": "ht
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.sg/Puerto-Morelos-Hotels-Greta-Puerto-Morelos.h123951269.Hotel-Information", "checked": "2026-12"}, {"url": "https://ca.hotels.com/ho3967440608", "checked": "2026-12"}]
+photos: [{"src": "/hotels/greta-puerto-morelos/main.webp", "alt": "Greta Puerto Morelos: view of the resort", "credit": "Photo: Greta Puerto Morelos"}]
 ---

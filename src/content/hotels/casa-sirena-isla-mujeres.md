@@ -17,7 +17,7 @@ travelers: {"summary": "Reviews are overwhelmingly positive, mostly from familie
 dining: []
 extras: {"rooms": ["8 bedrooms, sleeps 18 (Vrbo)", "Nine full and at least one half bathroom (Vrbo)", "A/C, balconies, in-room safes; fully equipped kitchen (Vrbo)"], "kids": ["Children 0–17 allowed (Vrbo)"], "extraCosts": ["Breakfast for a fee (Vrbo)"], "warnings": ["No parties or events, no pets, no smoking (Vrbo)"], "pools": ["Two plunge pools: courtyard and fourth-floor terrace (Vrbo)"], "activities": ["Fourth-floor sun deck with a BYOB bar; rooftop terrace with 360° views (Vrbo)"], "wifi": "Free (TripAdvisor)", "beachReality": ["No beach at the house; North Beach is about 6 minutes on foot (Vrbo)"], "walkable": ["Hidalgo street about 2 minutes, North Beach about 6 minutes, Punta Norte lighthouse about 8 minutes (Vrbo)", "Reviewers say restaurants, shops and the ferry are walkable"], "bestRooms": [], "avoidRooms": []}
 ratings: []
-photos: []
+photos: [{"src": "/hotels/casa-sirena-isla-mujeres/main.webp", "alt": "Casa Sirena Isla Mujeres: view of the resort", "credit": "Photo: Casa Sirena Isla Mujeres"}]
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d627660-Reviews-Casa_Sirena_Vacation_Rental_Isla_Mujeres-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.vrbo.com/4894600", "checked": "2026-12"}]

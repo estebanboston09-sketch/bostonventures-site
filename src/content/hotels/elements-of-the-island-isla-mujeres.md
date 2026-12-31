@@ -17,7 +17,7 @@ travelers: {"summary": "Guests are very happy with the owner's welcome and local
 dining: [{"name": "Elements of the Island café", "type": "Café, breakfast", "meals": "Breakfast", "hours": "7:30 a.m.–1 p.m. (Expedia)", "note": "Extra cost, cash only"}]
 extras: {"rooms": ["3 rooms (TripAdvisor)", "Studio Suite, 1 king bed, about 269 sq ft, sleeps 2 (Expedia)", "A/C, safe, kitchenette with microwave and fridge (TripAdvisor)"], "extraCosts": ["Breakfast at the café (Expedia)"], "accessibility": ["No elevator (Expedia)"], "warnings": ["Cash only (Expedia)", "No pets (Expedia)"], "wifi": "Free in rooms and some public areas (Expedia)", "beachReality": ["No beach at the property; North Beach is about 3 minutes on foot (Expedia)"], "walkable": ["Hidalgo street about 1 minute, North Beach about 3 minutes, Punta Norte lighthouse about 3 minutes (Expedia)", "Reviewers say the ferry is close"], "bestRooms": [], "avoidRooms": []}
 ratings: [{"site": "TripAdvisor", "score": 4.8, "outOf": 5, "count": 162, "rank": "#7 of 58 B&Bs / inns in Isla Mujeres", "url": "https://www.tripadvisor.com/Hotel_Review-g150810-d557637-Reviews-Elements_Of_The_Island-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
-photos: []
+photos: [{"src": "/hotels/elements-of-the-island-isla-mujeres/main.webp", "alt": "Elements of the Island: view of the resort", "credit": "Photo: Elements of the Island"}]
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d557637-Reviews-Elements_Of_The_Island-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Elements-Of-The-Island.h11927390.Hotel-Information", "checked": "2026-12"}]

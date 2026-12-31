@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 115, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g499445-d252825-Reviews-Hacienda_de_la_Tortuga-Akumal_Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.locogringo.com/node/155", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hacienda-de-la-tortuga-akumal/main.webp", "alt": "Hacienda de la Tortuga: view of the resort", "credit": "Photo: Hacienda de la Tortuga"}]
 ---

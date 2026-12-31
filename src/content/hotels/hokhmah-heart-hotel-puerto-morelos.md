@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 5.0, "outOf": 5, "count": 103, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d16745927-Reviews-Hokhmah_Heart_Hotel-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Casa-Boutique-Hokhmah.h33249064.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hokhmah-heart-hotel-puerto-morelos/main.webp", "alt": "Hokhmah Heart Hotel: view of the resort", "credit": "Photo: Hokhmah Heart Hotel"}]
 ---
