@@ -21,4 +21,5 @@ airportMinutes: 54
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d260513-Reviews-Hotel_Lunata-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Hotel-Lunata.h2805944.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-lunata/main.webp", "alt": "Hotel Lunata: view of the resort", "credit": "Photo: Hotel Lunata"}]
 ---

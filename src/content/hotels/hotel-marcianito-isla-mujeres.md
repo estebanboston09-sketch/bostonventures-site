@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 185, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com.au/Cancun-Hotels-Hotel-Marcianito.h7994021.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d286218-Reviews-Hotel_Marcianito-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-marcianito-isla-mujeres/main.webp", "alt": "Hotel Marcianito Isla Mujeres: view of the resort", "credit": "Photo: Hotel Marcianito Isla Mujeres"}]
 ---

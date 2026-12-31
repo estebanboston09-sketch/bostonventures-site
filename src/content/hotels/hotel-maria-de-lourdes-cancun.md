@@ -22,4 +22,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.1, "outOf": 5, "count": 52, "rank":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d154421-Reviews-Hotel_Maria_de_Lourdes-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Maria-De-Lourdes.h8027071.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-maria-de-lourdes-cancun/main.webp", "alt": "Hotel María de Lourdes Cancún: view of the resort", "credit": "Photo: Hotel María de Lourdes Cancún"}]
 ---

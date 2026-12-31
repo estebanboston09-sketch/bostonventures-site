@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 511, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d1636146-Reviews-Hotel_La_Joya-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://expedia.com.au/Cancun-Hotels-Hotel-La-Joya.h8084281.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-la-joya-isla-mujeres/main.webp", "alt": "Hotel La Joya Isla Mujeres: view of the resort", "credit": "Photo: Hotel La Joya Isla Mujeres"}]
 ---

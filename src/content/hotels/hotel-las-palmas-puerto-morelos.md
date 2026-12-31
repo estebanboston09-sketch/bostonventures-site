@@ -20,4 +20,5 @@ extras: {"rooms": ["Double room with one double bed and city view, sleeps 2 (Exp
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ca/Puerto-Morelos-Hotels-HOTEL-LAS-PALMAS-PUERTO-MORELOS.h74873201.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g240327-d25289670-Reviews-Hotel_Las_Palmas_Puerto_Morelos-Puerto_Morelos_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-las-palmas-puerto-morelos/main.webp", "alt": "Hotel Las Palmas Puerto Morelos: view of the resort", "credit": "Photo: Hotel Las Palmas Puerto Morelos"}]
 ---

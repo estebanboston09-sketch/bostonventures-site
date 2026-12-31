@@ -17,4 +17,5 @@ extras: {"rooms": ["17 room types, from basic doubles to suites and lofts (Exped
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.in/Isla-Mujeres-Hotels-Hotel-Isla-Mujeres-Centro.h132870223.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Isla-Mujeres-Hotels-Hotel-Isla-Mujeres-Centro.h132870223.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-isla-mujeres-centro/main.webp", "alt": "Hotel Isla Mujeres Centro: view of the resort", "credit": "Photo: Hotel Isla Mujeres Centro"}]
 ---

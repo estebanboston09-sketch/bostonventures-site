@@ -22,4 +22,5 @@ ratings: [{"site": "Expedia", "score": 9.0, "outOf": 10, "count": 391, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d650511-Reviews-Hotel_LunaSol-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Hotel-Lunasol.h2350270.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-lunasol-playa-del-carmen/main.webp", "alt": "Hotel LunaSol: view of the resort", "credit": "Photo: Hotel LunaSol"}]
 ---

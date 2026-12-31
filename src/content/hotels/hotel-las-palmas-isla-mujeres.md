@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.7, "outOf": 5, "count": 360, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d318640-Reviews-Hotel_Las_Palmas-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://goatsontheroad.com/accommodation-spotlight-hotel-las-palmas-isla-mujeres", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-las-palmas-isla-mujeres/main.webp", "alt": "Hotel Las Palmas Isla Mujeres: view of the resort", "credit": "Photo: Hotel Las Palmas Isla Mujeres"}]
 ---

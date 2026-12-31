@@ -20,4 +20,5 @@ airportMinutes: 37
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Del-Sol.h3544559.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d1674151-Reviews-Hotel_Del_Sol-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://oyster.com/cancun/hotels/hotel-del-sol", "checked": "2026-12"}, {"url": "https://www.ahcancun.com/en/associated-hotels/hotel-del-sol-cancun", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-del-sol-cancun/main.webp", "alt": "Hotel del Sol: view of the resort", "credit": "Photo: Hotel del Sol"}]
 ---

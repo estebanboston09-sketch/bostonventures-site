@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.8, "outOf": 5, "count": 211, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d1384734-Reviews-Hotel_Hul_Ku-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.co.in/Playa-Del-Carmen-Hotels-Hotel-Hulku.h6542100.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-hul-ku-playa-del-carmen/main.webp", "alt": "Hotel Hul-Ku: view of the resort", "credit": "Photo: Hotel Hul-Ku"}]
 ---

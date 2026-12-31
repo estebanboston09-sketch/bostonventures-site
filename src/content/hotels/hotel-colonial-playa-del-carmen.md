@@ -22,4 +22,5 @@ ratings: [{"site": "Expedia", "score": 7.8, "outOf": 10, "count": 1398, "url": "
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-SC-Hotel-Playa-Del-Carmen.h2793346.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d3320498-Reviews-Hotel_Colonial-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-colonial-playa-del-carmen/main.webp", "alt": "Hotel Colonial Playa del Carmen: view of the resort", "credit": "Photo: Hotel Colonial Playa del Carmen"}]
 ---

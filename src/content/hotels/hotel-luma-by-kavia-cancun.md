@@ -23,4 +23,5 @@ officialUrl: "https://book.omnibees.com/chain/8402/hotel/16653?lang=en-US"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://book.omnibees.com/chain/8402/hotel/16653?lang=en-US", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cancun-Hotels-Hotel-Luma-By-Kavia.h61486629.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150807-d23243324-Reviews-Hotel_Luma_by_Kavia_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-luma-by-kavia-cancun/main.webp", "alt": "Hotel Luma by Kavia Cancún: view of the resort", "credit": "Photo: Hotel Luma by Kavia Cancún"}]
 ---

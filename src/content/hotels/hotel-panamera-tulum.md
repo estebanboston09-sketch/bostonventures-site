@@ -23,4 +23,5 @@ officialUrl: "https://www.distritopanamera.com/hotel-panamera"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url":"https://www.distritopanamera.com/hotel-panamera","checked":"2026-12"},{"url":"https://www.tripadvisor.com/Hotel_Review-g150813-d19395339-Reviews-Hotel_Panamera_Tulum-Tulum_Yucatan_Peninsula.html","checked":"2026-12"},{"url":"https://www.expedia.ca/Tulum-Hotels-Hotel-Panamera.h48569260.Hotel-Information","checked":"2026-12"}]
+photos: [{"src": "/hotels/hotel-panamera-tulum/main.webp", "alt": "Hotel Panamera Tulum: view of the resort", "credit": "Photo: Hotel Panamera Tulum"}]
 ---

@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.4, "outOf": 5, "count": 586, "url":
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g13882869-d156808-Reviews-Flamingo_Boutique_Hotel-San_Miguel_de_Cozumel_Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Flamingo-Hotel.h1142667.Hotel-Information", "checked": "2026-12"}, {"url": "https://oyster.com/cozumel/hotels/flamingo-hotel", "checked": "2026-12"}]
+photos: [{"src": "/hotels/flamingo-boutique-hotel-cozumel/main.webp", "alt": "Flamingo Boutique Hotel: view of the resort", "credit": "Photo: Flamingo Boutique Hotel"}]
 ---

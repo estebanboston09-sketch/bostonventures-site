@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.9, "outOf": 5, "count": 1109, "rank
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d19006698-Reviews-or30-Hotel_Ma_xanab_Tulum-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Hotel-Maxanab.h39070203.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.expedia.co.nz/Tulum-Hotels-Hotel-Maxanab.h39070203.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-maxanab-tulum/main.webp", "alt": "Hotel Ma'xanab Tulum: view of the resort", "credit": "Photo: Hotel Ma'xanab Tulum"}]
 ---

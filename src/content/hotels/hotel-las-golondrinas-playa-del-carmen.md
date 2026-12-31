@@ -25,4 +25,5 @@ officialUrl: "https://www.hotellasgolondrinas.com/en"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.hotellasgolondrinas.com/en", "checked": "2026-12"}, {"url": "https://www.hotellasgolondrinas.com/en/about-us", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d297111-Reviews-Hotel_Las_Golondrinas-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Playa-Del-Carmen-Hotels-Hotel-Las-Golondrinas.h1950469.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-las-golondrinas-playa-del-carmen/main.webp", "alt": "Hotel Las Golondrinas: view of the resort", "credit": "Photo: Hotel Las Golondrinas"}]
 ---

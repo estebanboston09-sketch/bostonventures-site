@@ -20,4 +20,5 @@ ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 257, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.ca/Playa-Del-Carmen-Hotels-Los-Itzaes-Hotel.h897074.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d248822-Reviews-Los_Itzaes_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d248822-Reviews-or30-Los_Itzaes_Hotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-los-itzaes-playa-del-carmen/main.webp", "alt": "Hotel Los Itzaes: view of the resort", "credit": "Photo: Hotel Los Itzaes"}]
 ---

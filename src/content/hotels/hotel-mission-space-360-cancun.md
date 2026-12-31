@@ -22,4 +22,5 @@ airportMinutes: 27
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.hoteles.com/ho4401157728/hotel-mission-space-360/", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-mission-space-360-cancun/main.webp", "alt": "Hotel Mission Space 360: view of the resort", "credit": "Photo: Hotel Mission Space 360"}]
 ---

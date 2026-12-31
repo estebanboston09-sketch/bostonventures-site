@@ -21,4 +21,5 @@ ratings: [{"site": "TripAdvisor", "score": 3.7, "outOf": 5, "count": 179, "rank"
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.com/Cancun-Hotels-Francis-Arlene-Adults-Only.h9830903.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.com/Hotel_Review-g150810-d156809-Reviews-Francis_Arlene_Hotel-Isla_Mujeres_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com.au/Cancun-Hotels-Francis-Arlene-Adults-Only.h9830903.Hotel-Information", "checked": "2026-12"}]
+photos: [{"src": "/hotels/francis-arlene-isla-mujeres/main.webp", "alt": "Hotel Francis Arlene (Adults Only): view of the resort", "credit": "Photo: Hotel Francis Arlene (Adults Only)"}]
 ---

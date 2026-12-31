@@ -20,4 +20,5 @@ ratings: [{"site": "Expedia", "score": 8.8, "outOf": 10, "count": 453, "url": "h
 factsChecked: "2026-12"
 needsReview: false
 sources: [{"url": "https://www.expedia.co.nz/Cancun-Hotels-Hotel-Los-Girasoles-Cancun.h8064978.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.travelocity.com/Cancun-Hotels-Hotel-Los-Girasoles-Cancun.h8064978.Hotel-Information", "checked": "2026-12"}, {"url": "https://www.tripadvisor.ca/Hotel_Review-g150807-d1436786-Reviews-Hotel_Los_Girasoles_Cancun-Cancun_Yucatan_Peninsula.html", "checked": "2026-12"}]
+photos: [{"src": "/hotels/hotel-los-girasoles-cancun/main.webp", "alt": "Hotel Los Girasoles Cancún: view of the resort", "credit": "Photo: Hotel Los Girasoles Cancún"}]
 ---
