@@ -1,0 +1,25 @@
+---
+name: "Studio 30 Condhotel"
+aliases: ["Studio 30 Condhotel by Nah Hotels", "Studio 30 Playa del Carmen", "Studio 30"]
+brand: "Nah Hotels"
+area: "playa-del-carmen"
+address: "Avenida 30 between Calle 6 and Calle 8, Centro, Playa del Carmen, Quintana Roo"
+allInclusive: false
+adultsOnly: false
+rooms: 22
+airportMinutes: 51
+bestFor: ["families"]
+highlights: ["22 studios of about 40 m² with a kitchenette, some sleeping up to 5 (Expedia, TripAdvisor)", "Near Walmart, the ADO bus station and restaurants (reviews)", "About a 6-minute walk to Quinta Avenida and 11 minutes to the main beach (Expedia)", "24-hour front desk, free Wi-Fi (Expedia)"]
+goodToKnow: ["No pool (Expedia)", "No elevator: stairs only (Expedia, reviews)", "No on-site parking (Expedia)", "Housekeeping is weekly, not daily (Expedia)", "No pets or service animals (Expedia)", "Street and restaurant music at night bothered some guests"]
+location: {"lat": 20.629, "lng": -87.077}
+about: "A simple condo-hotel of 22 studios on Avenida 30 in downtown Playa del Carmen, each with a kitchenette and sofa bed. It has no pool, but it is a few minutes' walk from Walmart, the bus station and Quinta Avenida, and about ten minutes from the beach. Guests like the clean, modern studios and the value, and some mention street noise and sparse kitchens."
+amenities: ["Kitchenette studios", "24-hour front desk", "Free Wi-Fi", "Air conditioning", "Sofa beds"]
+practical: [{"label": "Check-in / check-out", "value": "Check-in from 3 p.m., check-out by noon; early check-in and late check-out cost extra (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Kids", "value": "Up to 2 children under 12 stay free in existing beds; no cribs (Expedia)"}, {"label": "Pool", "value": "None (Expedia)"}, {"label": "Elevator", "value": "None, stairs only (Expedia)"}, {"label": "Parking", "value": "No on-site parking; public parking nearby (Expedia, TripAdvisor)"}, {"label": "Housekeeping", "value": "Weekly (Expedia)"}, {"label": "Pets", "value": "Not allowed, no service animals (Expedia)"}]
+travelers: {"summary": "Guests like the friendly front desk, the clean and modern studios with a working kitchen, the AC and the handy downtown location near Walmart and the bus station. Complaints are about street and restaurant music at night, low water pressure, few pots and pans, no pool, no elevator, unreliable Wi-Fi for some and studios that felt hot to a couple of guests.", "praise": ["Friendly, helpful front desk", "Clean, modern studios", "Kitchenette handy for longer stays", "Good location near Walmart, the bus station and restaurants", "Good value"], "complaints": ["Music from the street and restaurants late at night", "Low water pressure and worn fixtures", "Few cooking utensils, no kettle", "No pool and no elevator"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d11985020-Reviews-Studio_30_Condhotel-Playa_del_Carmen_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.ie/Playa-Del-Carmen-Hotels-Studio-30-Condhotel-By-Nah-Hotels.h16477172.Hotel-Information"}]}
+extras: {"rooms": ["Standard Studio, about 40 m², 1 king plus sofa bed, sleeps 4 (Expedia)", "Family Studio, about 40 m², sleeps 5 (Expedia)", "Kitchenette with fridge, microwave, hob and coffee maker (Expedia)", "City views (Expedia)"], "kids": ["Up to 2 kids under 12 stay free in existing beds; no cribs (Expedia)"], "extraCosts": ["Early check-in and late check-out fees (Expedia)"], "accessibility": ["No elevator; upper floors by stairs only (Expedia)"], "warnings": ["No pool (Expedia)", "No pets or service animals (Expedia)"], "pools": ["None (Expedia)"], "wifi": "Free (Expedia); one reviewer found it unreliable", "beachReality": ["No beach: Playa del Carmen's main beach is about an 11-minute walk (Expedia)"], "walkable": ["Central square about 5 minutes on foot (Expedia)", "Quinta Avenida about 6 minutes (Expedia)", "Walmart and the ADO bus station nearby, reviewers say"], "bestRooms": [], "avoidRooms": ["Street-facing studios get late-night music, reviewers say"]}
+ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 98, "rank": "#17 of 332 specialty lodging in Playa del Carmen", "url": "https://www.tripadvisor.com/Hotel_Review-g150812-d11985020-Reviews-Studio_30_Condhotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "Dec 2026"}, {"site": "Expedia", "score": 8.4, "outOf": 10, "count": 269, "url": "https://www.expedia.ie/Playa-Del-Carmen-Hotels-Studio-30-Condhotel-By-Nah-Hotels.h16477172.Hotel-Information", "checked": "Dec 2026"}]
+photos: []
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150812-d11985020-Reviews-Studio_30_Condhotel-Playa_del_Carmen_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.ie/Playa-Del-Carmen-Hotels-Studio-30-Condhotel-By-Nah-Hotels.h16477172.Hotel-Information", "checked": "2026-12"}]
+---
