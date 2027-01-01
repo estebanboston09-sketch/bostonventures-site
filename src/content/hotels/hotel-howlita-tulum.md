@@ -1,0 +1,25 @@
+---
+name: "Hotel Howlita"
+aliases: ["Howlita Hotel Tulum", "Hotel Howlita Tulum", "Howlita Tulum"]
+area: "tulum"
+address: "Calle Chan Chen Mza. 9 Lt. 2-1, Av. Boca Paila, Colonia Centro, 77780 Tulum, Quintana Roo (TripAdvisor)"
+allInclusive: false
+adultsOnly: false
+rooms: 9
+priceLevel: 1
+bestFor: ["budget"]
+highlights: ["Small 9-room bed-and-breakfast in Tulum town (TripAdvisor)", "Outdoor pool with loungers (TripAdvisor)", "Air-conditioned rooms and suites (TripAdvisor)", "Free Wi-Fi, free parking and bike rental (TripAdvisor)", "Reviewers say the main street is about 5 minutes and the ADO bus station about 10 minutes on foot"]
+goodToKnow: ["In town, not on the beach: Tulum Beach is about a 12-minute drive (Expedia)", "Limited front desk hours (7:30 a.m.–7:30 p.m.) and no after-hours check-in (Expedia)", "No pets; no cribs or rollaway beds (Expedia)", "Some guests found the neighborhood rough-feeling at night, with stray dogs", "Thin walls: noise between rooms comes up in reviews", "No official website; book through the big booking sites"]
+location: {"lat": 20.2055, "lng": -87.4625}
+about: "A small, family-run bed-and-breakfast in a residential part of Tulum town, with nine rooms and suites around a garden and pool. It's a budget base for exploring by bike or colectivo, a short walk from the main avenue and the bus station. Reviewers most often praise the hosts, the clean, roomy rooms and the pool, and mention firm beds and thin walls."
+amenities: ["Outdoor pool", "Sun loungers", "Bike rental", "Free Wi-Fi", "Free parking", "Air-conditioning"]
+dining: []
+practical: [{"label": "Check-in / check-out", "value": "Check-in until 7:30 p.m., no after-hours check-in; check-out by 11 a.m. (Expedia)"}, {"label": "Front desk", "value": "7:30 a.m.–7:30 p.m. daily (Expedia)"}, {"label": "Minimum check-in age", "value": "18 (Expedia)"}, {"label": "Children", "value": "Welcome; no cribs or rollaway beds (Expedia)"}, {"label": "Breakfast", "value": "Breakfast is served; TripAdvisor lists it as free while Expedia sells it separately, so check your rate"}, {"label": "Pets", "value": "Not allowed (Expedia)"}, {"label": "Gate", "value": "The entrance gate is locked; guests carry a key, reviewers say"}]
+travelers: {"summary": "Guests like the warm, helpful hosts, the clean and spacious rooms, the pool, a decent breakfast and the good value, and find it an easy base for town, cenotes and the bus station. Complaints are hard mattresses and pillows, thin walls, little closet space, an occasional hot-water or shower problem, a limited breakfast for vegetarians, and a neighborhood that can feel rough after dark, with stray dogs.", "praise": ["Friendly, helpful hosts", "Clean, spacious rooms", "Pool to cool off in", "Good value for Tulum", "Walkable to the main street and bus station"], "complaints": ["Hard mattresses and stiff pillows", "Thin walls and noise", "Neighborhood feels rough at night; stray dogs", "Limited breakfast, few vegetarian options"], "basedOn": "TripAdvisor reviews, read Dec 2026 (newest from Jul 2025)", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150813-d8482432-Reviews-Hotel_Howlita-Tulum_Yucatan_Peninsula.html"}]}
+extras: {"rooms": ["9 rooms, including suites (TripAdvisor)", "Standard Double, 1 king: about 161 sq ft (Expedia)", "Classic Quadruple, 2 doubles: about 258 sq ft, garden view (Expedia)", "Superior Double and Superior Triple rooms also listed (Expedia)", "Air-conditioning and mosquito nets (TripAdvisor, Expedia)"], "kids": ["Kids welcome; no cribs or rollaway beds (Expedia)"], "extraCosts": ["Airport transportation available (TripAdvisor)", "Bike rental (TripAdvisor)"], "accessibility": ["No elevator (Expedia)"], "warnings": ["No pets (Expedia)", "No after-hours check-in (Expedia)"], "pools": ["One outdoor pool with loungers (TripAdvisor)"], "activities": ["Bike rental (TripAdvisor)"], "wifi": "Free in all rooms (TripAdvisor, Expedia)", "beachReality": ["Not on the beach: Tulum Beach is about a 12-minute drive (Expedia)"], "walkable": ["Town restaurants such as La Tilapia and Diablito Cha Cha Cha within a minute or two (TripAdvisor)", "Tulum hospital about 10 minutes on foot (Expedia)", "Main avenue about 5 minutes and the ADO bus station about 10 minutes on foot, reviewers say"], "bestRooms": ["Ask for a room with a balcony and away from shared walls; balconies vary, guests say"], "avoidRooms": []}
+ratings: [{"site": "TripAdvisor", "score": 4.5, "outOf": 5, "count": 252, "rank": "#14 of 213 B&Bs/Inns in Tulum", "url": "https://www.tripadvisor.com/Hotel_Review-g150813-d8482432-Reviews-Hotel_Howlita-Tulum_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
+photos: []
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150813-d8482432-Reviews-Hotel_Howlita-Tulum_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Tulum-Hotels-Hotel-Howlita-Tulum.h95652685.Hotel-Information", "checked": "2026-12"}]
+---

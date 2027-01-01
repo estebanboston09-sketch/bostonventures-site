@@ -1,0 +1,25 @@
+---
+name: "Hotel Mary Carmen"
+aliases: ["Mary Carmen Cozumel", "Hotel Mary Carmen Cozumel"]
+area: "cozumel"
+address: "Quinta Avenida Sur 132, between 1a Sur and Adolfo Rosado Salas, Centro, 77600 Cozumel, Quintana Roo (Expedia, TripAdvisor)"
+allInclusive: false
+adultsOnly: false
+rooms: 30
+priceLevel: 1
+bestFor: ["budget"]
+highlights: ["Small 30-room hotel in downtown San Miguel, a short walk from the central plaza and the ferry pier (TripAdvisor, Expedia)", "Rooms set around a garden courtyard with turtles, plus a sun terrace (TripAdvisor, Expedia)", "Free Wi-Fi, A/C and a 24-hour front desk (Expedia, TripAdvisor)", "Free morning coffee on the terrace, guests say"]
+goodToKnow: ["No official website; book through the big booking sites", "No pool and no restaurant; an American breakfast is sold for an extra fee (TripAdvisor)", "No parking at the hotel; guests use a public lot about a block away", "No pets (Expedia)", "One guest says the city tax (about 80 pesos a day) was not included in an Expedia/Hotels.com booking"]
+location: {"lat": 20.5094, "lng": -86.9495}
+about: "A simple, family-run style hotel on 5th Avenue in downtown San Miguel, one block in from the waterfront and a couple of minutes on foot from the main plaza and the passenger ferry. Its 30 plain rooms open onto a leafy courtyard, and there is a terrace but no pool or restaurant. Guests pick it for the price, the cleanliness and the walk-everywhere location."
+amenities: ["Garden courtyard", "Sun terrace", "Free Wi-Fi", "Air conditioning", "24-hour front desk", "Shared kitchen", "Laundry service"]
+practical: [{"label": "Check-in / check-out", "value": "Check-in 3 p.m.–midnight, check-out by noon (Expedia)"}, {"label": "Front desk", "value": "Open 24 hours (Expedia, TripAdvisor)"}, {"label": "Meals", "value": "No restaurant; American breakfast for an extra fee and free morning coffee; many restaurants within a few minutes' walk (TripAdvisor, Expedia, reviews)"}, {"label": "Parking", "value": "None on site; a public lot is about a block away (reviews)"}, {"label": "Pets", "value": "Not allowed (Expedia)"}, {"label": "Pool", "value": "No pool; there is a sun terrace (TripAdvisor)"}, {"label": "Taxes", "value": "One guest says the local city tax was charged on top of an online booking (Expedia review, Dec 2025)"}]
+travelers: {"summary": "Recent guests mostly praise the central spot a block from the ferry, spotless rooms, cold air conditioning, strong hot showers, quiet nights and kind staff, and call it good value. The complaints are small: patchy Wi-Fi, basic amenities, no parking and a city tax some didn't expect; older reviews mention ants and the odd unfriendly receptionist.", "praise": ["Walk to the ferry pier, plaza, shops and restaurants", "Clean rooms with cold A/C", "Strong, hot showers and comfortable beds", "Quiet for a downtown hotel", "Friendly, helpful staff and free morning coffee"], "complaints": ["Wi-Fi can be unreliable", "Basic amenities, no pool", "Nowhere to park at the hotel", "A city tax was added at the hotel for some online bookings"], "basedOn": "TripAdvisor and Expedia reviews, read Dec 2026", "links": [{"name": "TripAdvisor", "url": "https://www.tripadvisor.com/Hotel_Review-g150809-d169863-Reviews-Hotel_Mary_Carmen-Cozumel_Yucatan_Peninsula.html"}, {"name": "Expedia", "url": "https://www.expedia.com/Cozumel-Hotels-Hotel-Mary-Carmen.h9869451.Hotel-Information"}]}
+dining: []
+extras: {"rooms": ["30 rooms (TripAdvisor)", "Traditional Double Room: about 172 sq ft, 2 double beds, garden view (Expedia)", "Traditional Triple Room in the tower: about 172 sq ft, 3 double beds, garden view (Expedia)", "Economy Double Room for single use, 1 double bed (Expedia)", "Superior Studio with city view, 2 double beds (Expedia)", "A/C, ceiling fan, safe, 32-inch cable TV (Expedia)"], "warnings": ["No pets (Expedia)", "No parking on site (reviews)"], "pools": ["No pool (TripAdvisor)"], "activities": ["Bike rentals and tour/ticket help (Expedia)"], "wifi": "Free in rooms (Expedia); a few guests call it unreliable", "beachReality": ["No beach at the hotel; it is in town. Stingray Beach is about 3 km away (Expedia)"], "walkable": ["Central plaza, about 1 minute on foot (Expedia)", "Cozumel island museum, about 2 minutes; San Miguel church, about 3 minutes (Expedia)", "Plaza Punta Langosta, about 8 minutes (Expedia)", "The passenger ferry pier is about a block away, reviewers say"], "bestRooms": [], "avoidRooms": []}
+ratings: [{"site": "TripAdvisor", "score": 4.3, "outOf": 5, "count": 242, "rank": "#22 of 60 hotels in Cozumel", "url": "https://www.tripadvisor.com/Hotel_Review-g150809-d169863-Reviews-Hotel_Mary_Carmen-Cozumel_Yucatan_Peninsula.html", "checked": "Dec 2026"}]
+photos: []
+factsChecked: "2026-12"
+needsReview: false
+sources: [{"url": "https://www.tripadvisor.com/Hotel_Review-g150809-d169863-Reviews-Hotel_Mary_Carmen-Cozumel_Yucatan_Peninsula.html", "checked": "2026-12"}, {"url": "https://www.expedia.com/Cozumel-Hotels-Hotel-Mary-Carmen.h9869451.Hotel-Information", "checked": "2026-12"}]
+---
