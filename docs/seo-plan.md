@@ -74,7 +74,7 @@ The nightly scheduled task writes **one guide per night**. Each guide goes to it
 | 28 | holbox-from-cancun | holbox from cancun | day-trips — published 2026-12-29 (drafted 2026-12-26) |
 | 29 | cozumel-from-cancun | cozumel day trip from cancun | day-trips — published 2026-12-30 (drafted 2026-12-29) |
 | 30 | cancun-weather-by-month | cancun weather by month | seasons — published 2026-12-31 (drafted 2026-12-30) |
-| 31 | best-beaches-in-cancun | best beaches in cancun | areas — drafted 2026-12-31 |
+| 31 | best-beaches-in-cancun | best beaches in cancun | areas — published 2027-01-01 (drafted 2026-12-31) |
 
 ### Next 2 guides (Esteban asked Dec 9, 2026): do 14a and 14b tonight, one after the other, both on their own guia/ branch for his OK
 
