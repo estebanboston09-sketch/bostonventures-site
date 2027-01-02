@@ -1,6 +1,6 @@
 ---
 name: "Bsea Cancún Plaza Hotel"
-aliases: ["Bsea Cancun Plaza Hotel", "Bsea Cancún Plaza", "BSEA Cancun Plaza", "Cancún Plaza", "Cancun Plaza Condo Hotel"]
+aliases: ["Bsea Cancun Plaza Hotel", "Bsea Cancún Plaza", "BSEA Cancun Plaza", "Cancún Plaza", "Cancun Plaza Condo Hotel", "Cancun Plaza Condos", "Cancún Plaza Condos"]
 area: "hotel-zone"
 address: "Blvd. Kukulcán, Zona Hotelera (south end, near Playa Delfines), 77500 Cancún, Q.R."
 allInclusive: false

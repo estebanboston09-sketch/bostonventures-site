@@ -1,6 +1,6 @@
 ---
 name: "Hotel Adhara Express Cancún"
-aliases: ["Adhara Express", "Hotel Adhara Express", "Hotel Margaritas Cancún", "Margaritas Cancún"]
+aliases: ["Adhara Express", "Hotel Adhara Express", "Hotel Margaritas Cancún", "Margaritas Cancún", "Ramada Cancún City", "Ramada by Wyndham Cancún City", "Ramada Cancun City"]
 brand: "Grupo Peninsular de Hoteles"
 area: "downtown"
 address: "Av. Yaxchilán 41, SM 22, 77500 Cancún, Quintana Roo"
